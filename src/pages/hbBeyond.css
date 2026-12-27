@@ -1,0 +1,62 @@
+.bwPage{padding:1vw .7vw 3vw;color:#060606;font-size:clamp(15px,1.6vw,32px);font-weight:900}
+.bwPage h1{display:flex;align-items:center;margin:1.2vw 0 .4vw}
+.bwPage h1 svg{width:38%;height:10.6vw;font-family:Anton,sans-serif}
+.bwPage em,.bwPage>p{color:#152aff;font:italic 14vw/.78 Georgia,serif;letter-spacing:-.08em}
+.bwPage>p{font-size:3.8vw;letter-spacing:-.045em;line-height:1.08}
+#bwEntries{display:grid;grid-template-columns:48fr 24fr 22fr;gap:5vw 3%;margin:4vw 0 2vw}
+#bwEntries button{text-align:left;min-width:0;align-self:start}
+.bwPrint{display:block;position:relative;background:white;padding:.45vw;height:27vw;transform:rotate(-2.4deg);box-shadow:0 .6vw 1vw #281b1238;transition:transform .3s}
+.bwPrint img{width:100%;height:100%;object-fit:cover}
+.bwPrint:before{content:"";position:absolute;top:-4%;left:39%;width:min(32%,9vw);height:10%;background:linear-gradient(135deg,#ddcdbbc4,#f1e7d7d9 45%,#d1c2aecc 48%,#efe5d4d9);transform:rotate(-6deg);clip-path:polygon(0 0,100% 0,98% 23%,100% 50%,97% 69%,100% 100%,0 100%,2% 66%,0 45%,2% 20%)}
+.bwPrint svg{position:absolute;top:-5%;right:1%;width:13%;transform:rotate(16deg);filter:drop-shadow(1px 3px 3px #0004)}
+#bwEntries button:nth-child(3n) .bwPrint{transform:rotate(3deg)}
+#bwEntries button:nth-child(3n+2) .bwPrint{transform:rotate(-1.6deg)}
+#bwEntries button:nth-child(3n+2) .bwPrint:before{transform:rotate(6deg)}
+#bwEntries b,#bwEntries small{display:block;line-height:1.12}
+#bwEntries b,.bwMore{font-size:2.28vw;letter-spacing:-.055em;font-weight:900}
+#bwEntries b{margin:1.8vw 0 .35vw}
+#bwEntries small{font-size:1.56vw;font-weight:700}
+.bwMore{width:100%;border-top:2px solid black;text-align:left;padding-top:1vw}
+.bwMore:hover,.bwPage>a:hover,#bwEntries button:hover b{color:#2635ff}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){#bwEntries button:hover .bwPrint{transform:translateY(-5px)}}
+.bwPage dialog{margin:auto;background:#101010;color:white;width:100vw;height:100dvh;max-width:none;max-height:none}
+.bwPage dialog>div{display:grid;height:100%;grid-template-rows:55px minmax(0,1fr) 70px;padding:0 3vw}
+.bwPage dialog img{width:100%;height:100%;object-fit:contain}
+.bwPage dialog button{justify-self:end;font-size:26px;padding:6px 12px}
+.bwPage footer{display:flex;align-items:center;justify-content:space-between}
+body:has(.bwPage dialog[open]){overflow:hidden}
+@media(max-width:768px){
+.bwPage{padding:2vw 0 6vw}
+.bwPage h1{margin:3vw 0 2vw}
+.bwPage h1 svg{width:59%;height:21vw}
+.bwPage em{font-size:21vw}
+.bwPage>p{font-size:5.8vw}
+#bwEntries{grid-template-columns:1fr 1fr;margin:9vw 1vw 5vw;gap:8vw 5vw}
+#bwEntries button:nth-child(3n+1){grid-column:1/-1}
+.bwPrint{height:49vw;padding:.9vw;box-shadow:0 5px 10px #0003}
+#bwEntries button:nth-child(3n+1) .bwPrint{height:53vw}
+.bwPrint:before{width:19vw}
+#bwEntries b,.bwMore{font-size:4.4vw}
+#bwEntries b{margin:4vw 0 .6vw}
+#bwEntries small{font-size:3.6vw}
+.bwMore{padding-top:2vw}
+}
+
+/* HB layout v2 */
+.bwPage #bwEntries{grid-template-columns:repeat(2,minmax(0,1fr));gap:5vw 5%;margin:5vw 1.5% 3vw}
+.bwPage #bwEntries button:nth-child(n){grid-column:auto;--tilt:-3deg}
+.bwPage #bwEntries button:is(:nth-child(4n+2),:nth-child(4n+3)){--tilt:3deg}
+.bwPage #bwEntries button:nth-child(n) .bwPrint{height:auto;transform:rotate(var(--tilt));padding:clamp(4px,.45vw,10px)}
+.bwPage #bwEntries .bwPrint img{display:block;width:100%;height:auto;object-fit:contain}
+.bwPage #bwEntries .bwPrint:before{width:21%;left:39.5%;height:10%;top:-6%}
+.bwPage #bwEntries .bwPrint svg{width:11%;top:-6%}
+.bwPage #bwEntries b{margin:2.2vw 0 0 1%;font-size:clamp(20px,2.25vw,42px)}
+@media(max-width:768px){
+.bwPage #bwEntries{grid-template-columns:minmax(0,1fr);gap:10vw;margin:10vw 2.5% 6vw}
+.bwPage #bwEntries button:nth-child(odd){--tilt:-3deg}
+.bwPage #bwEntries button:nth-child(even){--tilt:3deg}
+.bwPage #bwEntries b{margin-top:4.7vw;font-size:clamp(19px,5.6vw,32px)}
+}
+@media(hover:hover){.bwPage #bwEntries button:nth-child(n):hover .bwPrint{transform:rotate(0deg)}}
+.bwPage #bwEntries button:nth-child(n):focus-visible .bwPrint{transform:rotate(0deg)}
+@media(prefers-reduced-motion:reduce){.bwPage .bwPrint{transition:none}}

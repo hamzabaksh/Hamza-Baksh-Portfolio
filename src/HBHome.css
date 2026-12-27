@@ -1,0 +1,121 @@
+.hbExtra,.hbSign{color:#101010;text-align:left}
+.hbExtra{margin:clamp(40px,6vw,112px) 0 0;position:relative}
+.hbExtra .hxBio,.hbExtra .hxShow,.hbExtra .hxFoot{border-top:2px solid #111;padding:clamp(30px,4vw,82px) 0;display:block;width:100%;height:auto}
+.hbExtra .hxBio,.hxSplit{display:grid;grid-template-columns:40% 1fr;gap:5%;align-items:start}
+.hbExtra .hxTag,.hxInfo small{font-size:clamp(12px,1vw,18px);text-transform:uppercase;letter-spacing:.09em;font-weight:850}
+.hxTag:before{content:'';display:inline-block;background:#2635ff;width:.7em;height:.7em;border-radius:50%;margin-right:9px}
+.hbExtra h2,.hbExtra .hxTalk{font-size:clamp(38px,5.5vw,118px);font-weight:900;letter-spacing:-.065em;line-height:1.08;margin:0}
+.hbExtra .hxBio h2{margin-top:10px;font-size:clamp(38px,4.8vw,96px)}
+.hbExtra em{font:italic 1.07em/1 Georgia,serif;letter-spacing:-.065em;color:#2635ff}
+.hbExtra p{font-size:clamp(19px,1.85vw,38px);line-height:1.35;margin:0;letter-spacing:-.025em;font-weight:500;max-width:52ch}
+.hbExtra .hxLink,.hbSign a,.hbSign button{font-size:clamp(15px,1.2vw,23px);font-weight:750;white-space:nowrap;color:inherit}
+.hbExtra .hxLink{display:inline-block;border-bottom:1px solid;padding:6px 0}
+.hbExtra .hxBio a{margin-top:15px}
+.hxHeading,.hxInfo,.hbExtra .hxTalk,.hbSign,.hbSign nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.hxHeading{margin-bottom:clamp(24px,3vw,60px);flex-wrap:wrap}
+.hxList button{width:100%;display:flex;align-items:center;gap:1vw;font-size:clamp(21px,2.65vw,54px);font-weight:800;letter-spacing:-.05em;border-top:1px solid #171717;padding:.77em 0;color:inherit;text-align:left}
+.hxList button:last-child{border-bottom:1px solid #171717}
+.hxList small{font-size:.48em;letter-spacing:0}
+.hxList b{margin-left:auto;font-weight:500}
+.hxList button[aria-pressed=true],.hxList button:hover,.hbExtra .hxLink:hover,.hbSign a:hover,.hbSign button:hover{color:#2635ff}
+.hxCover{position:relative;display:block;aspect-ratio:2;overflow:hidden;border-radius:14px;container-type:size;background:#e7e1d7}
+.hxCover span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max(100cqw,var(--fit));aspect-ratio:var(--ratio);background-image:url('/images/hb-dev-covers-v4.png');background-repeat:no-repeat}
+.hxArt0>span{--ratio:719/319;--fit:225.392cqh;background-size:213.63% 321.004%;background-position:4.162% 26.525%}
+.hxArt1>span{--ratio:717/319;--fit:224.765cqh;background-size:214.226% 321.004%;background-position:95.726% 26.525%}
+.hxArt4>span{--ratio:461/277;--fit:166.426cqh;background-size:333.189% 369.675%;background-position:97.023% 85.944%}
+.hxInfo{margin-top:14px}
+.hxInfo small{color:#2635ff}
+.hbExtra .hxInfo p{font-size:clamp(16px,1.35vw,26px);margin-top:4px}
+.hbExtra .hxFoot{padding:0}
+.hbExtra .hxTalk{font-size:clamp(54px,13.3vw,270px);padding:.2em 0 .32em;color:#101010}
+.hxTalk b{display:grid;place-items:center;width:1.32em;height:1.32em;background:#2635ff;color:white;font-size:.65em;border-radius:50%;font-weight:400}
+.hxTalk:hover b{background:black}
+.hbSign,.hbC footer.hbContactSign{width:100%;border-top:1.5px solid #111;padding:24px 0;flex-wrap:wrap}
+.hbC footer.hbContactSign{display:block}
+.hbContactSign .hbSign{border:0;padding:0}
+.hbSign .hbSeal{font-size:clamp(36px,4vw,80px);letter-spacing:-.1em;font-weight:950;line-height:1}
+.hbSeal span{color:#2635ff}
+.hbCredit{font-size:clamp(15px,1.28vw,24px);font-weight:800;margin-right:auto}
+.hbSign .hbCredit small{display:block;font-size:.86em;font-weight:500;margin-top:3px;color:#48453e}
+.hbSign nav{gap:1.5vw;flex-wrap:wrap}
+.hbSign button{margin-left:2vw}
+@media(max-width:760px){
+.hbExtra .hxBio,.hxSplit{grid-template-columns:1fr;gap:22px}
+.hxHeading{gap:8px}
+.hxList button{gap:14px}
+.hxInfo{align-items:flex-start}
+.hbSign{gap:14px}
+.hbSign nav{width:100%;gap:9px;order:3}
+.hbSign button{margin:0}
+.hbSign a,.hbSign button{font-size:14px}
+.hbExtra .hxTalk{font-size:15vw}
+}
+
+/* HB final responsive footer */
+.hbExtra .hxFoot.hbFinalFoot{padding:0;margin:0;display:block;border-top:1.5px solid #111}
+.hbExtra .hfActions{display:grid;gap:clamp(12px,1.1vw,22px);padding:clamp(18px,2.5vw,46px) 0}
+.hbExtra .hfCard{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;gap:18px;width:100%;min-height:clamp(200px,19vw,370px);border-radius:clamp(14px,1.4vw,24px);padding:clamp(22px,3vw,56px);box-sizing:border-box;text-decoration:none;overflow:hidden}
+.hbExtra .hfTalk{background:#2635ff;color:#fff}
+.hbExtra .hfBeyond{border:1.5px solid #111;background-color:#f4f1e7;background-image:linear-gradient(90deg,#f4f1e7 0%,#f4f1e7 25%,#f4f1e7d9 40%,#f4f1e718 68%,transparent 100%),url('/images/hb-footer-travel.webp');background-repeat:no-repeat;background-position:center,right 65%;background-size:100% 100%,72% auto;color:#111}
+.hfCardText{position:relative;min-width:0;z-index:1}
+.hbExtra .hfCard strong{display:block;font-size:clamp(46px,8.7vw,160px);font-weight:900;line-height:.94;letter-spacing:-.075em;color:inherit}
+.hbExtra .hfCard strong em{font:italic 1.07em/.92 Georgia,serif;letter-spacing:-.07em;color:#2635ff}
+.hbExtra .hfTalk strong em{color:inherit}
+.hbExtra .hfCard p{font-size:clamp(16px,1.7vw,30px);font-weight:500;line-height:1.25;letter-spacing:-.025em;margin:clamp(9px,1vw,18px) 0 0;color:inherit}
+.hbExtra .hfArrow{position:relative;z-index:1;display:grid;place-items:center;flex:none;width:clamp(48px,8.4vw,145px);aspect-ratio:1;border-radius:50%;font:400 clamp(30px,5.2vw,96px)/1 Arial,sans-serif;transition:transform .25s,background .25s,color .25s;border:2px solid transparent}
+.hfTalk .hfArrow{background:transparent;color:white;border-color:white}
+.hfBeyond .hfArrow{background:#111;color:white}
+.hfTalk:hover .hfArrow,.hfTalk:focus-visible .hfArrow{background:white;color:#2635ff}
+.hfBeyond:hover .hfArrow,.hfBeyond:focus-visible .hfArrow{background:#2635ff;color:white}
+.hfCard:hover .hfArrow{transform:rotate(-8deg)}
+.hbFinalSignature{width:100%;border-top:1.5px solid #111;color:#111;text-align:left}
+.hbC footer.hbContactSign{display:block;padding:0}
+.hbContactSign .hbFinalSignature{border:0}
+.hbFinalSignature .hfMain{display:grid;grid-template-columns:minmax(0,2fr) minmax(105px,1fr) minmax(155px,1.15fr);gap:clamp(20px,5vw,90px);padding:clamp(26px,3.5vw,66px) 0;align-items:start}
+.hbFinalSignature .hfBrand{display:flex;align-items:flex-start;flex-direction:column;gap:12px}
+.hbFinalSignature .hfMark{color:inherit;font-size:clamp(58px,6.8vw,124px);font-weight:950;letter-spacing:-.105em;line-height:.82;text-decoration:none;white-space:nowrap}
+.hfMark span{color:#2635ff}
+.hbFinalSignature .hfBrand strong{display:block;font-size:clamp(18px,1.8vw,32px);line-height:1.1;font-weight:850;letter-spacing:-.04em}
+.hbFinalSignature .hfBrand p{font-size:clamp(14px,1.24vw,22px);line-height:1.35;font-weight:450;letter-spacing:0;color:#47443c;margin:5px 0 0}
+.hbFinalSignature .hfNav{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.hbFinalSignature .hfNav h3{font-size:clamp(13px,1.05vw,19px);text-transform:uppercase;letter-spacing:.065em;line-height:1.2;font-weight:850;color:#111;margin:0 0 5px}
+.hbFinalSignature .hfNav a{display:inline-flex;align-items:center;gap:9px;color:inherit;font-size:clamp(15px,1.3vw,23px);font-weight:550;line-height:1.3;text-decoration:none}
+.hfSocial svg{width:1.3em;height:1.3em;flex:none;color:#111}
+.hfSocial a span:last-child{font-size:.85em}
+.hbFinalSignature .hfNav a:hover,.hbFinalSignature .hfNav a:focus-visible,.hfMark:hover{color:#2635ff}
+.hbFinalSignature .hfBottom{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #111;padding:16px 0 24px}
+.hbFinalSignature .hfBottom small{font-size:clamp(12px,.98vw,18px);font-weight:500;color:#47443c;line-height:1.4}
+.hbFinalSignature .hfBottom button{display:flex;align-items:center;gap:8px;font-size:clamp(13px,1.05vw,19px);font-weight:750;color:inherit;white-space:nowrap}
+.hfBottom button b{display:grid;place-items:center;border:1px solid #111;width:38px;height:38px;border-radius:50%;font-size:22px;font-weight:500;transition:background .2s,color .2s}
+.hfBottom button:hover b,.hfBottom button:focus-visible b{background:#2635ff;color:white;border-color:#2635ff}
+.hbFinalSignature :is(a,button):focus-visible,.hbExtra .hfCard:focus-visible{outline:2px solid #2635ff;outline-offset:4px}
+@media(min-width:761px) and (max-width:1050px){
+.hbFinalSignature .hfMain{gap:28px}
+.hbExtra .hfCard strong{font-size:8.5vw}
+}
+@media(max-width:760px){
+.hbExtra .hfCard{min-height:clamp(175px,49vw,290px);padding:clamp(16px,5vw,30px);align-items:flex-end;gap:6px;border-radius:14px}
+.hbExtra .hfCardText{align-self:center}
+.hbExtra .hfCard strong{font-size:clamp(44px,12vw,90px);line-height:.92}
+.hbExtra .hfCard strong em{display:block}
+.hbExtra .hfCard p{font-size:clamp(13px,3.8vw,19px);margin-top:12px;letter-spacing:-.02em}
+.hbExtra .hfBeyond{background-size:cover,cover;background-position:center,65% center;background-image:linear-gradient(90deg,#f4f1e7f5 0%,#f4f1e7e8 14%,#f4f1e799 42%,transparent 85%),url('/images/hb-footer-travel.webp')}
+.hbExtra .hfArrow{width:clamp(44px,13vw,72px);font-size:clamp(28px,8.6vw,48px);border-width:1.5px}
+.hbFinalSignature .hfMain{grid-template-columns:repeat(2,minmax(0,1fr));gap:27px 14px;padding:23px 0}
+.hbFinalSignature .hfBrand{grid-column:1/-1;flex-direction:row;align-items:center;gap:14px}
+.hbFinalSignature .hfNav{gap:12px}
+.hbFinalSignature .hfNav a{min-height:28px}
+.hbFinalSignature .hfBottom{padding-bottom:18px}
+.hbFinalSignature .hfBottom button{gap:6px}
+.hfBottom button b{width:31px;height:31px;font-size:19px;flex:none}
+.hfRights{display:none}
+}
+@media(max-width:360px){
+.hbExtra .hfCard{padding:14px}
+.hbExtra .hfCard strong{font-size:40px}
+.hbExtra .hfCard p{font-size:12px}
+.hbFinalSignature .hfBrand p{font-size:12px}
+.hbFinalSignature .hfNav a{font-size:14px}
+.hbFinalSignature .hfBottom small{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.hfArrow,.hfBottom button b{transition:none}.hfCard:hover .hfArrow{transform:none}}

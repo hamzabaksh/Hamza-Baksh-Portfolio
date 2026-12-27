@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+  <style id="hb-loader-style">
+#hbStart{background:#f7f3e9;color:#151515;min-height:100vh;padding:4vw;box-sizing:border-box;font-family:Arial,sans-serif}
+#hbStart header{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid;padding-bottom:20px;margin-bottom:5vw}
+#hbStart strong,#hbNotice strong{font:bold 36px Arial;letter-spacing:-3px}
+#hbStart strong b,#hbNotice strong b{color:#2635ff}
+#hbStart i,#hbStart article>div,html body #root .hbPending{background-color:#e5dfd3;background-image:linear-gradient(105deg,transparent 30%,#fff9 49%,transparent 68%);background-size:250% 100%;animation:hbSweep 1.65s linear infinite}
+#hbStart i{display:block;border-radius:8px;height:clamp(20px,6vw,100px);width:72%;margin-bottom:16px}
+#hbStart i+i{width:44%;height:clamp(14px,2.6vw,44px)}
+#hbStart article{display:grid;grid-template-columns:repeat(4,1fr);gap:2vw;margin-top:5vw}
+#hbStart article>div{border-radius:14px;aspect-ratio:4/5}
+#hbStart[data-page=photography] article,#hbStart[data-page=graphic-design] article{grid-template-columns:repeat(3,1fr)}
+#hbStart[data-page=development] article,#hbStart[data-page=about] article,#hbStart[data-page=contact] article{grid-template-columns:repeat(2,1fr)}
+#hbStart[data-page=films] article{grid-template-columns:1fr}
+#hbStart[data-page=films] article>div,#hbStart[data-page=development] article>div{aspect-ratio:2}
+#hbStart[data-page=films] article>div:nth-child(n+2),#hbStart:is([data-page=about],[data-page=contact]) article>div:nth-child(n+3){display:none}
+html body #root img.hbPending{color:transparent;min-height:36px}
+html body #root :is(.artGrid,.gGrid,.bwPrint,.abGrid) img.hbPending{aspect-ratio:4/3;width:100%}
+html body #root img.hbUnavailable{background:#ebe5db;min-height:40px}
+#hbNotice{position:fixed;z-index:2147483646;bottom:20px;left:50%;transform:translateX(-50%);background:#151515;color:white;border-radius:18px;box-sizing:border-box;width:max-content;max-width:94vw;padding:16px 20px;display:flex;align-items:center;gap:16px;font:16px/1.35 Arial,sans-serif;box-shadow:0 6px 30px #0003}
+#hbNotice[hidden]{display:none}
+#hbNotice button{border:0;background:#2635ff;color:white;font:bold 16px Arial;border-radius:32px;padding:12px 20px;cursor:pointer}
+#hbNotice button:last-child{background:transparent;padding:5px;font-size:22px}
+@keyframes hbSweep{from{background-position:100% 0}to{background-position:-100% 0}}
+@media(max-width:700px){#hbStart article,#hbStart[data-page=graphic-design] article,#hbStart[data-page=photography] article{grid-template-columns:repeat(2,1fr);gap:14px}#hbStart{padding:24px 5vw}#hbStart header{margin-bottom:12vw}#hbStart article{margin-top:10vw}#hbNotice{gap:10px;font-size:14px;padding:12px}#hbNotice strong{display:none}}
+@media(prefers-reduced-motion:reduce){#hbStart i,#hbStart article>div,html body #root .hbPending{animation:none;background-image:none}}
+</style>
+    <title>Hamza Baksh | Developer &amp; Visual Creator</title>
+    <link rel="icon" type="image/svg+xml" href="/hb-favicon.svg">
+    <meta name="description" content="Portfolio of Hamza Baksh, a computer science student, developer and visual creator. Explore AI projects, graphic design, photography and film.">
+    <meta name="theme-color" content="#f4f1e7">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Hamza Baksh">
+    <meta property="og:title" content="Hamza Baksh | Developer &amp; Visual Creator">
+    <meta property="og:description" content="Portfolio of Hamza Baksh, a computer science student, developer and visual creator. Explore AI projects, graphic design, photography and film.">
+    <meta property="og:image" content="/hb-share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Hamza Baksh — Developer &amp; Visual Creator">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Hamza Baksh | Developer &amp; Visual Creator">
+    <meta name="twitter:description" content="Portfolio of Hamza Baksh, a computer science student, developer and visual creator. Explore AI projects, graphic design, photography and film.">
+    <meta name="twitter:image" content="/hb-share.jpg">
+  </head>
+  <body>
+    <div id="root"></div>
+<div id="hbStart" role="status"><header><strong>HB<b>.</b></strong><span>Loading portfolio…</span></header><i></i><i></i><article aria-hidden="true"><div></div><div></div><div></div><div></div></article></div>
+<div id="hbNotice" hidden><strong>HB<b>.</b></strong><span role="status"></span><button type="button">Retry</button><button type="button" aria-label="Dismiss">×</button></div>
+<script>
+(function(){
+const root=document.getElementById('root'),start=document.getElementById('hbStart'),box=document.getElementById('hbNotice')
+start.dataset.page=location.hash.slice(1)
+const say=t=>{box.querySelector('span').textContent=t;box.hidden=false}
+const offline=()=>say('You’re offline. Check your connection.')
+const failed=new Set()
+let ready=false
+function check(el){
+ if(!el.matches('img,video'))return
+ const img=el.tagName==='IMG'
+ const pending=img?!el.complete:el.readyState<1&&!el.error
+ const bad=img?!!(el.complete&&!el.naturalWidth&&el.getAttribute('src')):!!el.error
+ el.classList.toggle('hbPending',pending)
+ el.classList.toggle('hbUnavailable',bad)
+ if(bad&&img){if(!failed.has(el)&&navigator.onLine)say('An image couldn’t load.');failed.add(el)}
+ else failed.delete(el)
+ if(ready&&navigator.onLine&&!failed.size)box.hidden=true
+}
+function scan(el){
+ if(el.nodeType!==1)return
+ check(el);el.querySelectorAll('img,video').forEach(check)
+}
+function mounted(){
+ if(!ready&&root.firstElementChild){ready=true;start.remove();if(navigator.onLine&&!failed.size)box.hidden=true}
+}
+new MutationObserver(changes=>{
+ for(const el of failed)if(!root.contains(el))failed.delete(el)
+ for(const change of changes)if(change.type==='attributes')check(change.target);else change.addedNodes.forEach(scan)
+ mounted()
+ if(ready&&!failed.size&&navigator.onLine)box.hidden=true
+}).observe(root,{subtree:true,childList:true,attributes:true,attributeFilter:['src','srcset','poster']})
+for(const event of ['load','error','loadedmetadata','loadstart'])root.addEventListener(event,e=>check(e.target),true)
+function retry(){
+ if(!navigator.onLine){offline();return}
+ if(!ready){location.reload();return}
+ box.hidden=true
+ for(const el of Array.from(failed)){
+  failed.delete(el)
+  if(el.isConnected)el.src=el.src
+ }
+}
+box.querySelector('button').onclick=retry
+box.lastElementChild.onclick=()=>box.hidden=true
+window.addEventListener('offline',offline)
+window.addEventListener('online',()=>{if(ready)retry();else box.hidden=true})
+if(!navigator.onLine)offline()
+mounted();scan(root)
+setTimeout(()=>{if(!ready&&navigator.onLine)say('Taking longer than usual. Try again?')},15000)
+if('serviceWorker' in navigator&&location.protocol==='https:'&&!document.querySelector('script[src*="@vite/client"]')&&!location.hostname.endsWith('.devtunnels.ms')){
+ window.addEventListener('load',async()=>{
+  try{const worker=navigator.serviceWorker,reg=await worker.getRegistration()
+   if(!reg||reg.active?.scriptURL===location.origin+'/hb-offline.js')await worker.register('/hb-offline.js')
+  }catch{}
+ })
+}
+})()
+</script>
+    <script type="module" src="/src/main.tsx"></script>
+  <form hidden name="hb-inquiry" data-netlify="true" method="POST"><input name="name"><input name="email" type="email"><input name="project"><textarea name="note"></textarea></form>
+</body>
+</html>

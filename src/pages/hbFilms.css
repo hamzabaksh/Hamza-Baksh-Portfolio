@@ -1,0 +1,41 @@
+.hbFilms{padding-bottom:3vw}
+.fLine,.hbFilms h1,.fTabs,.fStrip{display:flex;align-items:center;gap:1vw}
+.fLine{padding:1vw 0;font-size:clamp(15px,1.55vw,34px);font-weight:900}
+.fLine>:first-child{margin-right:auto}
+.hbFilms h1 svg{width:28%;height:8.7vw;font-family:Anton,sans-serif;fill:currentColor}
+.hbFilms em{font:italic 8.6vw/1 Georgia,serif;letter-spacing:-.065em;color:#2635ff;white-space:nowrap}
+.fTabs{flex-wrap:wrap;margin:1vw 0 1.4vw}
+.fTabs button{font-size:clamp(14px,1.4vw,28px);font-weight:700;border:1.5px solid #111;border-radius:40px;padding:.32em 1.25em}
+.fTabs button:hover,.fLine button:hover{background:#2635ff;color:black}
+.fHero{aspect-ratio:3.53;border:1px solid #1113;overflow:hidden}
+.fHero button,.fHero img,.fHero video,.fStrip img{width:100%;height:100%;display:block}
+.fHero img,.fStrip img{object-fit:cover}
+.fHero video{background:black;object-fit:contain}
+.fHero button,.fStrip button{position:relative}
+.fHero b,.fHero span{position:absolute;top:5%;left:2%;text-transform:uppercase;letter-spacing:.22em;text-shadow:0 2px 5px black;font-size:clamp(12px,1.25vw,24px)}
+.fHero span{left:auto;right:1%;font-size:24px}
+.fLine h2{font-size:clamp(21px,2.35vw,44px);letter-spacing:-.045em}
+.fLine button{border:1px solid;border-radius:50%;width:clamp(35px,3vw,56px);aspect-ratio:1}
+.fStrip{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:1%}
+.fStrip button{flex:0 0 24.25%;aspect-ratio:1.9;overflow:hidden;border-radius:6px;scroll-snap-align:start;border:1px solid #1113}
+.fStrip [aria-pressed=true]{outline:3px solid #2635ff;outline-offset:-3px}
+.fStrip span{position:absolute;bottom:7%;right:4%;font-size:clamp(12px,1vw,22px);border-radius:30px;background:#000c;padding:3px 10px}
+.fReturn{margin-top:16px}
+.hbFilms dialog{margin:auto;background:black;color:white;max-width:none;max-height:none;width:100vw;height:100dvh}
+.hbFilms dialog img{width:100%;height:100%;object-fit:contain}
+.hbFilms dialog button{position:absolute;right:12px;top:12px;background:#000b;padding:12px;border-radius:50%}
+@media(max-width:768px){
+.fLine{padding:3vw 0;gap:3vw}
+.hbFilms h1 svg{width:40%;height:15vw}
+.hbFilms em{font-size:9.1vw;letter-spacing:-.075em}
+.fTabs{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4vw;margin:3vw 0}
+.fTabs button{font-size:3.25vw;padding:.44em 0}
+.fHero{aspect-ratio:1.7;border-radius:9px}
+.fHero b{left:4%}
+.fStrip{gap:2%}
+.fStrip button{flex-basis:49%;aspect-ratio:.61}
+.fStrip span{top:4%;bottom:auto}
+}
+
+/* HB films light */
+.hbFilms{color:#111}.hbFilms .fTabs button[aria-pressed=true]{background:#111;color:white}.hbFilms :is(.fTabs button,.fLine button):hover{background:#2635ff;color:white;border-color:#2635ff}.hbFilms :is(.fHero b,.fHero span,.fStrip span){color:white}

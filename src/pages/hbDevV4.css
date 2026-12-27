@@ -1,0 +1,81 @@
+@media(min-width:769px){.portfolio .showcase .smiley{top:-16%;left:48%;width:5.2vw}}
+.hbDev{padding-bottom:5vw;color:black}
+.hbDev .crumb,.hbDev .dialogHead{display:flex;justify-content:space-between;align-items:center;font-weight:900;font-size:clamp(15px,1.55vw,28px);padding:1vw 0}
+.hbDev h1{display:flex;align-items:center;gap:1%;margin:0}
+.hbDev h1 svg{width:73%;height:11.8vw;font-family:Anton,sans-serif;overflow:visible}
+.hbDev em{font:italic 700 12.3vw/.93 Georgia,serif;letter-spacing:-.1em;color:#2635ff;white-space:nowrap}
+.hbDev .strap,.hbDev h3{font-size:3.1vw;letter-spacing:-.05em;line-height:1.15;font-weight:900}
+.hbDev .strap{margin-top:.5vw}
+.hbDev .filters{display:flex;gap:1vw;margin:1.4vw 0 2vw}
+.hbDev .filters button,.hbDev .visit{display:inline-block;border:2px solid black;border-radius:40px;padding:.42em 1.42em;font-size:1.5vw;font-weight:700;line-height:1.1}
+.hbDev [aria-pressed=true],.hbDev .visit{background:black;color:white}
+.hbDev .visit{margin-top:1em;padding:.6em 1.2em}
+.hbDev button:hover,.hbDev a:hover{color:#2635ff}
+.hbDev .visit:hover,.hbDev button[aria-pressed=true]:hover{background:#2635ff;color:white}
+.dvInfo{display:flex;flex-direction:column;align-items:flex-start;gap:12px;font-size:clamp(16px,1.3vw,21px);line-height:1.4;min-width:0}
+.dvInfo small,.dvTop b{font-size:13px;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.hbDev .dvInfo strong,.hbDev .dvInfo h2{font-size:clamp(30px,3.4vw,60px);line-height:1;letter-spacing:-.055em;margin:0;overflow-wrap:anywhere}
+.hbDev .dvInfo p{margin:0;font-size:inherit}
+.dvInfo b,.hbDev .dvInfo a{display:inline-flex;align-items:center;gap:8px;font-weight:700}
+.hbDev .dvInfo a{background:black;color:white;padding:12px 20px;border-radius:50px}
+.hbDev .dvInfo a:hover{background:#2635ff}
+.hbDev dialog{position:fixed;inset:0;margin:auto;width:min(1180px,94vw);max-width:96vw;max-height:92dvh;padding:0;border:0;border-radius:20px;background:#f7f3e9;color:#111;overscroll-behavior:contain}
+.hbDev dialog::backdrop{background:#101014a8;backdrop-filter:blur(5px)}
+body:has(.hbDev dialog[open]){overflow:hidden}
+.dvBar{display:flex;gap:8px;align-items:center;font-size:15px}
+.dvBar b{margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dvBar button{display:grid;place-items:center;width:40px;height:40px;flex:none;border-radius:50%;border:1px solid}
+.dvTop{position:sticky;top:0;background:#f7f3e9;padding:12px 3%;border-bottom:1px solid #0003;z-index:2}
+.dvBody{display:grid;grid-template-columns:31% minmax(0,1fr);gap:4%;padding:3%;align-items:center}
+.dvBody .dvInfo{gap:20px}
+.dvGallery{min-width:0;display:grid;grid-template-columns:100%;gap:14px}
+.hbDev .dvStage{width:100%;height:min(49dvh,42vw);background:#e5e2d9;overflow:auto;border-radius:12px;cursor:zoom-in;display:block}
+.dvStage img{display:block;width:100%;height:100%;object-fit:contain}
+.hbDev .dvZoom{cursor:zoom-out}
+.dvZoom img{width:155%;max-width:none;height:auto}
+.dvStrip{display:flex;gap:8px;overflow:auto}
+.hbDev .dvStrip button{flex:none;width:78px;height:52px;padding:3px;border:2px solid transparent;border-radius:8px}
+.hbDev .dvStrip button[aria-pressed=true]{background:none;border-color:#2635ff}
+.dvStrip img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:4px}
+@media(max-width:768px){
+.hbDev .strap{font-size:4.4vw}
+.hbDev .filters{justify-content:space-between;gap:3px;margin:16px 0;flex-wrap:wrap}
+.hbDev .filters button{font-size:clamp(12px,3.5vw,17px);padding:.6em .65em;border-width:1.5px}
+.dvBody{display:flex;flex-direction:column;align-items:stretch;gap:18px}
+.dvBody{padding:16px}
+.dvBody .dvInfo{display:grid;grid-template-columns:68px 1fr;gap:12px;align-items:center}
+.dvBody .dvLogo{width:68px}
+.dvBody .dvInfo h2{font-size:26px}
+.dvInfo p,.dvInfo a{grid-column:1/-1;justify-self:start}
+.hbDev .dvStage{height:34dvh}
+.dvTop b{font-size:11px}
+}
+
+.hbDev .dvTools,.dvCaption{display:flex;align-items:center;justify-content:space-between}
+.dvTools strong{font-size:clamp(15px,1.75vw,32px);letter-spacing:-.035em}
+.dvTools strong span{color:#2635ff}
+.dvGrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.3vw}
+.hbDev .dvCard{grid-column:span 3;display:block;text-align:left;min-width:0;color:#101010;padding:0}
+.dvAll .dvCard:nth-child(n+3){grid-column:span 2;border-top:1.5px solid black;padding-top:1.4vw}
+.dvCover{display:grid;place-items:center;overflow:hidden;position:relative;aspect-ratio:2.2;border-radius:clamp(8px,.8vw,16px);container-type:size;background:#e8e4da}
+.dvAll .dvCard:nth-child(n+3) .dvCover,.dvPic2,.dvPic3,.dvPic4{aspect-ratio:1.65}
+.dvCover>span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:max(100cqw,var(--fit));aspect-ratio:var(--ratio);background-image:url('/images/hb-dev-covers-v4.png');background-repeat:no-repeat}
+.dvLogo{display:grid;place-items:center;width:clamp(42px,4.6vw,86px);aspect-ratio:1;flex:none;font-size:30px;font-weight:bold;overflow:hidden;border-radius:14%}
+.dvLogo img{display:block;width:100%;height:100%;min-height:0;min-width:0;object-fit:contain;mix-blend-mode:multiply}
+.dvCaption{gap:1.1vw;padding:1vw .25vw}
+.dvLabel{flex:1;border-left:1px solid;padding-left:1.2vw;line-height:1.1}
+.dvLabel strong{display:block;font-size:clamp(18px,2.15vw,44px);letter-spacing:-.05em;font-weight:900}
+.dvAll .dvCard:nth-child(n+3) strong{font-size:clamp(17px,1.83vw,36px)}
+.dvLabel small{display:block;font-size:clamp(11px,.93vw,18px);letter-spacing:.07em;text-transform:uppercase;margin-top:.4em;font-weight:700}
+.dvArrow{display:grid;place-items:center;width:clamp(34px,3vw,58px);aspect-ratio:1;border:1.6px solid;border-radius:50%}
+.hbDev .dvCard:hover{color:black}
+.dvCard:is(:hover,:focus-visible) .dvArrow{background:#2635ff;border-color:#2635ff;color:white}
+@media(prefers-reduced-motion:no-preference){.dvCover>span{transition:transform .4s}.dvCard:hover .dvCover>span{transform:translate(-50%,-50%) scale(1.04)}}
+@media(max-width:900px){.dvTools strong{display:none}.hbDev .filters{width:100%}.dvGrid{display:block}.hbDev .dvCard{width:100%;margin-bottom:16px}.dvCaption{padding:12px 0;gap:12px}.dvLabel{padding-left:12px}.hbDev .dvLabel strong,.dvAll .dvCard:nth-child(n+3) strong{font-size:clamp(20px,5vw,32px)}.dvAll .dvCard:nth-child(n+3){border:0;padding:0}.dvCard .dvCover,.dvAll .dvCard:nth-child(n+3) .dvCover{aspect-ratio:2}}
+.dvPic0>span{--ratio:719/319;--fit:225.39185cqh;background-size:213.63004% 321.00313%;background-position:4.16157% 26.52482%}
+.dvPic1>span{--ratio:717/319;--fit:224.76489cqh;background-size:214.22594% 321.00313%;background-position:95.72650% 26.52482%}
+.dvPic2>span{--ratio:462/277;--fit:166.78700cqh;background-size:332.46753% 369.67509%;background-position:3.07263% 85.94378%}
+.dvPic3>span{--ratio:478/277;--fit:172.56318cqh;background-size:321.33891% 369.67509%;background-position:50.09452% 85.94378%}
+.dvPic4>span{--ratio:461/277;--fit:166.42599cqh;background-size:333.18872% 369.67509%;background-position:97.02326% 85.94378%}
+.dvGrid:not(.dvAll) .dvCard .dvCover{aspect-ratio:2}.dvGrid:not(.dvAll) .dvCard:only-child{grid-column:1/-1;width:min(100%,850px);justify-self:center}
+.dvLabel{min-width:0}.hbDev .dvLabel small{display:block;text-transform:none;letter-spacing:0;font-size:clamp(14px,1.05vw,19px);font-weight:450;line-height:1.35;color:#423f39;margin-top:5px;white-space:normal;text-align:left}

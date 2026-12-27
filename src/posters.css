@@ -1,0 +1,19 @@
+.showcase .development{--art:url('/images/posters/development.png');--angle:6deg;--label:"01  DEVELOPMENT ↗";--paper:#191919}
+.showcase .graphic{--art:url('/images/posters/graphic.png');--angle:-6deg;--label:"02  GRAPHIC DESIGN ↗";--paper:#2635ff;padding:0}
+.showcase .photography{--art:url('/images/posters/photography.png');--angle:6deg;--label:"03  PHOTOGRAPHY ↗";--paper:#f3eadc}
+.showcase .video{--art:url('/images/posters/video.png');--angle:-7deg;--label:"04  VIDEO EDITING ↗";--paper:#ffcc00}
+.showcase .project-card{overflow:visible;background:var(--paper)}
+.showcase .project-card>*{display:none}
+.showcase .project-card::before{content:"";position:absolute;inset:0;background:var(--art) center/contain no-repeat}
+.showcase .project-card::after{content:var(--label);position:absolute;top:calc(100% + 1.8vw);left:0;width:100%;text-align:center;color:#101010;font:400 1.55vw/1.2 Anton,sans-serif;transform:rotate(var(--angle));transition:transform .45s;white-space:nowrap}
+.showcase .project-card:is(:hover,:focus-visible)::after{transform:none}
+.showcase .project-card:focus-visible{outline:3px solid blue;outline-offset:3px}
+.portfolio .showcase{margin-bottom:4vw}
+@media(max-width:768px){
+.portfolio .showcase{row-gap:12vw;margin-bottom:7vw}
+.showcase .development,.showcase .photography{--angle:5deg}
+.showcase .video{--angle:-5deg}
+.showcase .project-card::after{top:calc(100% + 3vw);font-size:3.45vw}
+.showcase .development::before,.showcase .video::before,.showcase .graphic::before{background:var(--art) center/contain no-repeat}
+.portfolio .showcase .smiley{top:38%;width:10vw}
+}

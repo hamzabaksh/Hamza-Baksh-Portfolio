@@ -1,0 +1,52 @@
+.hbC{padding:1vw .6vw;font-size:clamp(16px,1.5vw,28px)}
+.hbC a,.hbC button{font-weight:700}
+.hbC a:hover,.hbC button:hover,.hbIG{color:#2635ff}
+.portfolio:has(.hbC) .desktop-nav button:last-child{box-shadow:0 4px #2635ff}
+.cGrid{display:grid;grid-template-columns:54% 46%;position:relative;padding:3vw 0 4vw}
+.cGrid section{padding-right:4vw}
+.hbC h1{position:relative;display:flex;align-items:center;font:400 14vw/1 Anton,sans-serif;letter-spacing:-.045em}
+.hbC em{font:italic 17vw/.85 Georgia,serif;letter-spacing:-.1em;color:#172aff}
+.hbC i{width:14%;position:absolute;right:1%;top:-14%;border-radius:50%;background:#ffe600;border:2px solid white;box-shadow:0 4px 7px #0004;transform:rotate(14deg)}
+.hbC .plane{position:absolute;width:38%;right:5%;top:-1vw}
+.hbC h2{font:italic 4vw Georgia,serif;color:#172aff;letter-spacing:-.05em;margin:3vw 0 1vw}
+.hbC p{font-size:1.25em;line-height:1.3;max-width:39ch}
+.cMail,.cSocial,.hbC footer,.hbC dialog div,.hbC dialog a{display:flex;align-items:center;justify-content:space-between;gap:1vw}
+.cMail{margin:2vw 0 1vw;justify-content:start}
+.cMail a{font-size:2.95vw;letter-spacing:-.06em;font-weight:900;text-decoration:underline;text-underline-offset:.15em}
+.cSocial{margin-top:2.5vw}
+.cSocial>*{border-bottom:1px solid;padding-bottom:.2em}
+.hbC form{border-left:2px solid;padding-left:3vw;margin-top:11vw}
+.hbC h3{font-size:2.35em;font-weight:900;letter-spacing:-.055em}
+.hbC :is(input,select,textarea){display:block;width:100%;background:transparent;border-bottom:2px solid black;border-radius:0;padding:1em 0;font:inherit}
+.hbC ::placeholder{color:#414141}
+.hbC textarea{height:7em;margin-bottom:1em}
+.hbC form button{background:black;color:white;border-radius:50px;padding:.6em 1.4em}
+.hbC form button:hover{background:#2635ff}
+.hbC footer{border-top:2px solid;padding:1em 0}
+.hbC dialog{position:fixed;inset:auto;margin:0;max-height:90dvh;width:min(335px,92vw);background:#fff7ee;color:black;border-radius:18px;padding:15px 19px 8px;box-shadow:0 12px 46px #0004;font-size:16px}
+.hbC dialog::backdrop{backdrop-filter:blur(5px);background:#1112}
+body:has(.hbC dialog[open]){overflow:hidden}
+.hbC dialog div{font-weight:900;font-size:21px;margin-bottom:10px}
+.hbC dialog a{border-top:1px solid #0003;padding:10px 0;gap:12px}
+.hbC dialog a svg{padding:8px;color:white;background:#e53382;border-radius:50%}
+.hbC dialog a:nth-of-type(2) svg{background:#2635ff}
+.hbC dialog a:last-child svg{background:#7630d9}
+.hbC dialog span{flex:1}
+.hbC small{display:block;font-size:14px;font-weight:400}
+@media(max-width:768px){
+.hbC{padding:3vw 0}
+.cGrid{display:block;padding:5vw 0}
+.cGrid section{padding:0}
+.hbC h1{display:block;font-size:24vw;width:60%}
+.hbC em{display:block;font-size:29vw}
+.hbC i{width:21%;top:-1%;right:-4%}
+.hbC .plane{width:43%;top:27vw;right:0}
+.hbC h2{font:900 7vw 'DM Sans',sans-serif;color:black;letter-spacing:-.06em;margin:6vw 0 2vw}
+.hbC p{display:none}
+.cMail a{font-size:6.5vw;color:#2635ff}
+.cSocial{font-size:4vw;margin-top:6vw}
+.hbC form{margin-top:7vw;padding:4vw 0 0;border:0;border-top:2px solid}
+.hbC h3{font-size:8vw}
+.hbGallery .gTop,.hbPhoto .phNav{flex-wrap:wrap}
+.hbIG{order:3;width:100%;font-size:14px}
+}

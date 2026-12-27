@@ -1,0 +1,72 @@
+.portfolio:has(.hbAbout) .desktop-nav button:first-of-type{box-shadow:0 4px #2635ff}
+.hbAbout{color:black;padding:1vw .7vw 3vw;font-weight:700;font-size:clamp(15px,1.7vw,34px)}
+.abGrid{display:grid;grid-template-columns:49% 48%;justify-content:space-between;align-items:center;margin:2.3vw 0 4vw}
+.abGrid h1{display:flex;align-items:center;gap:.4vw}
+.abGrid h1 svg{width:66%;height:12.8vw;font-family:Anton,sans-serif}
+.abGrid em,.abBio p,.abDetails a{font:italic 3.7vw/1 Georgia,serif;color:#182cff;letter-spacing:-.055em}
+.abGrid em{font-size:15.5vw;line-height:.85;letter-spacing:-.09em}
+.abGrid figure{grid-column:2;grid-row:1/3;position:relative;transform:rotate(-3deg);filter:drop-shadow(3px 8px 6px #0003);margin-right:1vw}
+.abGrid figure div{background:white;padding:1.1%;aspect-ratio:1.23;clip-path:polygon(8% 0,100% 0,100% 100%,0 100%)}
+.abGrid figure img{height:100%;width:100%;object-fit:cover;object-position:50% 29%;filter:grayscale(1) contrast(1.11);clip-path:polygon(8% 0,100% 0,100% 100%,0 100%)}
+.abSticker{position:absolute;width:14%;top:-3%;right:5%;transform:rotate(17deg);filter:drop-shadow(2px 4px 3px #0004)}
+.abBio h2,.abDetails h3{font-size:4.55vw;font-weight:900;letter-spacing:-.065em;line-height:1.05;margin:2vw 0 1vw}
+.abBio a{display:inline-block;background:black;color:white;padding:.45em 1.35em;border-radius:60px;margin-top:2.2vw;font-size:1.95vw}
+.abBio a:hover{background:#2635ff}
+.abDetails{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid;padding-top:2vw}
+.abDetails section{padding-right:2vw}
+.abDetails section+section{border-left:2px solid;padding-left:3vw}
+.abDetails h3{margin:0 0 1vw;font-size:3.7vw}
+.abDetails p{font-size:2vw;font-weight:500;line-height:1.32}
+.abDetails a{font-size:2.65vw}
+.abDetails a:hover{text-decoration:underline}
+@media(max-width:768px){
+.hbAbout{padding:2vw 0 6vw}
+.abGrid{display:block;margin:3vw 0 4vw}
+.abGrid h1 svg{height:24vw;width:62%}
+.abGrid em{font-size:32vw}
+.abGrid figure{margin:5vw 3vw 7vw 1.5vw;transform:rotate(-3.6deg)}
+.abGrid figure div{aspect-ratio:1.6}
+.abGrid figure div,.abGrid figure img{clip-path:none}
+.abGrid figure img{object-position:50% 23%}
+.abSticker{right:-1%;top:-4%}
+.abBio h2{font-size:9.7vw}
+.abBio p{font-size:6.65vw}
+.abBio a{font-size:4vw;margin-top:4vw}
+.abDetails{display:block;padding:0}
+.abDetails section,.abDetails section+section{padding:3.6vw 0;border-left:none;display:grid;grid-template-columns:41% 59%;align-items:center}
+.abDetails section+section{border-top:1px solid}
+.abDetails h3{font-size:5.8vw;margin:0}
+.abDetails p{font-size:3.6vw;border-left:1px solid;padding-left:4vw}
+.abDetails a{font-size:4.5vw}
+}
+.abGrid figure div{position:relative}.abGrid figure img{position:absolute;inset:1.2% 1%;width:98%;height:97.6%}
+
+.hbAbout .abStoryV2 p{font-size:clamp(28px,3.15vw,68px);line-height:1.06}
+.abLinks,.abEnd{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.abLinks{margin-top:26px}
+.abLinks a,.abEnd a{display:inline-block;font-size:clamp(16px,1.4vw,28px);line-height:1.25;margin:0;padding:.72em 1.25em;border:2px solid black;border-radius:50px;background:black;color:white}
+.abLinks a+a{background:transparent;color:black}
+.abLinks a:hover,.abEnd a:hover,.abLinks a:focus-visible,.abEnd a:focus-visible{background:#2635ff;color:white;border-color:#2635ff}
+.abFacts,.abRow,.abEnd{border-top:2px solid #111;padding:clamp(24px,3vw,60px) 0;margin:0}
+.abFacts{display:grid;grid-template-columns:repeat(4,1fr)}
+.abFacts div+div{border-left:1px solid;padding-left:2vw}
+.abFacts dt,.abSchools small,.abRow h3 span{font-size:clamp(12px,.94vw,17px);text-transform:uppercase;letter-spacing:.08em;color:#2635ff;font-weight:800}
+.abFacts dd,.abRow h4{font-size:clamp(19px,2.05vw,38px);letter-spacing:-.04em;margin:8px 0;line-height:1.1;font-weight:850}
+.abRow{display:grid;grid-template-columns:30% 1fr;gap:4%}
+.abRow h3,.abEnd h3{font-size:clamp(32px,3.6vw,76px);font-weight:900;line-height:1.04;letter-spacing:-.055em;margin:0}
+.abRow h3 span{display:block;margin-bottom:12px}
+.abRow p{font-size:clamp(17px,1.5vw,28px);line-height:1.5;max-width:60ch;font-weight:450;margin:0}
+.abRow blockquote,.abRow .abMore{display:block;font:italic clamp(28px,2.9vw,60px)/1.1 Georgia,serif;letter-spacing:-.045em;color:#2635ff;margin:18px 0 0}
+.abSchools{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.abPractice article+article{border-top:1px solid #0004;margin-top:22px;padding-top:22px}
+.abPractice a{display:inline-block;font-size:clamp(22px,2vw,40px);font-weight:850;letter-spacing:-.035em;margin-bottom:8px}
+.abRow a:hover{color:#2635ff;text-decoration:underline}
+.abEnd{justify-content:space-between}
+@media(max-width:768px){
+.abFacts{grid-template-columns:1fr 1fr;row-gap:24px}
+.abFacts div:nth-child(odd){border:0;padding:0}
+.abFacts div:nth-child(even){padding-left:14px}
+.abRow,.abSchools{grid-template-columns:1fr;gap:22px}
+.abLinks{gap:8px}.abLinks a{font-size:15px;padding:.7em .88em}
+.abEnd{gap:18px}
+}
