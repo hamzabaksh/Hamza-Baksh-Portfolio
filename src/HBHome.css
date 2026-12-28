@@ -119,3 +119,33 @@
 .hbFinalSignature .hfBottom small{font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){.hfArrow,.hfBottom button b{transition:none}.hfCard:hover .hfArrow{transform:none}}
+
+.hbFinalSignature .hfExplore{gap:0;align-items:stretch}
+.hbFinalSignature .hfExplore h3{color:#8b6500;margin-bottom:18px}
+.hbFinalSignature .hfExplore a{display:flex;justify-content:space-between;padding:6px 0;min-height:36px;color:#111}
+.hbFinalSignature .hfExplore a+a{border-top:1px solid #0002}
+.hbFinalSignature .hfExplore a[aria-current="page"]{color:#2635ff}
+.hbFinalSignature .hfExplore a[aria-current="page"] span:last-child{font-size:10px}
+.hbC form button[type="submit"] {
+  background: #F6CE42 !important;
+  color: #111 !important;
+  border: 2px solid white !important;
+  box-shadow: 0 0 0 1px #D5B54A;
+  transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+@media (hover: hover) {
+  .hbC form button[type="submit"]:hover:not(:disabled) {
+    background: #FFE574 !important;
+    color: #111 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px #0002;
+  }
+}
+.hbC form button[type="submit"]:active:not(:disabled) {
+  background: #DDAE25 !important;
+  transform: scale(.97);
+}
+.hbC form button[type="submit"]:focus-visible {
+  outline: 2px solid #2635ff;
+  outline-offset: 4px;
+}

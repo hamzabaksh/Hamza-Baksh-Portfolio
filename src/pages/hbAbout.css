@@ -165,3 +165,19 @@
     padding-top: 28px;
   }
 }
+@media (min-width: 900px) {
+  .hbAbout .abPractice {
+    align-items: start;
+    gap: 28px 4vw;
+  }
+  .hbAbout .abPractice > article,
+  .hbAbout .abPractice > article + article {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .hbAbout .abPractice > article:nth-child(n+3) {
+    border-top: 1px solid #0004;
+    padding-top: 28px;
+  }
+}
