@@ -49,10 +49,10 @@ export default function AboutPage(){
   <section className="abRow">
    <h3><span>03</span> What I do</h3>
    <div className="abPractice">
-    <article><a href="#development">Development &amp; AI ↗</a><p>My projects range from Gahana Puzzle, a 20-level pattern game, to AquaMotion AI, a team project exploring how swimmers can review their technique.</p></article>
-    <article><a href="#graphic-design">Design &amp; branding ↗</a><p>I work on interfaces, logos and print layouts. For AL-AROVIAN, I explored how a perfume brand could carry the same look from a poster to an online store.</p></article>
-    <article><a href="#photography">Photography ↗</a><p>I photograph street scenes, architecture and nature, looking for the details that give a place its character.</p></article>
-    <article><a href="#films">Film &amp; editing ↗</a><p>I edit travel reels and project explainers. For JeewanSetu AI, I used simple Hindi narration to explain life insurance through everyday situations.</p></article>
+    <article><a href="#development"><span className="abPracticeLabel">Development &amp; AI</span><span className="abPracticeArrow" aria-hidden="true">↗</span></a><p>My projects range from Gahana Puzzle, a 20-level pattern game, to AquaMotion AI, a team project exploring how swimmers can review their technique.</p></article>
+    <article><a href="#graphic-design"><span className="abPracticeLabel">Design &amp; branding</span><span className="abPracticeArrow" aria-hidden="true">↗</span></a><p>I work on interfaces, logos and print layouts. For AL-AROVIAN, I explored how a perfume brand could carry the same look from a poster to an online store.</p></article>
+    <article><a href="#photography"><span className="abPracticeLabel">Photography</span><span className="abPracticeArrow" aria-hidden="true">↗</span></a><p>I photograph street scenes, architecture and nature, looking for the details that give a place its character.</p></article>
+    <article><a href="#films"><span className="abPracticeLabel">Film &amp; editing</span><span className="abPracticeArrow" aria-hidden="true">↗</span></a><p>I edit travel reels and project explainers. For JeewanSetu AI, I used simple Hindi narration to explain life insurance through everyday situations.</p></article>
    </div>
   </section>
   <section className="abRow">
