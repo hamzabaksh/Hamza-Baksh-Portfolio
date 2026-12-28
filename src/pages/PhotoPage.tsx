@@ -1,572 +1,140 @@
-import {useState,useRef,useEffect} from 'react'
+/* HB Photography — recursive album gallery */
+import {useState,useRef,useEffect,useMemo} from 'react'
+import {photos,type HBPhoto} from './hbPhotoAlbums'
 import './hbPhoto.css'
-const photos:{cat:string;title:string;url:string}[]=[
-  {
-    "cat": "Close-Up",
-    "title": "Close-Up",
-    "url": "/images/Photography/Close-Up/close-up-01.jpg"
-  },
-  {
-    "cat": "Close-Up",
-    "title": "Close-Up",
-    "url": "/images/Photography/Close-Up/close-up-02.jpg"
-  },
-  {
-    "cat": "Close-Up",
-    "title": "Close-Up",
-    "url": "/images/Photography/Close-Up/close-up-03.jpg"
-  },
-  {
-    "cat": "Close-Up",
-    "title": "Close-Up",
-    "url": "/images/Photography/Close-Up/close-up-04.jpg"
-  },
-  {
-    "cat": "Close-Up",
-    "title": "Close-Up",
-    "url": "/images/Photography/Close-Up/close-up-05.jpg"
-  },
-  {
-    "cat": "Close-Up",
-    "title": "Close-Up",
-    "url": "/images/Photography/Close-Up/close-up-06.jpg"
-  },
-  {
-    "cat": "Close-Up",
-    "title": "Close-Up",
-    "url": "/images/Photography/Close-Up/close-up-07.jpg"
-  },
-  {
-    "cat": "Close-Up",
-    "title": "Close-Up",
-    "url": "/images/Photography/Close-Up/close-up-08.jpg"
-  },
-  {
-    "cat": "Flowers",
-    "title": "Flower",
-    "url": "/images/Photography/Flower/flower-01.jpg"
-  },
-  {
-    "cat": "Flowers",
-    "title": "Flower",
-    "url": "/images/Photography/Flower/flower-02.jpg"
-  },
-  {
-    "cat": "Flowers",
-    "title": "Flower",
-    "url": "/images/Photography/Flower/flower-03.jpg"
-  },
-  {
-    "cat": "Flowers",
-    "title": "Flower",
-    "url": "/images/Photography/Flower/flower-04.jpg"
-  },
-  {
-    "cat": "Flowers",
-    "title": "Flower",
-    "url": "/images/Photography/Flower/flower-05.jpg"
-  },
-  {
-    "cat": "Flowers",
-    "title": "Flower",
-    "url": "/images/Photography/Flower/flower-06.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-01.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-02.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-03.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-04.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-05.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-06.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-07.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-08.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-09.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-10.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-11.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-12.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-13.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Lalbagh Palace, Indore",
-    "url": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-14.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-01.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-02.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-03.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-04.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-05.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-06.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-07.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-08.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-09.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-10.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-11.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-12.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-13.jpg"
-  },
-  {
-    "cat": "Museum",
-    "title": "Manav Sanghralaye, Bhopal",
-    "url": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-14.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-01.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-02.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-03.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-04.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-05.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-06.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-07.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-08.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-09.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-10.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-11.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-12.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-13.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-14.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-15.jpg"
-  },
-  {
-    "cat": "Nature",
-    "title": "Nature & Landscape",
-    "url": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-16.jpg"
-  },
-  {
-    "cat": "Sky",
-    "title": "Sky",
-    "url": "/images/Photography/Sky/sky-01.jpg"
-  },
-  {
-    "cat": "Sky",
-    "title": "Sky",
-    "url": "/images/Photography/Sky/sky-02.jpg"
-  },
-  {
-    "cat": "Sky",
-    "title": "Sky",
-    "url": "/images/Photography/Sky/sky-03.jpg"
-  },
-  {
-    "cat": "Sky",
-    "title": "Sky",
-    "url": "/images/Photography/Sky/sky-04.jpg"
-  },
-  {
-    "cat": "Sky",
-    "title": "Sky",
-    "url": "/images/Photography/Sky/sky-05.jpg"
-  },
-  {
-    "cat": "Sky",
-    "title": "Sky",
-    "url": "/images/Photography/Sky/sky-06.jpg"
-  },
-  {
-    "cat": "Sky",
-    "title": "Sky",
-    "url": "/images/Photography/Sky/sky-07.jpg"
-  },
-  {
-    "cat": "Sky",
-    "title": "Sky",
-    "url": "/images/Photography/Sky/sky-08.jpg"
-  },
-  {
-    "cat": "Village",
-    "title": "Village",
-    "url": "/images/Photography/Village/village-01.jpg"
-  },
-  {
-    "cat": "Village",
-    "title": "Village",
-    "url": "/images/Photography/Village/village-02.jpg"
-  },
-  {
-    "cat": "Village",
-    "title": "Village",
-    "url": "/images/Photography/Village/village-03.jpg"
-  },
-  {
-    "cat": "Village",
-    "title": "Village",
-    "url": "/images/Photography/Village/village-04.jpg"
-  },
-  {
-    "cat": "Village",
-    "title": "Village",
-    "url": "/images/Photography/Village/village-05.jpg"
-  },
-  {
-    "cat": "Village",
-    "title": "Village",
-    "url": "/images/Photography/Village/village-06.jpg"
-  },
-  {
-    "cat": "Village",
-    "title": "Village",
-    "url": "/images/Photography/Village/village-07.jpg"
-  },
-  {
-    "cat": "Village",
-    "title": "Village",
-    "url": "/images/Photography/Village/village-08.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Animal",
-    "url": "/images/Photography/Wildlife/Animal/animal-01.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Animal",
-    "url": "/images/Photography/Wildlife/Animal/animal-02.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Animal",
-    "url": "/images/Photography/Wildlife/Animal/animal-03.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Animal",
-    "url": "/images/Photography/Wildlife/Animal/animal-04.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Animal",
-    "url": "/images/Photography/Wildlife/Animal/animal-05.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Animal",
-    "url": "/images/Photography/Wildlife/Animal/animal-06.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Animal",
-    "url": "/images/Photography/Wildlife/Animal/animal-07.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-01.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-02.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-03.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-04.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-05.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-06.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-07.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-08.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-09.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-10.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-11.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-12.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-13.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-14.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-15.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-16.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-17.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-18.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-19.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-20.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-21.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Birds",
-    "url": "/images/Photography/Wildlife/Birds/birds-22.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Reptile",
-    "url": "/images/Photography/Wildlife/Reptile/reptile-01.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Reptile",
-    "url": "/images/Photography/Wildlife/Reptile/reptile-02.jpg"
-  },
-  {
-    "cat": "Wildlife",
-    "title": "Reptile",
-    "url": "/images/Photography/Wildlife/Reptile/reptile-03.jpg"
-  }
-]
+import {HBSlideImage,HBSlideToggle,useHBSlideshow} from './hbSlideshow'
 const cats=['All',...new Set(photos.map(p=>p.cat))]
+const PAGE_SIZE=12
 const num=(n:number)=>String(n).padStart(2,'0')
+const albumKey=(parts:string[])=>JSON.stringify(parts)
+const ALL='all'
+const DIRECT='direct'
+
+function PhotoImage({photo,mode,alt,className}:{photo:HBPhoto;mode:'thumbnail'|'preview'|'original';alt:string;className?:string}){
+ const first=mode==='thumbnail'?photo.thumb:mode==='preview'?photo.preview:photo.url
+ const [src,setSrc]=useState(first)
+ const [failed,setFailed]=useState(false)
+ return failed?<div className="phImageError" role="img" aria-label="Image unavailable">Image unavailable</div>:
+  <img className={className} src={src} alt={alt}
+   loading={mode==='thumbnail'?'lazy':'eager'} decoding="async"
+   fetchPriority={mode==='preview'?'high':mode==='thumbnail'?'low':'auto'}
+   onError={()=>{if(src!==photo.url)setSrc(photo.url);else setFailed(true)}}/>
+}
+
 export default function PhotoPage(){
  const [cat,filter]=useState('All')
+ const [album,setAlbum]=useState(ALL)
  const [i,pick]=useState(0)
- const [limit,more]=useState(6)
  const [zoom,enlarge]=useState(false)
+ const [viewerOpen,setViewerOpen]=useState(false)
  const box=useRef<HTMLDialogElement>(null)
- const start=useRef(0)
- const list=cat==='All'?photos:photos.filter(p=>p.cat===cat)
- const photo=list[i]
- function move(n:number){enlarge(false);pick(v=>(v+n+list.length)%list.length)}
+ const hero=useRef<HTMLButtonElement>(null)
+ const swipeStart=useRef<number|null>(null)
+ const categoryPhotos=useMemo(()=>cat==='All'?photos:photos.filter(p=>p.cat===cat),[cat])
+ const albums=useMemo(()=>{
+  if(cat==='All')return []
+  const values=new Map<string,string[]>()
+  for(const p of categoryPhotos)for(let n=1;n<=p.folders.length;n++){
+   const parts=p.folders.slice(0,n)
+   values.set(albumKey(parts),parts)
+  }
+  return [...values.entries()].sort((a,b)=>a[1].join(' / ').localeCompare(b[1].join(' / '),undefined,{numeric:true}))
+ },[cat,categoryPhotos])
+ const list=useMemo(()=>{
+  if(album===ALL)return categoryPhotos
+  if(album===DIRECT)return categoryPhotos.filter(p=>!p.folders.length)
+  const parts=JSON.parse(album) as string[]
+  return categoryPhotos.filter(p=>parts.every((v,k)=>p.folders[k]===v))
+ },[categoryPhotos,album])
+ const index=list.length?Math.max(0,Math.min(i,list.length-1)):0
+ const photo=list[index]
+ const page=Math.floor(index/PAGE_SIZE)
+ const offset=page*PAGE_SIZE
+ const pageCount=Math.ceil(list.length/PAGE_SIZE)
+ const visible=list.slice(offset,offset+PAGE_SIZE)
+ const nextPhoto=list.length>1?list[(index+1)%list.length]:null
+ const slideshow=useHBSlideshow({
+  frame:hero,activeKey:cat+'|'+album+'|'+(photo?.url||''),nextSrc:nextPhoto?.preview,
+  blocked:viewerOpen||list.length<2,
+  advance:()=>pick(v=>(Math.max(0,Math.min(v,list.length-1))+1)%list.length)
+ })
+
+ function selectCat(c:string){filter(c);setAlbum(ALL);pick(0);enlarge(false)}
+ function selectAlbum(a:string){setAlbum(a);pick(0);enlarge(false)}
+ function move(n:number){if(!list.length)return;enlarge(false);pick(v=>(Math.max(0,Math.min(v,list.length-1))+n+list.length)%list.length)}
+ function changePage(n:number){
+  const p=Math.max(0,Math.min(page+n,pageCount-1))
+  pick(p*PAGE_SIZE);enlarge(false)
+ }
+ function openViewer(){
+  if(!photo||!box.current)return
+  setViewerOpen(true);enlarge(false);box.current.showModal()
+ }
+ function closeViewer(){setViewerOpen(false);enlarge(false)}
  useEffect(()=>{
- function key(e:KeyboardEvent){
- if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
- e.preventDefault()
- enlarge(false)
- pick(v=>(v+(e.key==='ArrowRight'?1:-1)+list.length)%list.length)
- }}
- window.addEventListener('keydown',key)
- return ()=>window.removeEventListener('keydown',key)
- },[list.length])
- const swipe={onTouchStart:(e:React.TouchEvent)=>{start.current=e.touches[0].clientX},onTouchEnd:(e:React.TouchEvent)=>{const d=e.changedTouches[0].clientX-start.current;if(!zoom&&Math.abs(d)>55)move(d<0?1:-1)}}
- const controls=<div className="phLine"><b>{photo.title}</b><span aria-live="polite">{num(i+1)} / {num(list.length)}</span><button aria-label="Previous photo" onClick={()=>move(-1)}>←</button><button aria-label="Next photo" onClick={()=>move(1)}>→</button></div>
- const offset=Math.max(0,Math.floor(i/6)*6-limit+6)
+  function key(e:KeyboardEvent){
+   const target=e.target as HTMLElement|null
+   if(target?.matches('input,textarea,select,[contenteditable=true]')||e.altKey||e.ctrlKey||e.metaKey||!list.length)return
+   if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return
+   // Keep tab and button keyboard interaction usable; use gallery arrows while viewing.
+   if(!viewerOpen&&target?.closest('.phTabs,.phAlbums,.phPagination'))return
+   e.preventDefault();enlarge(false)
+   pick(v=>(Math.max(0,Math.min(v,list.length-1))+(e.key==='ArrowRight'?1:-1)+list.length)%list.length)
+  }
+  window.addEventListener('keydown',key)
+  return ()=>window.removeEventListener('keydown',key)
+ },[list.length,viewerOpen])
+ const swipe={
+  onTouchStart:(e:React.TouchEvent)=>{swipeStart.current=e.touches[0].clientX},
+  onTouchEnd:(e:React.TouchEvent)=>{
+   const start=swipeStart.current;swipeStart.current=null
+   if(start===null||zoom)return
+   const d=e.changedTouches[0].clientX-start
+   if(Math.abs(d)>55)move(d<0?1:-1)
+  }
+ }
+ const controls=photo?<div className="phLine">
+  <div className="phPhotoMeta"><b>{photo.title}</b><small>{[photo.cat,...photo.folders].join(' / ')}</small></div>
+  <span aria-live={slideshow.paused||viewerOpen?"polite":"off"}>{num(index+1)} / {num(list.length)}</span>
+  {!viewerOpen&&list.length>1&&<HBSlideToggle paused={slideshow.paused} onClick={()=>slideshow.setPaused(v=>!v)}/> }
+  <button aria-label="Previous photo" onClick={()=>move(-1)} disabled={list.length<2}>←</button>
+  <button aria-label="Next photo" onClick={()=>move(1)} disabled={list.length<2}>→</button>
+ </div>:null
  return <section className="hbPhoto">
- <div className="phNav"><a href="#home">← Back to home</a><a className="hbIG" href="https://www.instagram.com/click_by_hamzaa/" target="_blank" rel="noopener noreferrer">@click_by_hamzaa ↗</a><span>03 / 04</span></div>
- <h1><svg viewBox="0 0 700 140" preserveAspectRatio="none" aria-label="Photography"><text x="1" y="136" fontSize="155" textLength="696" lengthAdjust="spacingAndGlyphs">PHOTOGRAPHY</text></svg><em>The world through my lens.</em></h1>
- <div className="phTabs">{cats.map(c=><button key={c} aria-pressed={c===cat} onClick={()=>{filter(c);pick(0);more(6)}}>{c}</button>)}</div>
- <button className="phHero" {...swipe} onClick={()=>box.current?.showModal()} aria-label="Expand photo"><img key={photo.url} src={photo.url} alt={photo.title}/><span>⤢</span></button>
- {controls}
- <div className="phStrip">{list.slice(offset,offset+limit).map((p,k)=><button key={p.url} aria-label={'Photo '+(offset+k+1)} aria-pressed={offset+k===i} onClick={()=>{pick(offset+k);document.querySelector('.phHero')?.scrollIntoView({block:'nearest'})}}><img loading="lazy" src={p.url} alt={p.title}/></button>)}</div>
- {limit<list.length&&<button className="phMore" onClick={()=>more(v=>v+12)}>Load more ↓</button>}
- <dialog ref={box} onClose={()=>enlarge(false)} aria-label="Photo viewer">
- <div className="phScreen"><div className="phTools"><button onClick={()=>enlarge(!zoom)}>{zoom?'Fit':'Zoom 2×'}</button><button aria-label="Close" onClick={()=>box.current?.close()}>✕</button></div>
- <div key={photo.url} className={'phZoom'+(zoom?' enlarged':'')} {...swipe}><img src={photo.url} alt={photo.title}/></div>{controls}</div>
- </dialog></section>
+  <div className="phNav"><a href="#home">← Back to home</a><span>03 / 04</span></div>
+  <h1><svg viewBox="0 0 700 140" preserveAspectRatio="none" aria-label="Photography"><text x="1" y="136" fontSize="155" textLength="696" lengthAdjust="spacingAndGlyphs">PHOTOGRAPHY</text></svg><em>The world through my lens.</em></h1>
+  <div className="phTabs" aria-label="Photography categories">{cats.map(c=><button key={c} aria-pressed={c===cat} onClick={()=>selectCat(c)}>{c}</button>)}</div>
+  {cat!=='All'&&albums.length>0&&<div className="phAlbumSection">
+   <div className="phAlbumHeader"><strong>{cat} albums</strong><span>{list.length} {list.length===1?'photo':'photos'}</span></div>
+   <div className="phAlbums" aria-label={cat+' subfolders'}>
+    <button aria-pressed={album===ALL} onClick={()=>selectAlbum(ALL)}>All albums</button>
+    {categoryPhotos.some(p=>!p.folders.length)&&<button aria-pressed={album===DIRECT} onClick={()=>selectAlbum(DIRECT)}>General</button>}
+    {albums.map(([key,parts])=><button key={key} aria-pressed={key===album} onClick={()=>selectAlbum(key)}>{parts.join(' / ')}</button>)}
+   </div>
+  </div>}
+  {photo?<>
+   <button ref={hero} className="phHero" {...slideshow.hoverProps} {...swipe} onClick={openViewer} aria-label={'Expand '+photo.title}>
+    <HBSlideImage src={photo.preview} fallback={photo.url} alt={photo.title}/><span aria-hidden="true">⤢</span>
+   </button>
+   {controls}
+   <div className="phStrip">{visible.map((p,k)=><button key={p.url} aria-label={'Photo '+(offset+k+1)+': '+p.title} aria-pressed={offset+k===index} onClick={()=>{
+    pick(offset+k);enlarge(false)
+    hero.current?.scrollIntoView({block:'nearest',behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})
+   }}><PhotoImage key={p.url+'-thumbnail'} photo={p} mode="thumbnail" alt={p.title}/></button>)}</div>
+   {pageCount>1&&<div className="phPagination" aria-label="Thumbnail pages">
+    <button onClick={()=>changePage(-1)} disabled={page===0} aria-label="Previous group of photos">← Previous</button>
+    <span>{offset+1}–{Math.min(offset+PAGE_SIZE,list.length)} of {list.length}</span>
+    <button onClick={()=>changePage(1)} disabled={page>=pageCount-1} aria-label="Next group of photos">Next →</button>
+   </div>}
+  </>:<p className="phEmpty" role="status">No photos in this album.</p>}
+  <dialog ref={box} onClose={closeViewer} aria-label="Photo viewer">
+   {viewerOpen&&photo&&<div className="phScreen">
+    <div className="phTools"><button onClick={()=>enlarge(!zoom)}>{zoom?'Fit':'Zoom 2×'}</button><button aria-label="Close" onClick={()=>box.current?.close()}>✕</button></div>
+    <div key={photo.url} className={'phZoom'+(zoom?' enlarged':'')} {...swipe}>
+     <PhotoImage key={photo.url+(zoom?'-original':'-viewer')} photo={photo} mode={zoom?'original':'preview'} alt={photo.title}/>
+    </div>
+    {controls}
+   </div>}
+  </dialog>
+ </section>
 }

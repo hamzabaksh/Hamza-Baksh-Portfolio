@@ -1,0 +1,179 @@
+/* HB CONTACT FORM — only the message form, not the contact links or footer. */
+.hbC form.hbSendForm {
+ min-width:0;
+ --hbFormInk:#111;
+ --hbFormBlue:#2635ff;
+ --hbFormLine:#77766d;
+ --hbFormYellow:#ffdc26;
+}
+.hbC form.hbSendForm > h3 {
+ margin:0 0 clamp(24px,3vw,44px);
+ color:var(--hbFormInk);
+ font-size:clamp(32px,4.15vw,65px);
+ font-weight:850;
+ line-height:1.02;
+ letter-spacing:-.058em;
+}
+.hbC form.hbSendForm > h3 em {
+ color:var(--hbFormBlue);
+ font-family:"Playfair Display",Georgia,serif;
+ font-weight:700;
+ font-style:italic;
+ letter-spacing:-.055em;
+}
+.hbC .hbSendForm .hbFormFields {
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ column-gap:16px;
+ row-gap:clamp(15px,1.7vw,26px);
+}
+.hbC .hbSendForm .hbFormField {
+ display:flex;
+ flex-direction:column;
+ gap:8px;
+ min-width:0;
+ margin:0;
+}
+.hbC .hbSendForm .hbFormField > span,
+.hbC .hbSendForm .hbFormField > label {
+ font-size:clamp(15px,1.23vw,20px);
+ font-weight:750;
+ color:var(--hbFormInk);
+ line-height:1.2;
+ letter-spacing:-.025em;
+}
+.hbC .hbSendForm .hbFormWide {grid-column:1/-1;}
+.hbC form.hbSendForm :is(input,select,textarea) {
+ box-sizing:border-box;
+ width:100%;
+ min-width:0;
+ margin:0;
+ padding:12px 14px;
+ border:1px solid var(--hbFormLine);
+ border-radius:9px;
+ outline:0;
+ background:transparent;
+ box-shadow:none;
+ color:var(--hbFormInk);
+ font:inherit;
+ font-size:clamp(16px,1.2vw,19px);
+ line-height:1.35;
+ transition:border-color .16s ease,box-shadow .16s ease;
+}
+.hbC form.hbSendForm :is(input,select) {min-height:49px;}
+.hbC form.hbSendForm select {appearance:auto;padding-right:10px;}
+.hbC form.hbSendForm .hbFormPlaceholder,
+.hbC form.hbSendForm :is(input,textarea)::placeholder {color:#626158;opacity:1;}
+.hbC form.hbSendForm :is(input,select):focus {
+ border-color:var(--hbFormBlue);
+ box-shadow:0 0 0 1px var(--hbFormBlue);
+}
+.hbC .hbSendForm .hbMessageBox {
+ border:1px solid var(--hbFormLine);
+ border-radius:9px;
+ padding:0;
+ overflow:hidden;
+ transition:border-color .16s ease,box-shadow .16s ease;
+}
+.hbC .hbSendForm .hbMessageBox:focus-within {
+ border-color:var(--hbFormBlue);
+ box-shadow:0 0 0 1px var(--hbFormBlue);
+}
+.hbC form.hbSendForm .hbMessageBox textarea {
+ border:0;
+ box-shadow:none;
+ border-radius:0;
+ outline:0;
+ height:auto;
+ min-height:130px;
+ resize:vertical;
+}
+.hbC form.hbSendForm .hbMessageCounter {
+ display:block;
+ text-align:right;
+ color:#626158;
+ padding:0 12px 10px;
+ font-size:13px;
+ font-variant-numeric:tabular-nums;
+ font-weight:500;
+}
+.hbC .hbSendForm .hbOtherProject {animation:hbOtherReveal .22s ease-out both;}
+@keyframes hbOtherReveal {from{opacity:0;translate:0 -5px} to{opacity:1;translate:0 0}}
+.hbC form.hbSendForm button.hbSendButton {
+ display:inline-flex;
+ justify-content:center;
+ align-items:center;
+ gap:9px;
+ margin:clamp(20px,2vw,29px) 0 0;
+ min-height:50px;
+ padding:12px clamp(23px,2.2vw,36px);
+ border-radius:999px;
+ border:2px solid #fff !important;
+ outline:1px solid #d6af00;
+ outline-offset:0;
+ background:var(--hbFormYellow) !important;
+ color:#111 !important;
+ -webkit-text-fill-color:#111 !important;
+ font-size:clamp(16px,1.35vw,20px);
+ font-weight:800;
+ line-height:1.2;
+ box-shadow:none;
+ cursor:pointer;
+ transition:background .2s ease,transform .2s ease,box-shadow .2s ease;
+}
+.hbC form.hbSendForm button.hbSendButton span {color:inherit;-webkit-text-fill-color:inherit;}
+.hbC form.hbSendForm button.hbSendButton:hover:not(:disabled) {
+ background:#ffe85c !important;
+ color:#111 !important;
+ transform:translateY(-2px);
+ box-shadow:0 4px 13px #17140b20;
+}
+.hbC form.hbSendForm button.hbSendButton:active:not(:disabled) {
+ transform:translateY(1px) scale(.985);
+ background:#efc51c !important;
+}
+.hbC form.hbSendForm button.hbSendButton:focus-visible {
+ outline:2px solid var(--hbFormBlue);
+ outline-offset:3px;
+}
+.hbC form.hbSendForm button.hbSendButton:disabled {
+ cursor:wait;
+ opacity:.7;
+ transform:none;
+}
+.hbC .hbSendForm .hbSendArrow {
+ font-size:1.15em;
+ line-height:1;
+ transition:transform .18s ease;
+}
+.hbC .hbSendForm .hbSendButton:hover .hbSendArrow {transform:translate(1px,-1px);}
+.hbC .hbSendForm .hbSendSpinner {
+ display:inline-block;width:16px;height:16px;
+ box-sizing:border-box;border:2px solid #1114;border-top-color:#111;border-radius:50%;
+ animation:hbSendSpin .7s linear infinite;
+}
+@keyframes hbSendSpin {to{rotate:360deg}}
+.hbC .hbSendForm .hbFormFeedback {
+ margin:15px 0 0;
+ border-left:3px solid;
+ padding:10px 12px;
+ font-size:14px;
+ font-weight:550;
+ line-height:1.45;
+}
+.hbC .hbSendForm .hbFormSuccess {border-color:#198151;color:#13663f;background:#1981510b;}
+.hbC .hbSendForm .hbFormError {border-color:#b83430;color:#982c29;background:#b8343009;}
+@media(max-width:980px) {
+ .hbC .hbSendForm .hbFormFields {grid-template-columns:minmax(0,1fr);}
+}
+@media(max-width:760px) {
+ .hbC form.hbSendForm > h3 {font-size:clamp(35px,9vw,52px);margin-bottom:25px;}
+ .hbC form.hbSendForm > h3 em {display:inline-block;}
+ .hbC .hbSendForm .hbFormFields {row-gap:18px;}
+ .hbC .hbSendForm .hbFormField {gap:7px;}
+ .hbC form.hbSendForm :is(input,select,textarea) {font-size:16px;}
+ .hbC form.hbSendForm button.hbSendButton {width:100%;min-height:53px;}
+}
+@media(prefers-reduced-motion:reduce) {
+ .hbC .hbSendForm *, .hbC .hbSendForm .hbOtherProject {animation:none!important;transition:none!important;}
+}

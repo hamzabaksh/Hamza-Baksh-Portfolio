@@ -20,8 +20,8 @@ export default function HBHeader({mobile,setMobile,contact}:Props){
   function outside(e:Event){if(!root.current?.contains(e.target as Node))reset()}
   function key(e:KeyboardEvent){
    if(e.key!=='Escape')return
-   if(work){toggle(false);trigger.current?.focus()}
-   else if(mobile){reset();burger.current?.focus()}
+   if(mobile){reset();burger.current?.focus()}
+   else if(work){toggle(false);trigger.current?.focus()}
   }
   document.addEventListener('pointerdown',outside)
   document.addEventListener('focusin',outside)
@@ -39,15 +39,16 @@ export default function HBHeader({mobile,setMobile,contact}:Props){
  },[mobile,work,setMobile])
  return <header className="hbHead" ref={root}>
  <a href="#home" onClick={close}><img src="/images/Branding/hb-logo.png" alt="Hamza Baksh home"/></a>
- <button className="hbBurger" ref={burger} aria-label="Navigation" aria-expanded={mobile} aria-controls="hbNav" onClick={()=>{toggle(false);setMobile(!mobile)}}>{mobile?<X/>:<Menu/>}</button>
+ <button className="hbBurger" ref={burger} aria-label="Navigation" aria-expanded={mobile} aria-controls="hbNav" onClick={()=>{toggle(!mobile);setMobile(!mobile)}}>{mobile?<X/>:<Menu/>}</button>
  <nav id="hbNav" className={mobile?'expanded':''}>
+ <a className="hbMobileHome" href="#home" aria-current={(!route||route==='home'||route==='work')?'page':undefined} onClick={close}>Home</a>
  <div className="hbWork">
  <button ref={trigger} className={work||links.some(([id])=>id===route)?'selected':''} aria-expanded={work} aria-controls="hbChoices" onClick={()=>toggle(!work)}>Work <ChevronDown size={19}/></button>
  <div id="hbChoices" hidden={!work}>
  {links.map(([id,label,Icon])=><a key={id} href={'#'+id} aria-current={route===id?'page':undefined} onClick={close}><Icon/>{label}<ArrowUpRight size={19}/></a>)}
  </div></div>
- <a href="#about" className={route==='about'?'selected':''} onClick={close}>About</a>
- <a href="#beyond-work" className={route==='beyond-work'?'selected':''} onClick={close}>Beyond Work</a>
+ <a aria-current={route==='about'?'page':undefined} href="#about" className={route==='about'?'selected':''} onClick={close}>About</a>
+ <a aria-current={route==='beyond-work'?'page':undefined} href="#beyond-work" className={route==='beyond-work'?'selected':''} onClick={close}>Beyond Work</a>
  </nav>
  {route==='contact'?<a className="hbCTA" href="#home" onClick={close}>← Home</a>:<button className="hbCTA" onClick={()=>{close();contact()}}>Let’s talk <ArrowUpRight size={20}/></button>}
  </header>

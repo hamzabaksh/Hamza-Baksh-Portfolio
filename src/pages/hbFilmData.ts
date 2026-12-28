@@ -114,5 +114,17 @@ export const edits=[
     "title": "Vlogging 05",
     "poster": "/images/films/Vlogging/vlogging-05.jpeg",
     "video": ""
+  },
+  {
+    "cat": "Vlogging",
+    "title": "Vlogging 06",
+    "poster": "/images/films/Vlogging/hb-vlog-ride.webp",
+    "video": ""
+  },
+  {
+    "cat": "Vlogging",
+    "title": "Vlogging 07",
+    "poster": "/images/films/Vlogging/hb-vlog-hills.webp",
+    "video": ""
   }
 ]

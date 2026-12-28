@@ -42,3 +42,48 @@ body:has(.hbPhoto dialog[open]){overflow:hidden}
 .phMore{margin:5vw auto}
 }
 @media(prefers-reduced-motion:no-preference){.phHero img{animation:phFade .25s ease-out}@keyframes phFade{from{opacity:.5}}}
+
+/* HB PHOTO ALBUMS START */
+.hbPhoto .phTabs {gap:9px;flex-wrap:wrap;}
+.hbPhoto .phTabs button {white-space:nowrap;min-height:36px;}
+.hbPhoto .phAlbumSection {
+ margin:4px 0 clamp(15px,1.6vw,27px);
+ padding:clamp(12px,1.2vw,19px) 0;
+ border-top:1px solid #1113;border-bottom:1px solid #1113;
+}
+.hbPhoto .phAlbumHeader {display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:10px;}
+.hbPhoto .phAlbumHeader strong {font-size:clamp(14px,1.2vw,20px);font-weight:800;color:#2635ff;}
+.hbPhoto .phAlbumHeader span {font-size:clamp(12px,1vw,16px);font-weight:500;color:#605d56;}
+.hbPhoto .phAlbums {display:flex;flex-wrap:wrap;gap:8px;}
+.hbPhoto .phAlbums button {
+ color:#111;background:transparent;border:1px solid #1116;border-radius:5px;
+ font-size:clamp(13px,1.05vw,17px);font-weight:650;line-height:1.2;padding:8px 12px;
+ min-height:36px;white-space:normal;text-align:left;
+}
+.hbPhoto .phAlbums button[aria-pressed="true"] {color:#fff;background:#2635ff;border-color:#2635ff;}
+.hbPhoto .phHero {background:#e5dfd3;overflow:hidden;}
+.hbPhoto .phHero img {display:block;width:100%;height:100%;object-fit:cover;}
+.hbPhoto .phPhotoMeta {display:flex;flex-direction:column;gap:4px;margin-right:auto;min-width:0;}
+.hbPhoto .phPhotoMeta b {overflow-wrap:anywhere;}
+.hbPhoto .phPhotoMeta small {font-size:clamp(11px,1vw,15px);font-weight:500;color:#625e56;line-height:1.2;overflow-wrap:anywhere;}
+.hbPhoto .phScreen .phPhotoMeta small {color:#bdbbb6;}
+.hbPhoto .phStrip {grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;}
+.hbPhoto .phStrip button {background:#e5dfd3;}
+.hbPhoto .phStrip img {display:block;width:100%;height:100%;object-fit:cover;}
+.hbPhoto .phPagination {display:flex;justify-content:center;align-items:center;gap:clamp(10px,2vw,28px);margin:clamp(18px,2vw,30px) 0;}
+.hbPhoto .phPagination button {font-size:clamp(13px,1.1vw,17px);font-weight:700;padding:10px 14px;border:1px solid #111;border-radius:999px;min-height:39px;}
+.hbPhoto .phPagination span {font-size:clamp(12px,1vw,16px);color:#605d56;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.hbPhoto button:disabled {opacity:.35;cursor:default;pointer-events:none;}
+.hbPhoto .phImageError {display:grid;place-items:center;width:100%;height:100%;background:#e5dfd3;color:#766f64;font-size:13px;font-weight:500;}
+.hbPhoto .phEmpty {padding:35px 0;}
+@media(max-width:768px){
+ .hbPhoto .phTabs {display:flex;flex-wrap:nowrap;overflow-x:auto;padding:0 0 8px;margin-bottom:10px;scrollbar-width:thin;}
+ .hbPhoto .phTabs button {padding:8px 13px;font-size:14px;flex:none;min-height:37px;}
+ .hbPhoto .phAlbums {flex-wrap:wrap;gap:6px;}
+ .hbPhoto .phAlbums button {font-size:13px;padding:7px 9px;min-height:34px;max-width:100%;}
+ .hbPhoto .phStrip {grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;}
+ .hbPhoto .phStrip button {aspect-ratio:1.35;}
+ .hbPhoto .phPagination {gap:8px;justify-content:space-between;}
+ .hbPhoto .phPagination button {padding:8px 10px;min-height:37px;}
+}
+/* HB PHOTO ALBUMS END */
