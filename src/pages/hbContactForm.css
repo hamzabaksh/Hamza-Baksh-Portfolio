@@ -177,3 +177,18 @@
 @media(prefers-reduced-motion:reduce) {
  .hbC .hbSendForm *, .hbC .hbSendForm .hbOtherProject {animation:none!important;transition:none!important;}
 }
+
+.hbC form.hbSendForm > h3 em {
+    font-size: inherit !important;
+    line-height: inherit !important;
+    display: inline !important;
+}
+
+@media (min-width: 769px) {
+    .hbC h1 {
+        font-size: clamp(64px, 10.2vw, 185px) !important;
+    }
+    .hbC h1 em {
+        font-size: 1.15em !important;
+    }
+}

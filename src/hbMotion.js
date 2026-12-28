@@ -106,7 +106,7 @@
     const style = getComputedStyle(el);
     if (style.visibility === 'hidden' || style.display === 'none' || Number(style.opacity) < .1) return;
     try {
-      const a = el.animate(frames(kind, i), {
+      const a = el.animate([{opacity:.65},{opacity:1}], {
         duration: duration[kind] || 420,
         delay: Math.min(delay, 150),
         easing: kind === 'dialog' ? fast : smooth,
