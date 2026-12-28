@@ -51,3 +51,9 @@ node_modules/
 /hb-photo/
 /hb-send/
 /hb-update/
+
+/.wrangler/
+
+.dev.vars
+
+.dev.vars.*

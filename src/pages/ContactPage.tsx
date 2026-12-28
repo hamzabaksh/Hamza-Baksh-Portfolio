@@ -19,7 +19,8 @@ const email='hamzabaksh99@gmail.com'
 const profiles=[{label:'Personal',id:'hamza__baksh',Icon:UserRound},{label:'Photography',id:'click_by_hamzaa',Icon:Aperture},{label:'Creative',id:'hamzas_creative',Icon:PenTool}]
 export default function ContactPage(){
  const dialog=useRef<HTMLDialogElement>(null)
- const [local,setLocal]=useState(false)
+ const hbContactEndpoint="https://formspree.io/f/xaejvwnz"
+ const [sendStatus,setSendStatus]=useState<'idle'|'sending'|'sent'|'error'|'setup'>('idle')
  const mail='mailto:'+email+'?subject=Project%20inquiry%20%E2%80%94%20Portfolio&body='+encodeURIComponent("Hey Hamza Baksh,\n\nI came across your portfolio and have a project in mind. Are you available for a quick conversation this week?\n\nA little about the project:\n")
  const wa='https://wa.me/918435400253?text='+encodeURIComponent("Hey Hamza Baksh! I found your portfolio and would love to discuss a project with you. When would be a good time to chat?")
  return <div className="hbC">
@@ -43,16 +44,28 @@ export default function ContactPage(){
 <a href="https://www.linkedin.com/in/md-hamza-baksh/" target="_blank" rel="noreferrer"><HbLinkedIn/>LinkedIn<ArrowUpRight size={16}/></a>
 <a href="https://github.com/hamzabaksh" target="_blank" rel="noreferrer"><HbGitHub/>GitHub<ArrowUpRight size={16}/></a></div>
 </section>
-<form name="hb-inquiry" method="POST" action="/" onSubmit={e=>{
- if(import.meta.env.DEV || ['localhost','127.0.0.1','[::1]'].includes(location.hostname)){e.preventDefault();setLocal(true)}
-}}>
-<input type="hidden" name="form-name" value="hb-inquiry"/>
+<form onSubmit={async e=>{
+   e.preventDefault()
+   if(sendStatus==='sending')return
+   if(!hbContactEndpoint){setSendStatus('setup');return}
+   const form=e.currentTarget
+   setSendStatus('sending')
+   try{
+    const response=await fetch(hbContactEndpoint,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}})
+    if(!response.ok)throw new Error('Message submission failed')
+    form.reset()
+    setSendStatus('sent')
+   }catch{setSendStatus('error')}
+  }}>
+
 <h3>Send a message</h3>
 <input name="name" aria-label="Your name" placeholder="Your name" required/>
 <input name="email" type="email" aria-label="Your email" placeholder="Your email" required/>
 <select name="project" aria-label="Project type" required defaultValue=""><option value="" disabled>Project type</option>{['Development','Graphic Design','Photography','Video Editing','Other'].map(v=><option key={v}>{v}</option>)}</select>
 <textarea name="note" aria-label="Message" placeholder="Message" required maxLength={1200}/>
-<button type="submit">Send message ↗</button>{local&&<div role="status">Local preview only. Message not sent.</div>}
+<button type="submit" disabled={sendStatus==='sending'}>{sendStatus==='sending'?'Sending…':'Send message ↗'}</button>
+{sendStatus!=='idle'&&<div role="status">{sendStatus==='sending'?'Sending your message…':sendStatus==='sent'?'Message sent. Thank you for reaching out!':sendStatus==='setup'?'The message form is not connected yet. Please use email or WhatsApp.':'Message could not be sent. Please retry or contact me via email.'}</div>}
+
 </form></div>
 <footer className="hbContactSign"><HBSignature/></footer>
 <dialog ref={dialog} aria-label="Instagram profiles" onClick={e=>{const d=e.currentTarget,r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}}>
