@@ -269,3 +269,33 @@
   }
 }
 /* END HB EDITORIAL MOBILE MENU */
+
+.hbHead > a:first-child {
+ display:flex;
+ align-items:center;
+ gap:9px;
+}
+.hbHeaderIdentity {
+ display:flex;
+ flex-direction:column;
+ gap:4px;
+}
+.hbHeaderIdentity strong {
+ font-size:clamp(15px,1.45vw,25px);
+ font-weight:850;
+ letter-spacing:-.04em;
+}
+.hbHeaderIdentity small {
+ font-size:12px;
+ font-weight:500;
+ opacity:.75;
+}
+@media(max-width:1050px){
+ .hbHeaderIdentity small {display:none;}
+}
+@media(max-width:768px){
+ .hbHeaderIdentity strong {font-size:14px;}
+}
+@media(max-width:350px){
+ .hbHeaderIdentity strong {font-size:11px;}
+}

@@ -38,7 +38,7 @@ export default function HBHeader({mobile,setMobile,contact}:Props){
   }
  },[mobile,work,setMobile])
  return <header className="hbHead" ref={root}>
- <a href="#home" onClick={close}><img src="/images/Branding/hb-logo.png" alt="Hamza Baksh home"/></a>
+ <a href="#home" onClick={close}><img src="/images/Branding/hb-logo.png" alt="Hamza Baksh home"/><span className="hbHeaderIdentity"><strong>Hamza Baksh</strong><small>Developer &amp; Visual Creator</small></span></a>
  <button className="hbBurger" ref={burger} aria-label="Navigation" aria-expanded={mobile} aria-controls="hbNav" onClick={()=>{toggle(!mobile);setMobile(!mobile)}}>{mobile?<X/>:<Menu/>}</button>
  <nav id="hbNav" className={mobile?'expanded':''}>
  <a className="hbMobileHome" href="#home" aria-current={(!route||route==='home'||route==='work')?'page':undefined} onClick={close}>Home</a>
