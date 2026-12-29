@@ -50,3 +50,5 @@ body:has(.hbC dialog[open]){overflow:hidden}
 .hbGallery .gTop,.hbPhoto .phNav{flex-wrap:wrap}
 .hbIG{order:3;width:100%;font-size:14px}
 }
+
+.hbC .hbFinalSignature .hfBrand p { display: block !important; }
