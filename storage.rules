@@ -1,0 +1,12 @@
+rules_version = '2';
+service firebase.storage {
+ match /b/{bucket}/o {
+  match /hb/{item} {
+   allow read: if request.auth != null && request.auth.uid == 'I0aencKDKPNQRJ6c0bZwv5iIvIz1';
+   allow create: if request.auth != null && request.auth.uid == 'I0aencKDKPNQRJ6c0bZwv5iIvIz1'
+    && request.auth.token.email_verified == true && request.auth.token.firebase.sign_in_provider == 'google.com'
+    && request.resource.size <= 100*1024*1024
+    && request.resource.contentType.matches('(image/(jpeg|png|webp|avif|gif)|video/(mp4|webm))');
+  }
+ }
+}

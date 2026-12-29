@@ -57,3 +57,8 @@ node_modules/
 .dev.vars
 
 .dev.vars.*
+
+.env*
+.dev.vars*
+.wrangler/
+.hb-backup-*/

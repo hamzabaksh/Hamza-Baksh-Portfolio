@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  match /hb/{id} {
+   function owner() {
+    return request.auth != null && request.auth.uid == 'I0aencKDKPNQRJ6c0bZwv5iIvIz1'
+      && request.auth.token.email_verified == true && request.auth.token.firebase.sign_in_provider == 'google.com';
+   }
+   allow get: if id == 'live' || owner();
+   allow create, update: if owner() && id in ['live','draft','previous']
+     && request.resource.data.keys().hasOnly(['content']) && request.resource.data.content is string;
+  }
+ }
+}

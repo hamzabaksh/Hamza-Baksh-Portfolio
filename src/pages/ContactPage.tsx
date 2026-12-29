@@ -1,3 +1,4 @@
+import {hb} from '../content'
 import HBContactForm from "./HBContactForm"
 import {useId as hbInstaUseId} from "react"
 import {HBSignature} from '../HBHome'
@@ -51,12 +52,12 @@ export default function ContactPage(){
  
  <div className="cGrid">
  <section>
- <h1 aria-label="Let's talk"><span>LET’S</span><em>Talk</em><i><svg viewBox="0 0 100 100"><path d="M37 25v12m26-12v12M19 54q31 54 62 0" fill="none" stroke="black" strokeWidth="7" strokeLinecap="round"/></svg></i></h1>
+ <h1 aria-label="Let's talk"><span>{hb("9de3645e0328b38b","LET’S")}</span><em>{hb("b1fe5c1b5a07d804","Talk")}</em><i><svg viewBox="0 0 100 100"><path d="M37 25v12m26-12v12M19 54q31 54 62 0" fill="none" stroke="black" strokeWidth="7" strokeLinecap="round"/></svg></i></h1>
 <svg className="plane" viewBox="0 0 500 180" fill="none" stroke="#2635ff" strokeLinecap="round" strokeWidth="4"><path d="M5 170C70 80 180 190 232 104S110 83 225 133Q280 162 374 82" strokeDasharray="4 10"/><path d="M348 49 464 26 408 105 391 90 365 105 370 67Z M370 67 464 26 383 82 365 105 M383 82 408 105 M464 10l2-8m9 14 11-10m-5 22 14-1"/></svg>
 
-<h2>Have a project <em>in mind?</em></h2><p>Tell me what you’re building and how I can help.</p>
-<div className="cMail"><a style={{width:"100%"}} href={mail}><HbGmail/><span><small>Email</small>{email}</span><ArrowUpRight style={{marginLeft:"auto",border:"1px solid var(--line)",borderRadius:"50%",padding:8,width:40,height:40,flexShrink:0}}/></a></div>
-<a className="cWa" href={wa} target="_blank" rel="noreferrer"><HbWhatsApp/><span><small>WhatsApp</small>+91 84354 00253</span><ArrowUpRight/></a>
+<h2>{hb("7ed7ff6d01919ffc","Have a project")} <em>{hb("708fb8454ce32860","in mind?")}</em></h2><p>{hb("7e1ac30352cdac9a","Tell me what you’re building and how I can help.")}</p>
+<div className="cMail"><a style={{width:"100%"}} href={mail}><HbGmail/><span><small>{hb("fc41c98fe98bc43a","Email")}</small>{email}</span><ArrowUpRight style={{marginLeft:"auto",border:"1px solid var(--line)",borderRadius:"50%",padding:8,width:40,height:40,flexShrink:0}}/></a></div>
+<a className="cWa" href={wa} target="_blank" rel="noreferrer"><HbWhatsApp/><span><small>{hb("88a2c52c2cfa71eb","WhatsApp")}</small>+91 84354 00253</span><ArrowUpRight/></a>
 <style>{`.hbC .cSocial > * > svg:first-child{width:21px;height:21px;flex:none}@media(max-width:600px){.hbC .cSocial > * > svg:first-child{width:17px;height:17px}.hbC .cSocial > *{padding-inline:.5em}.hbC .cSocial > * > svg:last-child{width:12px}}`}</style><div className="cSocial"><button aria-haspopup="dialog" onClick={e=>{
  const d=dialog.current
  if(!d)return
@@ -64,14 +65,14 @@ export default function ContactPage(){
  d.showModal();d.style.maxHeight=(innerHeight-20)+"px"
  d.style.left=Math.max(8,Math.min(innerWidth-d.offsetWidth-8,r.left))+'px'
  d.style.top=Math.max(8,Math.min(innerHeight-d.offsetHeight-8,r.top>d.offsetHeight+14?r.top-d.offsetHeight-10:r.bottom+10))+'px'
-}}><InstaMark/>Instagram<ChevronDown size={15}/></button>
-<a href="https://www.linkedin.com/in/md-hamza-baksh/" target="_blank" rel="noreferrer"><HbLinkedIn/>LinkedIn<ArrowUpRight size={16}/></a>
-<a href="https://github.com/hamzabaksh" target="_blank" rel="noreferrer"><HbGitHub/>GitHub<ArrowUpRight size={16}/></a></div>
+}}><InstaMark/>{hb("8bc9ad1ceda000a1","Instagram")}<ChevronDown size={15}/></button>
+<a href={hb("5694e81ff7bb91d5","https://www.linkedin.com/in/md-hamza-baksh/")} target="_blank" rel="noreferrer"><HbLinkedIn/>{hb("7a729b1800c91d82","LinkedIn")}<ArrowUpRight size={16}/></a>
+<a href={hb("c9374f52826fc25d","https://github.com/hamzabaksh")} target="_blank" rel="noreferrer"><HbGitHub/>{hb("add7847127bb7b36","GitHub")}<ArrowUpRight size={16}/></a></div>
 </section>
 <HBContactForm endpoint={hbContactEndpoint || "https://formspree.io/f/xaejvwnz"} options={["Development","Graphic Design","Photography","Video Editing","Other"]} /></div>
 <footer className="hbContactSign"><HBSignature/></footer>
 <dialog ref={dialog} aria-label="Instagram profiles" onClick={e=>{const d=e.currentTarget,r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}}>
-<div><InstaMark/>Instagram<button aria-label="Close" onClick={()=>dialog.current?.close()}><X/></button></div>
+<div><InstaMark/>{hb("8bc9ad1ceda000a1","Instagram")}<button aria-label="Close" onClick={()=>dialog.current?.close()}><X/></button></div>
 {profiles.map(({id,label,Icon})=><a key={id} href={'https://www.instagram.com/'+id+'/'} target="_blank" rel="noreferrer"><Icon size={40} strokeWidth={1.8}/><span>{label}<small>@{id}</small></span><ArrowUpRight size={18}/></a>)}</dialog>
 </div>
 }

@@ -1,3 +1,4 @@
+import {hb} from './content'
 import HBHome from './HBHome'
 import { useState } from 'react'
 import { motion } from 'motion/react'
@@ -20,10 +21,10 @@ const categories = [
 ]
 
 const previews = [
-  '/images/ui-ux/aquamotion-ai/desktop/home.png',
-  '/images/graphic-design/Poster/arovian.png',
-  '/images/Portraits/portrait-11.png',
-  '/images/films/Cinematic Travel/cinematic-travel-01.jpeg'
+  hb("72bd08d012802a42","/images/ui-ux/aquamotion-ai/desktop/home.png"),
+  hb("0dbfe2d96534768b","/images/graphic-design/Poster/arovian.png"),
+  hb("4594d617c49e9c4b","/images/Portraits/portrait-11.png"),
+  hb("5b85775b0e042c1e","/images/films/Cinematic Travel/cinematic-travel-01.jpeg")
 ]
 
 import DevelopmentPage from './pages/DevelopmentPage'
@@ -96,7 +97,7 @@ function App() {
               lengthAdjust="spacingAndGlyphs"
               fontSize="290"
             >
-              HAMZA BAKSH
+              {hb("7bf71fd5c2fd8e27","HAMZA BAKSH")}
             </text>
           </svg>
         </motion.h1>
@@ -109,7 +110,7 @@ function App() {
         >
 
           <button
-            className="project-card development"
+            className="project-card development" style={{'--art':'url("'+hb("poster_development","/images/posters/development.png")+'")'} as React.CSSProperties}
             onClick={() => { location.hash = 'development' }}
             aria-label="View Development"
           >
@@ -120,32 +121,32 @@ function App() {
           </button>
 
           <button
-            className="project-card graphic"
+            className="project-card graphic" style={{'--art':'url("'+hb("poster_graphic","/images/posters/graphic.png")+'")'} as React.CSSProperties}
             onClick={() => (location.hash='graphic-design')}
             aria-label="View Graphic Design"
           >
             <div className="poster-top">
-              <span>Graphic<br />Design</span>
-              <span>No.02</span>
+              <span>{hb("4d9b3910686f1c35","Graphic")}<br />{hb("4a9f314bbba947b4","Design")}</span>
+              <span>{hb("29597cdee6be6303","No.02")}</span>
             </div>
 
             <div className="poster-heading">
-              TYPE<br />
-              FORM<br />
-              SYSTEM
+              {hb("c5b1c5e60b78fa4a","TYPE")}<br />
+              {hb("ce7d2f157ffa910a","FORM")}<br />
+              {hb("bd8457f5377af436","SYSTEM")}
             </div>
 
             <span className="poster-star">✳</span>
 
             <div className="poster-bottom">
-              EXPERIMENTS IN<br />
-              TYPOGRAPHY, FORM<br />
-              AND IDENTITY
+              {hb("fc83fff4e4b75bd0","EXPERIMENTS IN")}<br />
+              {hb("c8eacf3467849e36","TYPOGRAPHY, FORM")}<br />
+              {hb("33735f924fa15163","AND IDENTITY")}
             </div>
           </button>
 
           <button
-            className="project-card photography"
+            className="project-card photography" style={{'--art':'url("'+hb("poster_photography","/images/posters/photography.png")+'")'} as React.CSSProperties}
             onClick={() => (location.hash='photography')}
             aria-label="View Photography"
           >
@@ -156,7 +157,7 @@ function App() {
           </button>
 
           <button
-            className="project-card video"
+            className="project-card video" style={{'--art':'url("'+hb("poster_video","/images/posters/video.png")+'")'} as React.CSSProperties}
             onClick={() => (location.hash='films')}
             aria-label="View Video Editing"
           >
@@ -200,8 +201,8 @@ function App() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.5, duration: 0.7 }}
         >
-          <h2>I build for screens.</h2>
-          <p>I shoot for stories.</p>
+          <h2>{hb("970ea3995ab1d309","I build for screens.")}</h2>
+          <p>{hb("b231067e3aabb099","I shoot for stories.")}</p>
         </motion.div>
 
         <div className="work-list">
@@ -276,12 +277,10 @@ function App() {
 
             {info === 'About' ? (
               <p>
-                I'm Hamza Baksh, an engineering student
-                exploring artificial intelligence, digital
-                design, photography and filmmaking.
+                {hb("06dced4f6c28802d","I'm Hamza Baksh, an engineering student exploring artificial intelligence, digital design, photography and filmmaking.")}
               </p>
             ) : (
-              <p>Contact details coming soon.</p>
+              <p>{hb("e37143e5eba6f0ed","Contact details coming soon.")}</p>
             )}
           </div>
         </div>

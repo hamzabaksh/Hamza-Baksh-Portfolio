@@ -1,3 +1,4 @@
+import {hb} from '../content'
 /* HB CONTACT FORM */
 import { useRef, useState, type FormEvent } from 'react'
 import './hbContactForm.css'
@@ -63,30 +64,30 @@ export default function HBContactForm({endpoint,options}:Props){
  }
 
  return <form className="hbSendForm" onSubmit={submit} aria-busy={busy} onChange={clearFeedback}>
-  <h3>Send a <em>message.</em></h3>
+  <h3>{hb("bf584683df3ec373","Send a")} <em>{hb("847195816d070ac6","message.")}</em></h3>
 
   <div className="hbFormFields">
    <label className="hbFormField" htmlFor="hb-form-name">
-    <span>Your name</span>
+    <span>{hb("431f0608b83322dd","Your name")}</span>
     <input id="hb-form-name" name="name" placeholder="e.g. Alex Morgan" autoComplete="name" maxLength={100} required disabled={busy}/>
    </label>
    <label className="hbFormField" htmlFor="hb-form-email">
-    <span>Your email</span>
+    <span>{hb("e1f16670c2367f28","Your email")}</span>
     <input id="hb-form-email" name="email" type="email" placeholder="you@example.com" autoComplete="email" maxLength={254} required disabled={busy}/>
    </label>
    <label className="hbFormField hbFormWide" htmlFor="hb-form-project">
-    <span>Project type</span>
+    <span>{hb("542d1780a04a9a88","Project type")}</span>
     <select id="hb-form-project" name="project" value={project} onChange={e=>setProject(e.target.value)} required disabled={busy} className={project?'':'hbFormPlaceholder'}>
-     <option value="" disabled>Select a project type</option>
+     <option value="" disabled>{hb("85567893e8a1745c","Select a project type")}</option>
      {options.map(option=><option value={option} key={option}>{option}</option>)}
     </select>
    </label>
    {other&&<label className="hbFormField hbFormWide hbOtherProject" htmlFor="hb-form-other">
-    <span>Specify your project</span>
+    <span>{hb("8feddd33ba561c23","Specify your project")}</span>
     <input id="hb-form-other" name="project_other" value={customProject} onChange={e=>setCustomProject(e.target.value)} placeholder="e.g. Brand strategy, creative collaboration..." autoComplete="off" maxLength={120} required disabled={busy}/>
    </label>}
    <div className="hbFormField hbFormWide">
-    <label htmlFor="hb-form-message">Message</label>
+    <label htmlFor="hb-form-message">{hb("d1977e73c791c72b","Message")}</label>
     <div className="hbMessageBox">
      <textarea id="hb-form-message" name="note" value={message} onChange={e=>setMessage(e.target.value)} placeholder="Tell me about your idea..." maxLength={1200} rows={5} required disabled={busy} aria-describedby="hb-form-counter"/>
      <span id="hb-form-counter" className="hbMessageCounter">{message.length} / 1200</span>
@@ -99,7 +100,7 @@ export default function HBContactForm({endpoint,options}:Props){
    <span>{busy?'Sending...':'Send message'}</span>
    {!busy&&<span aria-hidden="true" className="hbSendArrow">↗</span>}
   </button>
-  {status==='sent'&&<div className="hbFormFeedback hbFormSuccess" role="status">Message sent successfully. Thank you for reaching out!</div>}
+  {status==='sent'&&<div className="hbFormFeedback hbFormSuccess" role="status">{hb("fcec720021a64b0c","Message sent successfully. Thank you for reaching out!")}</div>}
   {status==='error'&&<div className="hbFormFeedback hbFormError" role="alert">{error}</div>}
  </form>
 }

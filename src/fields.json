@@ -1,0 +1,3188 @@
+{
+ "poster_development": {
+  "page": "Home",
+  "kind": "Image",
+  "label": "Home poster \u2022 development",
+  "v": "/images/posters/development.png"
+ },
+ "poster_graphic": {
+  "page": "Home",
+  "kind": "Image",
+  "label": "Home poster \u2022 graphic",
+  "v": "/images/posters/graphic.png"
+ },
+ "poster_photography": {
+  "page": "Home",
+  "kind": "Image",
+  "label": "Home poster \u2022 photography",
+  "v": "/images/posters/photography.png"
+ },
+ "poster_video": {
+  "page": "Home",
+  "kind": "Image",
+  "label": "Home poster \u2022 video",
+  "v": "/images/posters/video.png"
+ },
+ "72bd08d012802a42": {
+  "page": "Home",
+  "kind": "Image",
+  "v": "/images/ui-ux/aquamotion-ai/desktop/home.png",
+  "label": "home.png"
+ },
+ "0dbfe2d96534768b": {
+  "page": "Home",
+  "kind": "Image",
+  "v": "/images/graphic-design/Poster/arovian.png",
+  "label": "arovian.png"
+ },
+ "4594d617c49e9c4b": {
+  "page": "Home",
+  "kind": "Image",
+  "v": "/images/Portraits/portrait-11.png",
+  "label": "portrait-11.png"
+ },
+ "5b85775b0e042c1e": {
+  "page": "Home",
+  "kind": "Image",
+  "v": "/images/films/Cinematic Travel/cinematic-travel-01.jpeg",
+  "label": "cinematic-travel-01.jpeg"
+ },
+ "7bf71fd5c2fd8e27": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "HAMZA BAKSH",
+  "label": "HAMZA BAKSH"
+ },
+ "4d9b3910686f1c35": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Graphic",
+  "label": "Graphic"
+ },
+ "4a9f314bbba947b4": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Design",
+  "label": "Design"
+ },
+ "29597cdee6be6303": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "No.02",
+  "label": "No.02"
+ },
+ "c5b1c5e60b78fa4a": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "TYPE",
+  "label": "TYPE"
+ },
+ "ce7d2f157ffa910a": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "FORM",
+  "label": "FORM"
+ },
+ "bd8457f5377af436": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "SYSTEM",
+  "label": "SYSTEM"
+ },
+ "fc83fff4e4b75bd0": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "EXPERIMENTS IN",
+  "label": "EXPERIMENTS IN"
+ },
+ "c8eacf3467849e36": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "TYPOGRAPHY, FORM",
+  "label": "TYPOGRAPHY, FORM"
+ },
+ "33735f924fa15163": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "AND IDENTITY",
+  "label": "AND IDENTITY"
+ },
+ "970ea3995ab1d309": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "I build for screens.",
+  "label": "I build for screens."
+ },
+ "b231067e3aabb099": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "I shoot for stories.",
+  "label": "I shoot for stories."
+ },
+ "06dced4f6c28802d": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "I'm Hamza Baksh, an engineering student exploring artificial intelligence, digital design, photography and filmmaking.",
+  "label": "I'm Hamza Baksh, an engineering student exploring artificial intelligence, digital design, photography and filmmaking."
+ },
+ "e37143e5eba6f0ed": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Contact details coming soon.",
+  "label": "Contact details coming soon."
+ },
+ "e3762e8dbacb4ac2": {
+  "page": "Header",
+  "kind": "Image",
+  "v": "/images/Branding/hb-logo.png",
+  "label": "hb-logo.png"
+ },
+ "57a14300faffe83b": {
+  "page": "Header",
+  "kind": "Text",
+  "v": "Hamza Baksh",
+  "label": "Hamza Baksh"
+ },
+ "34ddf3e38b0a49f2": {
+  "page": "Header",
+  "kind": "Text",
+  "v": "Developer & Visual Creator",
+  "label": "Developer & Visual Creator"
+ },
+ "18fed3b93995503c": {
+  "page": "Header",
+  "kind": "Text",
+  "v": "Home",
+  "label": "Home"
+ },
+ "f85b832ae2dd8188": {
+  "page": "Header",
+  "kind": "Text",
+  "v": "Work",
+  "label": "Work"
+ },
+ "2de3b1aacd2213fe": {
+  "page": "Header",
+  "kind": "Text",
+  "v": "About",
+  "label": "About"
+ },
+ "505737b28ddee410": {
+  "page": "Header",
+  "kind": "Text",
+  "v": "Beyond Work",
+  "label": "Beyond Work"
+ },
+ "f8bd877cec273930": {
+  "page": "Header",
+  "kind": "Text",
+  "v": "\u2190 Home",
+  "label": "\u2190 Home"
+ },
+ "ea150e5addd97d97": {
+  "page": "Header",
+  "kind": "Text",
+  "v": "Let\u2019s talk",
+  "label": "Let\u2019s talk"
+ },
+ "addc91e4f5d01247": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "AquaMotion AI",
+  "label": "AquaMotion AI"
+ },
+ "04ca4bf3415a6c89": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Review a swim stroke frame by frame and compare training sessions.",
+  "label": "Review a swim stroke frame by frame and compare training sessions."
+ },
+ "c9fa2e98493f13bb": {
+  "page": "Home",
+  "kind": "Link",
+  "v": "https://aquamotion.ai.studio/",
+  "label": ""
+ },
+ "be450aaec41eaf9a": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "AL-AROVIAN",
+  "label": "AL-AROVIAN"
+ },
+ "cc36cec0f8fad873": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "An online perfume collection built around the character of each fragrance.",
+  "label": "An online perfume collection built around the character of each fragrance."
+ },
+ "f43a363aaa7ac234": {
+  "page": "Home",
+  "kind": "Link",
+  "v": "https://al-arovian-in.lovable.app/",
+  "label": ""
+ },
+ "661768468db07033": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Gahana Puzzle",
+  "label": "Gahana Puzzle"
+ },
+ "01365b5436dbc932": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Spot the pattern and solve your way through 20 levels.",
+  "label": "Spot the pattern and solve your way through 20 levels."
+ },
+ "c22ece309fe2d942": {
+  "page": "Home",
+  "kind": "Link",
+  "v": "https://gahana-puzzle.netlify.app/",
+  "label": ""
+ },
+ "d0ebcc6903349401": {
+  "page": "Home",
+  "kind": "Image",
+  "v": "/images/Branding/hb-logo.png",
+  "label": "hb-logo.png"
+ },
+ "cab2e3c9205eb000": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Hamza Baksh",
+  "label": "Hamza Baksh"
+ },
+ "fd1b9c159b54b000": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Developer & Visual Creator",
+  "label": "Developer & Visual Creator"
+ },
+ "f59af319d7103b37": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Explore",
+  "label": "Explore"
+ },
+ "3a3cac76507caf3f": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Home",
+  "label": "Home"
+ },
+ "322454b89693d6fb": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Projects",
+  "label": "Projects"
+ },
+ "4276ccfbb356d0b2": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "About me",
+  "label": "About me"
+ },
+ "e39dcf6947dad5ab": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Beyond Work",
+  "label": "Beyond Work"
+ },
+ "d9fce18d486fe4ce": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Contact",
+  "label": "Contact"
+ },
+ "a4cdf7cc719ed8e5": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Connect",
+  "label": "Connect"
+ },
+ "4a29ffe48b7671e7": {
+  "page": "Home",
+  "kind": "Link",
+  "v": "https://www.instagram.com/hamza__baksh/",
+  "label": ""
+ },
+ "d3844fa3fcc43cd9": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Instagram",
+  "label": "Instagram"
+ },
+ "6337d89e3a00b270": {
+  "page": "Home",
+  "kind": "Link",
+  "v": "https://wa.me/918435400253",
+  "label": "918435400253"
+ },
+ "8045a85e279a16f6": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "WhatsApp",
+  "label": "WhatsApp"
+ },
+ "3c9fff33c731f2b2": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Email",
+  "label": "Email"
+ },
+ "c62db1e912eb5832": {
+  "page": "Home",
+  "kind": "Link",
+  "v": "https://www.linkedin.com/in/md-hamza-baksh/",
+  "label": ""
+ },
+ "a0ca1d4c0371c15a": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "LinkedIn",
+  "label": "LinkedIn"
+ },
+ "415f20e5cbe93769": {
+  "page": "Home",
+  "kind": "Link",
+  "v": "https://github.com/hamzabaksh",
+  "label": "hamzabaksh"
+ },
+ "ce444645b1149c9f": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "GitHub",
+  "label": "GitHub"
+ },
+ "7bcf836d70d544d8": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Hamza Baksh.",
+  "label": "Hamza Baksh."
+ },
+ "f2292acb07d6c52c": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "All rights reserved.",
+  "label": "All rights reserved."
+ },
+ "b12191237dc29d33": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Back to top",
+  "label": "Back to top"
+ },
+ "e6d8c73a4c5fd1d4": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Behind the work",
+  "label": "Behind the work"
+ },
+ "ff8d032ef5ad8752": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Hi, I\u2019m",
+  "label": "Hi, I\u2019m"
+ },
+ "5d32ad7a1ed69a44": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Hamza.",
+  "label": "Hamza."
+ },
+ "f1c20473c4d2c6fa": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "I\u2019m a computer science student from Burhanpur, now based in Bhopal. I study AI and data science, design interfaces and capture the streets around me through photos and short films.",
+  "label": "I\u2019m a computer science student from Burhanpur, now based in Bhopal. I study AI and data science, design interfaces and capture the streets around me through photos and short films."
+ },
+ "08c9481755b0d6ae": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "More about me \u2197",
+  "label": "More about me \u2197"
+ },
+ "55b4d06fe22461bb": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Selected",
+  "label": "Selected"
+ },
+ "a2da2ddbccfbf5b3": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "projects",
+  "label": "projects"
+ },
+ "9b70db512f9e7a87": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "All projects \u2197",
+  "label": "All projects \u2197"
+ },
+ "be29e753bfc68aa6": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Let\u2019s",
+  "label": "Let\u2019s"
+ },
+ "deedef65c07b7cfc": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "talk.",
+  "label": "talk."
+ },
+ "9c897805d1b3940b": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Have a project in mind?",
+  "label": "Have a project in mind?"
+ },
+ "e7881efe64decb56": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Beyond",
+  "label": "Beyond"
+ },
+ "bccfe4e2727a0903": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "work.",
+  "label": "work."
+ },
+ "4cffa49f235a3efc": {
+  "page": "Home",
+  "kind": "Text",
+  "v": "Travel, photos & moments",
+  "label": "Travel, photos & moments"
+ },
+ "9d77e66490dc11d1": {
+  "page": "About",
+  "kind": "Text",
+  "v": "\u2190 Back to home",
+  "label": "\u2190 Back to home"
+ },
+ "1c8655d5224104a0": {
+  "page": "About",
+  "kind": "Text",
+  "v": "ABOUT",
+  "label": "ABOUT"
+ },
+ "df2070d834fee9be": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Me",
+  "label": "Me"
+ },
+ "b7f795836cd16d2a": {
+  "page": "About",
+  "kind": "Image",
+  "v": "/images/Portraits/portrait-02.png",
+  "label": "portrait-02.png"
+ },
+ "3e777f95716cef73": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Hi, I\u2019m Hamza Baksh.",
+  "label": "Hi, I\u2019m Hamza Baksh."
+ },
+ "0913380be687ee5a": {
+  "page": "About",
+  "kind": "Text",
+  "v": "I build web apps, design brand identities and tell stories through photography and film.",
+  "label": "I build web apps, design brand identities and tell stories through photography and film."
+ },
+ "8dca510e5c0778a4": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Let\u2019s talk \u2197",
+  "label": "Let\u2019s talk \u2197"
+ },
+ "b47ef62673359eda": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Explore my work \u2197",
+  "label": "Explore my work \u2197"
+ },
+ "4df0e41e5258bdf8": {
+  "page": "About",
+  "kind": "Text",
+  "v": "R\u00e9sum\u00e9 \u2193",
+  "label": "R\u00e9sum\u00e9 \u2193"
+ },
+ "2e3d3d55f89482c0": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Hometown",
+  "label": "Hometown"
+ },
+ "d3014f0bf4d3c331": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Burhanpur, MP",
+  "label": "Burhanpur, MP"
+ },
+ "ef96a726b09429b1": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Based in",
+  "label": "Based in"
+ },
+ "9bcf76c669a50c54": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Bhopal, MP",
+  "label": "Bhopal, MP"
+ },
+ "8a37e39e45b53aa9": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Age",
+  "label": "Age"
+ },
+ "d6c58e761f7d165e": {
+  "page": "About",
+  "kind": "Text",
+  "v": "19 years",
+  "label": "19 years"
+ },
+ "76ebf04b57363189": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Currently",
+  "label": "Currently"
+ },
+ "f6cb7a1e5743b11c": {
+  "page": "About",
+  "kind": "Text",
+  "v": "2nd year, B.Tech",
+  "label": "2nd year, B.Tech"
+ },
+ "15a2acaa8ea65137": {
+  "page": "About",
+  "kind": "Text",
+  "v": "My story",
+  "label": "My story"
+ },
+ "80aa920407638b43": {
+  "page": "About",
+  "kind": "Text",
+  "v": "I\u2019m from Burhanpur and now study computer science in Bhopal. My camera still shapes the way I design. When I\u2019m framing a street photo or laying out an app screen, I start with the same question.",
+  "label": "I\u2019m from Burhanpur and now study computer science in Bhopal. My camera still shapes the way I design. When I\u2019m framing a street photo or laying out an app screen, I start with the same question."
+ },
+ "f6d796371c628eef": {
+  "page": "About",
+  "kind": "Text",
+  "v": "What should you notice first?",
+  "label": "What should you notice first?"
+ },
+ "6f86b67ac49e527d": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Education",
+  "label": "Education"
+ },
+ "eb67c7c1e6e38316": {
+  "page": "About",
+  "kind": "Text",
+  "v": "College \u00b7 Bhopal",
+  "label": "College \u00b7 Bhopal"
+ },
+ "b404536d84bac37b": {
+  "page": "About",
+  "kind": "Text",
+  "v": "TIT College",
+  "label": "TIT College"
+ },
+ "75aea53f58d445ac": {
+  "page": "About",
+  "kind": "Text",
+  "v": "B.Tech in Computer Science & Engineering, specialising in Artificial Intelligence & Data Science.",
+  "label": "B.Tech in Computer Science & Engineering, specialising in Artificial Intelligence & Data Science."
+ },
+ "beed49fe6a38d388": {
+  "page": "About",
+  "kind": "Text",
+  "v": "School \u00b7 Burhanpur",
+  "label": "School \u00b7 Burhanpur"
+ },
+ "15c42871de6fe016": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Hakimia English School",
+  "label": "Hakimia English School"
+ },
+ "801e067a689d6834": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Burhanpur, Madhya Pradesh.",
+  "label": "Burhanpur, Madhya Pradesh."
+ },
+ "b536149181ed5164": {
+  "page": "About",
+  "kind": "Text",
+  "v": "What I do",
+  "label": "What I do"
+ },
+ "f227b2eece12d2b1": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Development & AI",
+  "label": "Development & AI"
+ },
+ "6ca231b78b51e093": {
+  "page": "About",
+  "kind": "Text",
+  "v": "My projects range from Gahana Puzzle, a 20-level pattern game, to AquaMotion AI, a team project exploring how swimmers can review their technique.",
+  "label": "My projects range from Gahana Puzzle, a 20-level pattern game, to AquaMotion AI, a team project exploring how swimmers can review their technique."
+ },
+ "a4630b5fa52832f7": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Design & branding",
+  "label": "Design & branding"
+ },
+ "bf29a53d3b8a189d": {
+  "page": "About",
+  "kind": "Text",
+  "v": "I work on interfaces, logos and print layouts. For AL-AROVIAN, I explored how a perfume brand could carry the same look from a poster to an online store.",
+  "label": "I work on interfaces, logos and print layouts. For AL-AROVIAN, I explored how a perfume brand could carry the same look from a poster to an online store."
+ },
+ "1eb97c95914cb46d": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Photography",
+  "label": "Photography"
+ },
+ "0c1d6630989cb748": {
+  "page": "About",
+  "kind": "Text",
+  "v": "I photograph street scenes, architecture and nature, looking for the details that give a place its character.",
+  "label": "I photograph street scenes, architecture and nature, looking for the details that give a place its character."
+ },
+ "bed6074fa30e0e16": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Film & editing",
+  "label": "Film & editing"
+ },
+ "ddc63039ff12b372": {
+  "page": "About",
+  "kind": "Text",
+  "v": "I edit travel reels and project explainers. For JeewanSetu AI, I used simple Hindi narration to explain life insurance through everyday situations.",
+  "label": "I edit travel reels and project explainers. For JeewanSetu AI, I used simple Hindi narration to explain life insurance through everyday situations."
+ },
+ "7b327999b35b315a": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Off the clock",
+  "label": "Off the clock"
+ },
+ "b0be8c7e05a867df": {
+  "page": "About",
+  "kind": "Text",
+  "v": "On trips, I collect short clips, photos and ideas for my next edit.",
+  "label": "On trips, I collect short clips, photos and ideas for my next edit."
+ },
+ "0d1f262a83f0d643": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Beyond Work \u2197",
+  "label": "Beyond Work \u2197"
+ },
+ "c63aa8241af6a522": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Have a project in mind?",
+  "label": "Have a project in mind?"
+ },
+ "2acb2e08069e9e0b": {
+  "page": "About",
+  "kind": "Text",
+  "v": "Start a conversation \u2197",
+  "label": "Start a conversation \u2197"
+ },
+ "02c98fca8abc2101": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "Travel Diaries",
+  "label": "Travel Diaries"
+ },
+ "e6cbcd1794558532": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "Notes from the road",
+  "label": "Notes from the road"
+ },
+ "57c683c1059b61b2": {
+  "page": "Beyond Work",
+  "kind": "Image",
+  "v": "/images/beyond-work/Travel/travelling.png",
+  "label": "travelling.png"
+ },
+ "870315b72af9f32b": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "Behind the Scenes",
+  "label": "Behind the Scenes"
+ },
+ "294b0b85b17b5066": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "Making a reel",
+  "label": "Making a reel"
+ },
+ "23ade66e64373319": {
+  "page": "Beyond Work",
+  "kind": "Image",
+  "v": "/images/beyond-work/behind-the-scenes/bts.png",
+  "label": "bts.png"
+ },
+ "953bb78ddd456236": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "Playground",
+  "label": "Playground"
+ },
+ "079c1926c4525464": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "Creative experiments",
+  "label": "Creative experiments"
+ },
+ "8672b5619533b241": {
+  "page": "Beyond Work",
+  "kind": "Image",
+  "v": "/images/beyond-work/Experiment/exp.png",
+  "label": "exp.png"
+ },
+ "6a150de54b1bb2a8": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "Personal Moments",
+  "label": "Personal Moments"
+ },
+ "cea6dec1ed835181": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "Life outside work",
+  "label": "Life outside work"
+ },
+ "bd4cea7ae15d3c82": {
+  "page": "Beyond Work",
+  "kind": "Image",
+  "v": "/images/beyond-work/Personal/personal.png",
+  "label": "personal.png"
+ },
+ "a0c02d2fd6e5a675": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "College Life",
+  "label": "College Life"
+ },
+ "53aa2ec85eb21a80": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "Campus days",
+  "label": "Campus days"
+ },
+ "f26a3c8837be34e6": {
+  "page": "Beyond Work",
+  "kind": "Image",
+  "v": "/images/beyond-work/College/college-life.png",
+  "label": "college-life.png"
+ },
+ "ec85c3f91a91ae05": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "Internship",
+  "label": "Internship"
+ },
+ "c450f46a558741a5": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "Learning on the job",
+  "label": "Learning on the job"
+ },
+ "dfd42b5fff7e18d3": {
+  "page": "Beyond Work",
+  "kind": "Image",
+  "v": "/images/beyond-work/internship/intern.png",
+  "label": "intern.png"
+ },
+ "f5877852a367d85c": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "\u2190 Back to home",
+  "label": "\u2190 Back to home"
+ },
+ "d95bc1a38e574993": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "BEYOND",
+  "label": "BEYOND"
+ },
+ "3d1915117c166004": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "Work",
+  "label": "Work"
+ },
+ "5a7f94ba45abb3e0": {
+  "page": "Beyond Work",
+  "kind": "Text",
+  "v": "Travel notes, reels and little experiments.",
+  "label": "Travel notes, reels and little experiments."
+ },
+ "9de3645e0328b38b": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "LET\u2019S",
+  "label": "LET\u2019S"
+ },
+ "b1fe5c1b5a07d804": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "Talk",
+  "label": "Talk"
+ },
+ "7ed7ff6d01919ffc": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "Have a project",
+  "label": "Have a project"
+ },
+ "708fb8454ce32860": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "in mind?",
+  "label": "in mind?"
+ },
+ "7e1ac30352cdac9a": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "Tell me what you\u2019re building and how I can help.",
+  "label": "Tell me what you\u2019re building and how I can help."
+ },
+ "fc41c98fe98bc43a": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "Email",
+  "label": "Email"
+ },
+ "88a2c52c2cfa71eb": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "WhatsApp",
+  "label": "WhatsApp"
+ },
+ "8bc9ad1ceda000a1": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "Instagram",
+  "label": "Instagram"
+ },
+ "5694e81ff7bb91d5": {
+  "page": "Contact",
+  "kind": "Link",
+  "v": "https://www.linkedin.com/in/md-hamza-baksh/",
+  "label": ""
+ },
+ "7a729b1800c91d82": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "LinkedIn",
+  "label": "LinkedIn"
+ },
+ "c9374f52826fc25d": {
+  "page": "Contact",
+  "kind": "Link",
+  "v": "https://github.com/hamzabaksh",
+  "label": "hamzabaksh"
+ },
+ "add7847127bb7b36": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "GitHub",
+  "label": "GitHub"
+ },
+ "66d3da7f6ad6cf6a": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "AquaMotion AI",
+  "label": "AquaMotion AI"
+ },
+ "e9e0a200d69fa8c4": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "Review swimming footage, study stroke technique and compare training sessions.",
+  "label": "Review swimming footage, study stroke technique and compare training sessions."
+ },
+ "94ddcb5ffd4ca31a": {
+  "page": "Development",
+  "kind": "Link",
+  "v": "https://aquamotion.ai.studio/",
+  "label": ""
+ },
+ "0fb2c55ff3c1f462": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/aquamotion-ai/desktop/logo.png",
+  "label": "logo.png"
+ },
+ "14ea0887ecd93f5d": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/aquamotion-ai/desktop/home.png",
+  "label": "home.png"
+ },
+ "44344a6e602b1dec": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/aquamotion-ai/desktop/dashboard.png",
+  "label": "dashboard.png"
+ },
+ "62116c931e46d2e6": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/aquamotion-ai/desktop/analysis.png",
+  "label": "analysis.png"
+ },
+ "cef5f73e5f160789": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "Arovian",
+  "label": "Arovian"
+ },
+ "422fb6b03241d8a5": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "A fragrance storefront for AL-AROVIAN. Explore the collection and individual perfumes.",
+  "label": "A fragrance storefront for AL-AROVIAN. Explore the collection and individual perfumes."
+ },
+ "de265e06e11987e2": {
+  "page": "Development",
+  "kind": "Link",
+  "v": "https://al-arovian-in.lovable.app/",
+  "label": ""
+ },
+ "fcc949c2eed0f9a4": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/al-arovian/desktop/logo.png",
+  "label": "logo.png"
+ },
+ "64b749008206746e": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/al-arovian/desktop/home.png",
+  "label": "home.png"
+ },
+ "d32b545a5aaabbc6": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/al-arovian/desktop/collection.png",
+  "label": "collection.png"
+ },
+ "bc5bda4693645031": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/al-arovian/desktop/story.png",
+  "label": "story.png"
+ },
+ "80cb881c2a60603d": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "Zarqaft",
+  "label": "Zarqaft"
+ },
+ "4ca259ef5ed88bad": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "A closer look at the Zarqaft mobile app and its interface.",
+  "label": "A closer look at the Zarqaft mobile app and its interface."
+ },
+ "f10703ea614e268a": {
+  "page": "Development",
+  "kind": "Link",
+  "v": "https://zarqaft-store.ai.studio/",
+  "label": ""
+ },
+ "aca6bb95d3565c09": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/zarqaft/desktop/logo.png",
+  "label": "logo.png"
+ },
+ "ad889599b37acf17": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/zarqaft/desktop/home.png",
+  "label": "home.png"
+ },
+ "ed9ed179b2d31b0c": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/zarqaft/desktop/product.png",
+  "label": "product.png"
+ },
+ "c7addac0690066c9": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/zarqaft/desktop/shop.png",
+  "label": "shop.png"
+ },
+ "96dc8e99b0a0b942": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "JeewanSetu AI",
+  "label": "JeewanSetu AI"
+ },
+ "6fddcfeef6c221ed": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "A multilingual life insurance assistant concept for rural India, with voice and text guidance.",
+  "label": "A multilingual life insurance assistant concept for rural India, with voice and text guidance."
+ },
+ "9a192b939115448d": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/jeewansetu-ai/desktop/logo.png",
+  "label": "logo.png"
+ },
+ "f9908ffe53b5b649": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/jeewansetu-ai/desktop/home.png",
+  "label": "home.png"
+ },
+ "44e9be3787d80bd1": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/jeewansetu-ai/desktop/home.webp",
+  "label": "home.webp"
+ },
+ "98d6b1662afb18e6": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/jeewansetu-ai/desktop/ai-assistant.png",
+  "label": "ai-assistant.png"
+ },
+ "7b7dd4a50b605db4": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/jeewansetu-ai/desktop/ai-assistant.webp",
+  "label": "ai-assistant.webp"
+ },
+ "b3b9a888188eba28": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/jeewansetu-ai/desktop/help.png",
+  "label": "help.png"
+ },
+ "d04b1b959a64592f": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/jeewansetu-ai/desktop/understand-insurance.webp",
+  "label": "understand-insurance.webp"
+ },
+ "3c03d2c695182ff6": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "Gahana Puzzle",
+  "label": "Gahana Puzzle"
+ },
+ "f8bd304c10236225": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "Recognise patterns and solve visual puzzles across 20 levels.",
+  "label": "Recognise patterns and solve visual puzzles across 20 levels."
+ },
+ "168cdab040e81c49": {
+  "page": "Development",
+  "kind": "Link",
+  "v": "https://gahana-puzzle.netlify.app/",
+  "label": ""
+ },
+ "5d37300b5de29b83": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/gahanapuzzle/desktop/logo.png",
+  "label": "logo.png"
+ },
+ "f42a6be5c35783be": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/gahanapuzzle/desktop/home.png",
+  "label": "home.png"
+ },
+ "cf5cbc108fea98af": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/gahanapuzzle/desktop/level-map.png",
+  "label": "level-map.png"
+ },
+ "b0a9a59f852a3a69": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/gahanapuzzle/desktop/complete-level.png",
+  "label": "complete-level.png"
+ },
+ "aaddb3c42fe5ae99": {
+  "page": "Development",
+  "kind": "Image",
+  "v": "/images/ui-ux/gahanapuzzle/desktop/play.png",
+  "label": "play.png"
+ },
+ "a191fcbd8baa9394": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "\u2190 Back to home",
+  "label": "\u2190 Back to home"
+ },
+ "327f398a7a16dae9": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "DEVELOPMENT",
+  "label": "DEVELOPMENT"
+ },
+ "338da66bbbd5c163": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "& AI",
+  "label": "& AI"
+ },
+ "04c2d1f20865e702": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "From ideas to interactive experiences.",
+  "label": "From ideas to interactive experiences."
+ },
+ "d92cb508cf1e5e52": {
+  "page": "Development",
+  "kind": "Text",
+  "v": "Project overview /",
+  "label": ""
+ },
+ "6543cf9860fd4529": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "\u2190 Back to home",
+  "label": "\u2190 Back to home"
+ },
+ "7f563b393ae94648": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "FILMS",
+  "label": "FILMS"
+ },
+ "419aa4d1364d7ea1": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "& Video Editing",
+  "label": "& Video Editing"
+ },
+ "070648fae03efa11": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Video unavailable. Check the MP4 file.",
+  "label": "Video unavailable. Check the MP4 file."
+ },
+ "a7489e185996a8fc": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Selected edits",
+  "label": "Selected edits"
+ },
+ "f87397978db1d89d": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "\u2190 Showreel",
+  "label": "\u2190 Showreel"
+ },
+ "37f7489873c1872b": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "arovian landscape",
+  "label": "arovian landscape"
+ },
+ "86337b1348179d3a": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Logos/Landscape/arovian-landscape-e0d1f12af4.png",
+  "label": "arovian-landscape-e0d1f12af4.png"
+ },
+ "aa899f4ab92834d3": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "arovian",
+  "label": "arovian"
+ },
+ "7f4f999f093170b7": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Logos/Square/arovian-b6564c9ff6.png",
+  "label": "arovian-b6564c9ff6.png"
+ },
+ "0c83f158beceb076": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "happy home",
+  "label": "happy home"
+ },
+ "3a74cf1910a7642b": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Logos/Square/happy-home-2bf98ab738.png",
+  "label": "happy-home-2bf98ab738.png"
+ },
+ "2870cfc8632b58fa": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "macro deal",
+  "label": "macro deal"
+ },
+ "ce81c5f773d12c93": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Logos/Square/macro%20deal-3e65683086.png",
+  "label": "macro%20deal-3e65683086.png"
+ },
+ "056458880dc8f221": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "maryam logo",
+  "label": "maryam logo"
+ },
+ "09ccdcddbfaecc29": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Logos/Square/maryam-logo-b0b1b82f35.png",
+  "label": "maryam-logo-b0b1b82f35.png"
+ },
+ "bdb30081fa92e50f": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Posters/Landscape/arovian-ff27c80951.png",
+  "label": "arovian-ff27c80951.png"
+ },
+ "163d4806434b0c0a": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "maryam banner",
+  "label": "maryam banner"
+ },
+ "fe3a80db5491ddc1": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Banners/Landscape/maryam-banner-1894285a04.png",
+  "label": "maryam-banner-1894285a04.png"
+ },
+ "ff1e9fc56d81b877": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "arovian1",
+  "label": "arovian1"
+ },
+ "205f0df5ffbd4507": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Branding/Portrait/arovian1-11a5226231.png",
+  "label": "arovian1-11a5226231.png"
+ },
+ "564fd5e1e7cd8455": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "arovian2",
+  "label": "arovian2"
+ },
+ "982b9c0f1e513a68": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Branding/Portrait/arovian2-1dd659cbd2.png",
+  "label": "arovian2-1dd659cbd2.png"
+ },
+ "bdbc6f563f1251b3": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "craft wu",
+  "label": "craft wu"
+ },
+ "854161e0c653d9bd": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Branding/Square/craft-wu-f90e3d3ba0.png",
+  "label": "craft-wu-f90e3d3ba0.png"
+ },
+ "5bb87433ea2bf28a": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "craft wu2",
+  "label": "craft wu2"
+ },
+ "709cfb2dfd37a216": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Branding/Square/craft-wu2-e6d1a0a725.png",
+  "label": "craft-wu2-e6d1a0a725.png"
+ },
+ "1041f2c5bc95320f": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "maryam invites",
+  "label": "maryam invites"
+ },
+ "c89b1ec8d86616d1": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Branding/Portrait/maryam-invites-b359815cce.png",
+  "label": "maryam-invites-b359815cce.png"
+ },
+ "69209b81041174e2": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "zarqaft bahar",
+  "label": "zarqaft bahar"
+ },
+ "d82489b9e57d4761": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Branding/Portrait/zarqaft-bahar-6d680afeb3.png",
+  "label": "zarqaft-bahar-6d680afeb3.png"
+ },
+ "fb39de60aae304bf": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "Type Form System",
+  "label": "Type Form System"
+ },
+ "37854cb7ba9e50e2": {
+  "page": "Graphic Design",
+  "kind": "Image",
+  "v": "/images/hb-organized/Typography/Square/graphic-c68bfa85ce.png",
+  "label": "graphic-c68bfa85ce.png"
+ },
+ "951e0967b89ac548": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "\u2190 Back to home",
+  "label": "\u2190 Back to home"
+ },
+ "b0d0c936227b1f98": {
+  "page": "Graphic Design",
+  "kind": "Link",
+  "v": "https://www.instagram.com/hamzas_creative/",
+  "label": ""
+ },
+ "7c1e7199d9d5e538": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "@hamzas_creative \u2197",
+  "label": "@hamzas_creative \u2197"
+ },
+ "26c599e456536573": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "GRAPHIC",
+  "label": "GRAPHIC"
+ },
+ "6af02e7ffc1a70b7": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "Design",
+  "label": "Design"
+ },
+ "c356410d3409eb1b": {
+  "page": "Graphic Design",
+  "kind": "Text",
+  "v": "Turning ideas into visual identities.",
+  "label": "Turning ideas into visual identities."
+ },
+ "bf584683df3ec373": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "Send a",
+  "label": "Send a"
+ },
+ "847195816d070ac6": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "message.",
+  "label": "message."
+ },
+ "431f0608b83322dd": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "Your name",
+  "label": "Your name"
+ },
+ "e1f16670c2367f28": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "Your email",
+  "label": "Your email"
+ },
+ "542d1780a04a9a88": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "Project type",
+  "label": "Project type"
+ },
+ "85567893e8a1745c": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "Select a project type",
+  "label": "Select a project type"
+ },
+ "8feddd33ba561c23": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "Specify your project",
+  "label": "Specify your project"
+ },
+ "d1977e73c791c72b": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "Message",
+  "label": "Message"
+ },
+ "fcec720021a64b0c": {
+  "page": "Contact",
+  "kind": "Text",
+  "v": "Message sent successfully. Thank you for reaching out!",
+  "label": "Message sent successfully. Thank you for reaching out!"
+ },
+ "c14cb1b5d228540e": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Image unavailable",
+  "label": "Image unavailable"
+ },
+ "0d246e1d03b38ad9": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "\u2190 Back to home",
+  "label": "\u2190 Back to home"
+ },
+ "b9ff554a139a7668": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "PHOTOGRAPHY",
+  "label": "PHOTOGRAPHY"
+ },
+ "be2b861c927b76ed": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "The world through my lens.",
+  "label": "The world through my lens."
+ },
+ "423812061613e2a2": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "albums",
+  "label": "albums"
+ },
+ "1a204ad50051374e": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "All albums",
+  "label": "All albums"
+ },
+ "2e77e09c7dae7699": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "General",
+  "label": "General"
+ },
+ "262a806060de9f9e": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "\u2190 Previous",
+  "label": "\u2190 Previous"
+ },
+ "3e3b3788edd4edc4": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "of",
+  "label": "of"
+ },
+ "5bfa98d5115aeda3": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Next \u2192",
+  "label": "Next \u2192"
+ },
+ "9d2a8b8357cbd7df": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "No photos in this album.",
+  "label": "No photos in this album."
+ },
+ "943b568bc95de4dd": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Showreel",
+  "label": "Showreel"
+ },
+ "f65b9e08c1b8a415": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/hb-film-cover.png",
+  "label": "Showreel"
+ },
+ "94bba6f747c07910": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Showreel"
+ },
+ "d322143114fb50ee": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "AI Video 01",
+  "label": "AI Video 01"
+ },
+ "9baedf0857646c64": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Ai-Video/ai-video-01.jpeg",
+  "label": "AI Video 01"
+ },
+ "ea04a08d225246cf": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "AI Video 01"
+ },
+ "5cad035c5d615ef6": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Architecture 01",
+  "label": "Architecture 01"
+ },
+ "81bbb502c6b86abf": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/architecture/architecture-01.jpeg",
+  "label": "Architecture 01"
+ },
+ "222ba5ec8bd4d42e": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Architecture 01"
+ },
+ "59f86e022e7424a8": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Travel 01",
+  "label": "Travel 01"
+ },
+ "3d5ecf65fbd0c1ce": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Cinematic%20Travel/cinematic-travel-01.jpeg",
+  "label": "Travel 01"
+ },
+ "3f19dbafe1456cd2": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Travel 01"
+ },
+ "20487c0b111b2ee9": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Cityscape 01",
+  "label": "Cityscape 01"
+ },
+ "57039b762c9bfa18": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Cityscape/cityscape-01.jpeg",
+  "label": "Cityscape 01"
+ },
+ "2d6a8886a2648f2d": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Cityscape 01"
+ },
+ "83c285ec6a6b3e6f": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Nature 01",
+  "label": "Nature 01"
+ },
+ "63e46f99714abc38": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Nature/nature-01.jpeg",
+  "label": "Nature 01"
+ },
+ "c0c5542a09e40021": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Nature 01"
+ },
+ "8c25ba6b86ea645c": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Vlogging 01",
+  "label": "Vlogging 01"
+ },
+ "a009b192e4d24655": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Vlogging/vlogging-01.jpeg",
+  "label": "Vlogging 01"
+ },
+ "09f0b11978c2a2fd": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Vlogging 01"
+ },
+ "08ec97a84e1f3f84": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Wildlife 01",
+  "label": "Wildlife 01"
+ },
+ "daa4877e0db039bb": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Wildlife/wildlife-01.jpeg",
+  "label": "Wildlife 01"
+ },
+ "fd038ba8c431638e": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Wildlife 01"
+ },
+ "350e2e62947a2cdd": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "JeewanSetu AI",
+  "label": "JeewanSetu AI"
+ },
+ "bd2f5a0e2516551d": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Ai-Video/jeewansetu-ai.png",
+  "label": "JeewanSetu AI"
+ },
+ "41fe190ab439c924": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "JeewanSetu AI"
+ },
+ "d77b9e41c24275c4": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Architecture 02",
+  "label": "Architecture 02"
+ },
+ "fe721bb7da52c10f": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/architecture/architecture-02.jpeg",
+  "label": "Architecture 02"
+ },
+ "98caa6f12f907174": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Architecture 02"
+ },
+ "679e08a30e5bc2a6": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Travel 02",
+  "label": "Travel 02"
+ },
+ "d0807ceaaefa2ccb": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Cinematic%20Travel/cinematic-travel-02.jpeg",
+  "label": "Travel 02"
+ },
+ "8b7fa4342b40e874": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Travel 02"
+ },
+ "05b83d299ff16951": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Nature 02",
+  "label": "Nature 02"
+ },
+ "414c6e0158937fff": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Nature/nature-02.jpeg",
+  "label": "Nature 02"
+ },
+ "f60e300ff8a8ede3": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Nature 02"
+ },
+ "a533de5f5d075877": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Vlogging 02",
+  "label": "Vlogging 02"
+ },
+ "a2666218cce8a06c": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Vlogging/vlogging-02.jpeg",
+  "label": "Vlogging 02"
+ },
+ "5f548b16529c6a58": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Vlogging 02"
+ },
+ "bb30f9988b7668b5": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Wildlife 02",
+  "label": "Wildlife 02"
+ },
+ "9a9abe78b07e4a99": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Wildlife/wildlife-02.jpeg",
+  "label": "Wildlife 02"
+ },
+ "461e682383aeb9ad": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Wildlife 02"
+ },
+ "213dcf676b3e058e": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Travel 03",
+  "label": "Travel 03"
+ },
+ "02dbc9d070ebc2f5": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Cinematic%20Travel/cinematic-travel-03.jpeg",
+  "label": "Travel 03"
+ },
+ "fb8a57748821dba5": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Travel 03"
+ },
+ "2a0c54bfd5b16508": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Nature 03",
+  "label": "Nature 03"
+ },
+ "08a7178651e987f8": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Nature/nature-03.jpeg",
+  "label": "Nature 03"
+ },
+ "d7f48124362bc69f": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Nature 03"
+ },
+ "5928d0507fa681e7": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Vlogging 03",
+  "label": "Vlogging 03"
+ },
+ "b9b108d93932b63a": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Vlogging/vlogging-03.jpeg",
+  "label": "Vlogging 03"
+ },
+ "139a6b123a5cef8a": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Vlogging 03"
+ },
+ "d73bd8f356ccea4e": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Wildlife 03",
+  "label": "Wildlife 03"
+ },
+ "9b0e71af6196ae9c": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Wildlife/wildlife-03.jpeg",
+  "label": "Wildlife 03"
+ },
+ "dca5f5f4c043309a": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Wildlife 03"
+ },
+ "5f635a13c15e6f71": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Vlogging 04",
+  "label": "Vlogging 04"
+ },
+ "14a7593493476e9e": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Vlogging/vlogging-04.jpeg",
+  "label": "Vlogging 04"
+ },
+ "bff362e7801f8976": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Vlogging 04"
+ },
+ "4739dbe4975941f2": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Vlogging 05",
+  "label": "Vlogging 05"
+ },
+ "3c0c795e2b6bc912": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Vlogging/vlogging-05.jpeg",
+  "label": "Vlogging 05"
+ },
+ "da7326369df6b3a6": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Vlogging 05"
+ },
+ "a5e91a8f8930562d": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Vlogging 06",
+  "label": "Vlogging 06"
+ },
+ "22c9c82df180fff2": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Vlogging/hb-vlog-ride.webp",
+  "label": "Vlogging 06"
+ },
+ "0e9e293f5c8a6bcf": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Vlogging 06"
+ },
+ "16e029d4def8d8cf": {
+  "page": "Films",
+  "kind": "Text",
+  "v": "Vlogging 07",
+  "label": "Vlogging 07"
+ },
+ "cd8f3d835d14a552": {
+  "page": "Films",
+  "kind": "Image",
+  "v": "/images/films/Vlogging/hb-vlog-hills.webp",
+  "label": "Vlogging 07"
+ },
+ "dedfaab7adc60ba3": {
+  "page": "Films",
+  "kind": "Video",
+  "v": "",
+  "label": "Vlogging 07"
+ },
+ "36669d341f5b6cd3": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 01",
+  "label": "Nature landscape 01"
+ },
+ "9f08d59fa4644348": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-01.jpg",
+  "label": "Nature landscape 01"
+ },
+ "ed03d855b9999dd4": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Close up 01",
+  "label": "Close up 01"
+ },
+ "830ddcbb32d25d56": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Close-Up/close-up-01.jpg",
+  "label": "Close up 01"
+ },
+ "2fe33704b687344c": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Flower 01",
+  "label": "Flower 01"
+ },
+ "9db32c720cc4fd69": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Flower/flower-01.jpg",
+  "label": "Flower 01"
+ },
+ "51ddd43322efeb9b": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 01",
+  "label": "Lalbagh palace indore 01"
+ },
+ "c00fa563bbed1ed6": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-01.jpg",
+  "label": "Lalbagh palace indore 01"
+ },
+ "f7b9bd436fee0b25": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 01",
+  "label": "Manav sanghralaye bhopal 01"
+ },
+ "1f1812b2b252902a": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-01.jpg",
+  "label": "Manav sanghralaye bhopal 01"
+ },
+ "29891942dfb66757": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Sky 01",
+  "label": "Sky 01"
+ },
+ "68c95e04f0be842f": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Sky/sky-01.jpg",
+  "label": "Sky 01"
+ },
+ "8f8efae66c0113ec": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Village 01",
+  "label": "Village 01"
+ },
+ "c113180fcd7778b0": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Village/village-01.jpg",
+  "label": "Village 01"
+ },
+ "e62502785a1303e4": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Animal 01",
+  "label": "Animal 01"
+ },
+ "f17df8dffa5792a2": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Animal/animal-01.jpg",
+  "label": "Animal 01"
+ },
+ "bf0c9e2333261ccd": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 01",
+  "label": "Birds 01"
+ },
+ "4b67c9996a2fffc1": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-01.jpg",
+  "label": "Birds 01"
+ },
+ "01e872bd3bcaf59a": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Reptile 01",
+  "label": "Reptile 01"
+ },
+ "656ca34dffeb9148": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Reptile/reptile-01.jpg",
+  "label": "Reptile 01"
+ },
+ "4b630f14fd113837": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 02",
+  "label": "Nature landscape 02"
+ },
+ "b3981f1234a75344": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-02.jpg",
+  "label": "Nature landscape 02"
+ },
+ "ec87144666db39de": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Close up 02",
+  "label": "Close up 02"
+ },
+ "0e31299b61004757": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Close-Up/close-up-02.jpg",
+  "label": "Close up 02"
+ },
+ "d737d6a835af40ba": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Flower 02",
+  "label": "Flower 02"
+ },
+ "b4b0bd4309d0c551": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Flower/flower-02.jpg",
+  "label": "Flower 02"
+ },
+ "bcb2488ba5bb5de3": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 02",
+  "label": "Lalbagh palace indore 02"
+ },
+ "14c65b6c4cd59ff4": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-02.jpg",
+  "label": "Lalbagh palace indore 02"
+ },
+ "d95834a4b9a234c7": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 02",
+  "label": "Manav sanghralaye bhopal 02"
+ },
+ "8d12bc020dc71426": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-02.jpg",
+  "label": "Manav sanghralaye bhopal 02"
+ },
+ "983ed298fa384679": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Sky 02",
+  "label": "Sky 02"
+ },
+ "d8d82000ec83232d": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Sky/sky-02.jpg",
+  "label": "Sky 02"
+ },
+ "dd6d32466d1e229a": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Village 02",
+  "label": "Village 02"
+ },
+ "75d95623a833136c": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Village/village-02.jpg",
+  "label": "Village 02"
+ },
+ "9e066b8016745dff": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Animal 02",
+  "label": "Animal 02"
+ },
+ "e6c3a7a27be3e5c8": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Animal/animal-02.jpg",
+  "label": "Animal 02"
+ },
+ "ef080475ec1e8066": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 02",
+  "label": "Birds 02"
+ },
+ "75f2fee949ebf620": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-02.jpg",
+  "label": "Birds 02"
+ },
+ "b5dcb6dfc40056c0": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Reptile 02",
+  "label": "Reptile 02"
+ },
+ "002d9cd43877eb78": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Reptile/reptile-02.jpg",
+  "label": "Reptile 02"
+ },
+ "1945d93b9e46bca7": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 03",
+  "label": "Nature landscape 03"
+ },
+ "944f5bf577f0d2a9": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-03.jpg",
+  "label": "Nature landscape 03"
+ },
+ "22443f14f62a8ee1": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Close up 03",
+  "label": "Close up 03"
+ },
+ "5f81e22b55ee3c03": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Close-Up/close-up-03.jpg",
+  "label": "Close up 03"
+ },
+ "7476848c312d749d": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Flower 03",
+  "label": "Flower 03"
+ },
+ "7172c74e860e68d2": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Flower/flower-03.jpg",
+  "label": "Flower 03"
+ },
+ "1589ef0000de2adc": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 03",
+  "label": "Lalbagh palace indore 03"
+ },
+ "51b7a77f670e334e": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-03.jpg",
+  "label": "Lalbagh palace indore 03"
+ },
+ "0703921a05776cbd": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 03",
+  "label": "Manav sanghralaye bhopal 03"
+ },
+ "a97904b87f476029": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-03.jpg",
+  "label": "Manav sanghralaye bhopal 03"
+ },
+ "aacfbb69b2d8424f": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Sky 03",
+  "label": "Sky 03"
+ },
+ "3a214c75f60cdb19": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Sky/sky-03.jpg",
+  "label": "Sky 03"
+ },
+ "fce277c78c8ab2e5": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Village 03",
+  "label": "Village 03"
+ },
+ "e11e739f0d12279a": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Village/village-03.jpg",
+  "label": "Village 03"
+ },
+ "7076e894944f9013": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Animal 03",
+  "label": "Animal 03"
+ },
+ "840972879e3cf6b0": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Animal/animal-03.jpg",
+  "label": "Animal 03"
+ },
+ "6e6222c0a0016ac4": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 03",
+  "label": "Birds 03"
+ },
+ "0c43604d76631086": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-03.jpg",
+  "label": "Birds 03"
+ },
+ "7ed1e6642fdb20ef": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Reptile 03",
+  "label": "Reptile 03"
+ },
+ "454534f493ddc0e7": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Reptile/reptile-03.jpg",
+  "label": "Reptile 03"
+ },
+ "4c7c71c10dd41eda": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 04",
+  "label": "Nature landscape 04"
+ },
+ "f7fddcad00e1575d": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-04.jpg",
+  "label": "Nature landscape 04"
+ },
+ "a1c5c9fca60f8588": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Close up 04",
+  "label": "Close up 04"
+ },
+ "c9acc17b4527dfbb": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Close-Up/close-up-04.jpg",
+  "label": "Close up 04"
+ },
+ "d5fb876e928d4cab": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Flower 04",
+  "label": "Flower 04"
+ },
+ "7c32efbaae472b41": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Flower/flower-04.jpg",
+  "label": "Flower 04"
+ },
+ "50093e0405333cb6": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 04",
+  "label": "Lalbagh palace indore 04"
+ },
+ "c2afe866bb4fc421": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-04.jpg",
+  "label": "Lalbagh palace indore 04"
+ },
+ "f376d420990cf2a9": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 04",
+  "label": "Manav sanghralaye bhopal 04"
+ },
+ "25c6c6be3605c2a8": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-04.jpg",
+  "label": "Manav sanghralaye bhopal 04"
+ },
+ "9164465c51c01e78": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Sky 04",
+  "label": "Sky 04"
+ },
+ "7209301d189126f0": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Sky/sky-04.jpg",
+  "label": "Sky 04"
+ },
+ "c5b009655871dee8": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Village 04",
+  "label": "Village 04"
+ },
+ "056e65fdcad3c8ea": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Village/village-04.jpg",
+  "label": "Village 04"
+ },
+ "ca605fd9c69cefc8": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Animal 04",
+  "label": "Animal 04"
+ },
+ "bb93ca8f551097cd": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Animal/animal-04.jpg",
+  "label": "Animal 04"
+ },
+ "457878a400483394": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 04",
+  "label": "Birds 04"
+ },
+ "151bc2193fb3dbf5": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-04.jpg",
+  "label": "Birds 04"
+ },
+ "3de6775b2ef28e00": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 05",
+  "label": "Nature landscape 05"
+ },
+ "22402614beecfbc3": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-05.jpg",
+  "label": "Nature landscape 05"
+ },
+ "be03403065feee09": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Close up 05",
+  "label": "Close up 05"
+ },
+ "b759706a88c992da": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Close-Up/close-up-05.jpg",
+  "label": "Close up 05"
+ },
+ "91c2ece917525b78": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Flower 05",
+  "label": "Flower 05"
+ },
+ "845e6bebb85d169a": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Flower/flower-05.jpg",
+  "label": "Flower 05"
+ },
+ "8bb94198d3c909c1": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 05",
+  "label": "Lalbagh palace indore 05"
+ },
+ "75480975d86c59b7": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-05.jpg",
+  "label": "Lalbagh palace indore 05"
+ },
+ "4f853410cbdc2cd0": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 05",
+  "label": "Manav sanghralaye bhopal 05"
+ },
+ "2445f80cbc7da3de": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-05.jpg",
+  "label": "Manav sanghralaye bhopal 05"
+ },
+ "4b5bc7175d52fda1": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Sky 05",
+  "label": "Sky 05"
+ },
+ "ccaa1fcda31bff61": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Sky/sky-05.jpg",
+  "label": "Sky 05"
+ },
+ "6c6f110858752b4e": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Village 05",
+  "label": "Village 05"
+ },
+ "e66142393457d255": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Village/village-05.jpg",
+  "label": "Village 05"
+ },
+ "a8f2d4d03131b4eb": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Animal 05",
+  "label": "Animal 05"
+ },
+ "ab83c9a878b42031": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Animal/animal-05.jpg",
+  "label": "Animal 05"
+ },
+ "acea283367973850": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 05",
+  "label": "Birds 05"
+ },
+ "06cdb803b2ab02e6": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-05.jpg",
+  "label": "Birds 05"
+ },
+ "bc19eb3f1ba58759": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 06",
+  "label": "Nature landscape 06"
+ },
+ "e76347a070be6911": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-06.jpg",
+  "label": "Nature landscape 06"
+ },
+ "b20a9168370fbe97": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Close up 06",
+  "label": "Close up 06"
+ },
+ "d5e77b4b0121203b": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Close-Up/close-up-06.jpg",
+  "label": "Close up 06"
+ },
+ "4edd77b817f2fb42": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Flower 06",
+  "label": "Flower 06"
+ },
+ "2e96a0c421d7607d": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Flower/flower-06.jpg",
+  "label": "Flower 06"
+ },
+ "f48a687af09a7069": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 06",
+  "label": "Lalbagh palace indore 06"
+ },
+ "9fcb3ad5fc472ee5": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-06.jpg",
+  "label": "Lalbagh palace indore 06"
+ },
+ "e9694b46a16e605e": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 06",
+  "label": "Manav sanghralaye bhopal 06"
+ },
+ "ec29f8c7331a38c6": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-06.jpg",
+  "label": "Manav sanghralaye bhopal 06"
+ },
+ "b52e00d5cafa802b": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Sky 06",
+  "label": "Sky 06"
+ },
+ "d30c86a0bcc93834": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Sky/sky-06.jpg",
+  "label": "Sky 06"
+ },
+ "96ced7c4dcd2eaed": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Village 06",
+  "label": "Village 06"
+ },
+ "1c4a032fd3e7d90b": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Village/village-06.jpg",
+  "label": "Village 06"
+ },
+ "1ae836713805d7cd": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Animal 06",
+  "label": "Animal 06"
+ },
+ "8436b46fdc47bbdb": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Animal/animal-06.jpg",
+  "label": "Animal 06"
+ },
+ "4238f7b033aa9d84": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 06",
+  "label": "Birds 06"
+ },
+ "a6a1f6ed291018d2": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-06.jpg",
+  "label": "Birds 06"
+ },
+ "d7adc0c602ba3da9": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 07",
+  "label": "Nature landscape 07"
+ },
+ "05efae2f25a3f9fb": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-07.jpg",
+  "label": "Nature landscape 07"
+ },
+ "f0df25c9208b1c20": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Close up 07",
+  "label": "Close up 07"
+ },
+ "85cfe1d531f10208": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Close-Up/close-up-07.jpg",
+  "label": "Close up 07"
+ },
+ "e2522eaf1c45dc21": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 07",
+  "label": "Lalbagh palace indore 07"
+ },
+ "60a56c50d43f5f3e": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-07.jpg",
+  "label": "Lalbagh palace indore 07"
+ },
+ "3f218fcb19c119b4": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 07",
+  "label": "Manav sanghralaye bhopal 07"
+ },
+ "d84209be8da8f216": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-07.jpg",
+  "label": "Manav sanghralaye bhopal 07"
+ },
+ "8535c5749ef10b1b": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Sky 07",
+  "label": "Sky 07"
+ },
+ "cab82290b56e7d5f": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Sky/sky-07.jpg",
+  "label": "Sky 07"
+ },
+ "5841b9c5a139e146": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Village 07",
+  "label": "Village 07"
+ },
+ "5a83d52b5b2192b4": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Village/village-07.jpg",
+  "label": "Village 07"
+ },
+ "34cf350d25001a8b": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Animal 07",
+  "label": "Animal 07"
+ },
+ "e5fe3a2c3cab0ef4": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Animal/animal-07.jpg",
+  "label": "Animal 07"
+ },
+ "4eecdb895aff4744": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 07",
+  "label": "Birds 07"
+ },
+ "1d2c92be996aa3ea": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-07.jpg",
+  "label": "Birds 07"
+ },
+ "d784fe75c57845ce": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 08",
+  "label": "Nature landscape 08"
+ },
+ "2856436b199937c6": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-08.jpg",
+  "label": "Nature landscape 08"
+ },
+ "4de5174fabe8b36a": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Close up 08",
+  "label": "Close up 08"
+ },
+ "8801a63d988726bc": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Close-Up/close-up-08.jpg",
+  "label": "Close up 08"
+ },
+ "23102b19ed8e78f7": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 08",
+  "label": "Lalbagh palace indore 08"
+ },
+ "71cdde3235a5ce38": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-08.jpg",
+  "label": "Lalbagh palace indore 08"
+ },
+ "20cf3dd1b0d82cc4": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 08",
+  "label": "Manav sanghralaye bhopal 08"
+ },
+ "bfff02da729dea55": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-08.jpg",
+  "label": "Manav sanghralaye bhopal 08"
+ },
+ "d3e4e0d8d9853fa7": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Sky 08",
+  "label": "Sky 08"
+ },
+ "d2470bd553cc3641": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Sky/sky-08.jpg",
+  "label": "Sky 08"
+ },
+ "11e11e0dd09b3bf3": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Village 08",
+  "label": "Village 08"
+ },
+ "bcf1c942193a8527": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Village/village-08.jpg",
+  "label": "Village 08"
+ },
+ "9de757c42566d862": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 08",
+  "label": "Birds 08"
+ },
+ "decb3fd7f47f042a": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-08.jpg",
+  "label": "Birds 08"
+ },
+ "7f067e21bbeab9fd": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 09",
+  "label": "Nature landscape 09"
+ },
+ "7f1a1d35eb7cbf60": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-09.jpg",
+  "label": "Nature landscape 09"
+ },
+ "96fd8084892d181f": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 09",
+  "label": "Lalbagh palace indore 09"
+ },
+ "12617048d1f71b34": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-09.jpg",
+  "label": "Lalbagh palace indore 09"
+ },
+ "c2adc54830f900cc": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 09",
+  "label": "Manav sanghralaye bhopal 09"
+ },
+ "b74f28834e354ac0": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-09.jpg",
+  "label": "Manav sanghralaye bhopal 09"
+ },
+ "d254ad47be95e393": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 09",
+  "label": "Birds 09"
+ },
+ "21205cb67f058400": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-09.jpg",
+  "label": "Birds 09"
+ },
+ "a1869921caed9069": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 10",
+  "label": "Nature landscape 10"
+ },
+ "3ac0253e4f826e90": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-10.jpg",
+  "label": "Nature landscape 10"
+ },
+ "4eec777c43419c07": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 10",
+  "label": "Lalbagh palace indore 10"
+ },
+ "1ca162e1a10d41ac": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-10.jpg",
+  "label": "Lalbagh palace indore 10"
+ },
+ "516aa868c2a67feb": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 10",
+  "label": "Manav sanghralaye bhopal 10"
+ },
+ "dba4d789e0a233ef": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-10.jpg",
+  "label": "Manav sanghralaye bhopal 10"
+ },
+ "281d3d171f810eff": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 10",
+  "label": "Birds 10"
+ },
+ "2d33789a10b8b3fe": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-10.jpg",
+  "label": "Birds 10"
+ },
+ "8b25b6f548ce759d": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 11",
+  "label": "Nature landscape 11"
+ },
+ "f7b8f5d0c636a68e": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-11.jpg",
+  "label": "Nature landscape 11"
+ },
+ "8cc346e5f6cda314": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 11",
+  "label": "Lalbagh palace indore 11"
+ },
+ "87804de43c4da0c8": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-11.jpg",
+  "label": "Lalbagh palace indore 11"
+ },
+ "66156e0ca0ebe60b": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 11",
+  "label": "Manav sanghralaye bhopal 11"
+ },
+ "9392e0082f7f1cbc": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-11.jpg",
+  "label": "Manav sanghralaye bhopal 11"
+ },
+ "961774088e5b32d0": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 11",
+  "label": "Birds 11"
+ },
+ "30064a95eb2afd30": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-11.jpg",
+  "label": "Birds 11"
+ },
+ "ceda9b4cb07eecd5": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 12",
+  "label": "Nature landscape 12"
+ },
+ "1971f2c2fa1b753a": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-12.jpg",
+  "label": "Nature landscape 12"
+ },
+ "000df6b22f006457": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 12",
+  "label": "Lalbagh palace indore 12"
+ },
+ "0318267be6c49229": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-12.jpg",
+  "label": "Lalbagh palace indore 12"
+ },
+ "790499945781dd30": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 12",
+  "label": "Manav sanghralaye bhopal 12"
+ },
+ "039726617bb226e6": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-12.jpg",
+  "label": "Manav sanghralaye bhopal 12"
+ },
+ "1bf4b761e6be8b1a": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 12",
+  "label": "Birds 12"
+ },
+ "93e0816b7b36f9cc": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-12.jpg",
+  "label": "Birds 12"
+ },
+ "7b65a076f4d8f077": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 13",
+  "label": "Nature landscape 13"
+ },
+ "73ddafe551dc668c": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-13.jpg",
+  "label": "Nature landscape 13"
+ },
+ "a773cd8bea2315cb": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 13",
+  "label": "Lalbagh palace indore 13"
+ },
+ "ee460a3aafd14196": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-13.jpg",
+  "label": "Lalbagh palace indore 13"
+ },
+ "6dc1ca9a00c49250": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 13",
+  "label": "Manav sanghralaye bhopal 13"
+ },
+ "410fe9a28d8be05c": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-13.jpg",
+  "label": "Manav sanghralaye bhopal 13"
+ },
+ "39aaa3d24b70e5be": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 13",
+  "label": "Birds 13"
+ },
+ "d4a4d046fa17f2b3": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-13.jpg",
+  "label": "Birds 13"
+ },
+ "014824a9689ff6d5": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 14",
+  "label": "Nature landscape 14"
+ },
+ "43866a4faf301013": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-14.jpg",
+  "label": "Nature landscape 14"
+ },
+ "1eda50577d939ac4": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Lalbagh palace indore 14",
+  "label": "Lalbagh palace indore 14"
+ },
+ "be03be1d89c1dbaa": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Lalbagh%20Palace%2C%20Indore/lalbagh-palace-indore-14.jpg",
+  "label": "Lalbagh palace indore 14"
+ },
+ "65bd2688176d2f80": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Manav sanghralaye bhopal 14",
+  "label": "Manav sanghralaye bhopal 14"
+ },
+ "4d2d8acb437a0daf": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Museum/Manav%20Sanghralaye%2C%20Bhopal/manav-sanghralaye-bhopal-14.jpg",
+  "label": "Manav sanghralaye bhopal 14"
+ },
+ "279c5a6b49b530a4": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 14",
+  "label": "Birds 14"
+ },
+ "61e63ade52c10b48": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-14.jpg",
+  "label": "Birds 14"
+ },
+ "effa8773e6514b87": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 15",
+  "label": "Nature landscape 15"
+ },
+ "2ec47f67ac5ffbda": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-15.jpg",
+  "label": "Nature landscape 15"
+ },
+ "e7a67c2575c4dce7": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 15",
+  "label": "Birds 15"
+ },
+ "aad09fb9fff90dc5": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-15.jpg",
+  "label": "Birds 15"
+ },
+ "d31bd5b41c124ffb": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Nature landscape 16",
+  "label": "Nature landscape 16"
+ },
+ "27fbc801fadd3b74": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Nature%20%26%20Landscape/nature-landscape-16.jpg",
+  "label": "Nature landscape 16"
+ },
+ "303b00cc8349765f": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 16",
+  "label": "Birds 16"
+ },
+ "632564c3d25b4040": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-16.jpg",
+  "label": "Birds 16"
+ },
+ "e9625b4cdf3ec13b": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 17",
+  "label": "Birds 17"
+ },
+ "b6e6c9a85cd57094": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-17.jpg",
+  "label": "Birds 17"
+ },
+ "db2cd77dfd26584f": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 18",
+  "label": "Birds 18"
+ },
+ "00c2785974794434": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-18.jpg",
+  "label": "Birds 18"
+ },
+ "513521fd3a968f45": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 19",
+  "label": "Birds 19"
+ },
+ "eb66f06d130cd01d": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-19.jpg",
+  "label": "Birds 19"
+ },
+ "cc5119ada3815e8d": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 20",
+  "label": "Birds 20"
+ },
+ "53ed596e5adf0a2b": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-20.jpg",
+  "label": "Birds 20"
+ },
+ "205abbbaefc0e3ed": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 21",
+  "label": "Birds 21"
+ },
+ "2b8a2b6cf8513ab4": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-21.jpg",
+  "label": "Birds 21"
+ },
+ "37ef397c263e148a": {
+  "page": "Photography",
+  "kind": "Text",
+  "v": "Birds 22",
+  "label": "Birds 22"
+ },
+ "38dc014ef2aa9d92": {
+  "page": "Photography",
+  "kind": "Image",
+  "v": "/images/Photography/Wildlife/Birds/birds-22.jpg",
+  "label": "Birds 22"
+ }
+}

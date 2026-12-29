@@ -1,3 +1,4 @@
+import {hb} from '../content'
 /* HB Photography — recursive album gallery */
 import {useState,useRef,useEffect,useMemo} from 'react'
 import {photos,type HBPhoto} from './hbPhotoAlbums'
@@ -14,7 +15,7 @@ function PhotoImage({photo,mode,alt,className}:{photo:HBPhoto;mode:'thumbnail'|'
  const first=mode==='thumbnail'?photo.thumb:mode==='preview'?photo.preview:photo.url
  const [src,setSrc]=useState(first)
  const [failed,setFailed]=useState(false)
- return failed?<div className="phImageError" role="img" aria-label="Image unavailable">Image unavailable</div>:
+ return failed?<div className="phImageError" role="img" aria-label="Image unavailable">{hb("c14cb1b5d228540e","Image unavailable")}</div>:
   <img className={className} src={src} alt={alt}
    loading={mode==='thumbnail'?'lazy':'eager'} decoding="async"
    fetchPriority={mode==='preview'?'high':mode==='thumbnail'?'low':'auto'}
@@ -101,14 +102,14 @@ export default function PhotoPage(){
   <button aria-label="Next photo" onClick={()=>move(1)} disabled={list.length<2}>→</button>
  </div>:null
  return <section className="hbPhoto">
-  <div className="phNav"><a href="#home">← Back to home</a><span>03 / 04</span></div>
-  <h1><svg viewBox="0 0 700 140" preserveAspectRatio="none" aria-label="Photography"><text x="1" y="136" fontSize="155" textLength="696" lengthAdjust="spacingAndGlyphs">PHOTOGRAPHY</text></svg><em>The world through my lens.</em></h1>
+  <div className="phNav"><a href="#home">{hb("0d246e1d03b38ad9","← Back to home")}</a><span>03 / 04</span></div>
+  <h1><svg viewBox="0 0 700 140" preserveAspectRatio="none" aria-label="Photography"><text x="1" y="136" fontSize="155" textLength="696" lengthAdjust="spacingAndGlyphs">{hb("b9ff554a139a7668","PHOTOGRAPHY")}</text></svg><em>{hb("be2b861c927b76ed","The world through my lens.")}</em></h1>
   <div className="phTabs" aria-label="Photography categories">{cats.map(c=><button key={c} aria-pressed={c===cat} onClick={()=>selectCat(c)}>{c}</button>)}</div>
   {cat!=='All'&&albums.length>0&&<div className="phAlbumSection">
-   <div className="phAlbumHeader"><strong>{cat} albums</strong><span>{list.length} {list.length===1?'photo':'photos'}</span></div>
+   <div className="phAlbumHeader"><strong>{cat} {hb("423812061613e2a2","albums")}</strong><span>{list.length} {list.length===1?'photo':'photos'}</span></div>
    <div className="phAlbums" aria-label={cat+' subfolders'}>
-    <button aria-pressed={album===ALL} onClick={()=>selectAlbum(ALL)}>All albums</button>
-    {categoryPhotos.some(p=>!p.folders.length)&&<button aria-pressed={album===DIRECT} onClick={()=>selectAlbum(DIRECT)}>General</button>}
+    <button aria-pressed={album===ALL} onClick={()=>selectAlbum(ALL)}>{hb("1a204ad50051374e","All albums")}</button>
+    {categoryPhotos.some(p=>!p.folders.length)&&<button aria-pressed={album===DIRECT} onClick={()=>selectAlbum(DIRECT)}>{hb("2e77e09c7dae7699","General")}</button>}
     {albums.map(([key,parts])=><button key={key} aria-pressed={key===album} onClick={()=>selectAlbum(key)}>{parts.join(' / ')}</button>)}
    </div>
   </div>}
@@ -122,11 +123,11 @@ export default function PhotoPage(){
     hero.current?.scrollIntoView({block:'nearest',behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})
    }}><PhotoImage key={p.url+'-thumbnail'} photo={p} mode="thumbnail" alt={p.title}/></button>)}</div>
    {pageCount>1&&<div className="phPagination" aria-label="Thumbnail pages">
-    <button onClick={()=>changePage(-1)} disabled={page===0} aria-label="Previous group of photos">← Previous</button>
-    <span>{offset+1}–{Math.min(offset+PAGE_SIZE,list.length)} of {list.length}</span>
-    <button onClick={()=>changePage(1)} disabled={page>=pageCount-1} aria-label="Next group of photos">Next →</button>
+    <button onClick={()=>changePage(-1)} disabled={page===0} aria-label="Previous group of photos">{hb("262a806060de9f9e","← Previous")}</button>
+    <span>{offset+1}–{Math.min(offset+PAGE_SIZE,list.length)} {hb("3e3b3788edd4edc4","of")} {list.length}</span>
+    <button onClick={()=>changePage(1)} disabled={page>=pageCount-1} aria-label="Next group of photos">{hb("5bfa98d5115aeda3","Next →")}</button>
    </div>}
-  </>:<p className="phEmpty" role="status">No photos in this album.</p>}
+  </>:<p className="phEmpty" role="status">{hb("9d2a8b8357cbd7df","No photos in this album.")}</p>}
   <dialog ref={box} onClose={closeViewer} aria-label="Photo viewer">
    {viewerOpen&&photo&&<div className="phScreen">
     <div className="phTools"><button onClick={()=>enlarge(!zoom)}>{zoom?'Fit':'Zoom 2×'}</button><button aria-label="Close" onClick={()=>box.current?.close()}>✕</button></div>
