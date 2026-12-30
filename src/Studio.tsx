@@ -1,3 +1,4 @@
+import FilmManager,{filmKey,filmFields} from './FilmManager'
 import PhotoManager from './PhotoManager'
 import {photoKeys, galleryKey, designKeys, designKey} from './gallery'
 import {attachPicker} from './picker'
@@ -35,6 +36,11 @@ export default function Studio(){
   go(name);inspect(name);select('');search('');filter('All');scroll.current=0;preview(v)
  }
  function pick(id:string){
+  if(id.startsWith('film:')||filmFields.has(id)){
+   inspect('Films');select(id);search('');filter('All')
+   requestAnimationFrame(()=>document.getElementById('hb-film')?.scrollIntoView({block:'center'}))
+   return
+  }
   if(photoKeys.has(id))id='photo:'+photoKeys.get(id)
   if(designKeys.has(id))id='design:'+designKeys.get(id)
   if(id.startsWith('photo:')||id.startsWith('design:')){
@@ -68,13 +74,13 @@ export default function Studio(){
  },[v,open])
  async function run(fn:()=>Promise<void>){
   lock(true);tell('Working…')
-  try{await fn()}catch(e){tell(String(e))}finally{lock(false)}
+  try{await fn();tell(old=>old==="Working…"?"Ready":old)}catch(e){tell(String(e))}finally{lock(false)}
  }
  function preview(data:Values){window.hbPreview=data;refresh(i=>i+1)}
  function change(k:string,value?:string){
   const next={...v}
   if(value===undefined)delete next[k];else next[k]=value
-  if(k===galleryKey||k===designKey||last.current.key!==k||Date.now()-last.current.time>900||value===undefined||['Image','Video'].includes(fields[k as keyof typeof fields].kind))back([...past.slice(-29),v])
+  if(k===filmKey||k===galleryKey||k===designKey||last.current.key!==k||Date.now()-last.current.time>900||value===undefined||['Image','Video'].includes(fields[k as keyof typeof fields].kind))back([...past.slice(-29),v])
   last.current={key:k,time:Date.now()};forward([]);set(next);tell('Unsaved changes')
  }
  async function uploadFile(f:File,video:boolean){
@@ -107,7 +113,8 @@ export default function Studio(){
  <input placeholder="Search this page" value={q} onChange={e=>search(e.target.value)}/>
  <small>Click highlighted text or media in the preview to edit. Changes preview automatically.</small></div>
  {(group==='Photography'||group==='Graphic Design')&&kind!=='Text'&&kind!=='Link'&&<PhotoManager key={group} design={group==='Graphic Design'} data={v} selected={selected} clear={()=>select('')} query={q} run={run} tell={tell} local={local} upload={file=>uploadFile(file,false)} update={text=>change(group==='Graphic Design'?designKey:galleryKey,text)}/>}
- {list.filter(([id,f])=>!photoKeys.has(id)&&!designKeys.has(id)&&f.page===group&&(kind==='All'||kind===f.kind)&&(f.label+' '+f.v).toLowerCase().includes(q.toLowerCase())).map(([k,f])=>{
+ {group==='Films'&&<FilmManager data={v} selected={selected} clear={()=>select('')} run={run} upload={uploadFile} update={text=>change(filmKey,text)} query={q}/>}
+ {list.filter(([id,f])=>!filmFields.has(id)&&!photoKeys.has(id)&&!designKeys.has(id)&&f.page===group&&(kind==='All'||kind===f.kind)&&(f.label+' '+f.v).toLowerCase().includes(q.toLowerCase())).map(([k,f])=>{
  const value=v[k]??f.v,video=f.kind==='Video'
  return <section key={k} id={"field-"+k} className={selected===k?"picked":""}><small>{f.kind} · {f.label.slice(0,50)}</small>
  {['Image','Video'].includes(f.kind)?<>

@@ -1,0 +1,10 @@
+.studio .hbManage{background:white;display:grid;gap:12px;scroll-margin-top:180px}
+.studio .hbManage label{font-weight:bold;font-size:13px}
+.studio .hbManage :is(input,select,textarea){display:block;width:100%;font-weight:400;font-size:15px;margin-top:5px}
+.studio .hbManage :is(video,img){background:#13141c;object-fit:contain;height:180px;border-radius:12px}
+.studio .hbManage button{font-size:13px;font-weight:bold}
+.studio .hbManage .actions{display:flex;gap:5px;flex-wrap:wrap}
+.studio .hbManage .actions button{flex:auto}
+.studio .hbManage .remove{color:#a62337;background:#fff4f5}
+.studio .hbManage .screen{padding:10px;background:#f0f2f9;border-radius:10px;display:grid;gap:6px;grid-template-columns:minmax(0,1fr)}
+.studio .hbManage .screen img{height:120px}
