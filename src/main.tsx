@@ -1,3 +1,4 @@
+import HBWelcomeGate from './HBWelcomeGate'
 import {StrictMode} from 'react'
 import {createRoot} from 'react-dom/client'
 import './index.css'
@@ -19,6 +20,6 @@ async function start(){
   }catch{ /* Keep bundled content available offline. */ }
  }
  const {default:App}=await import('./App')
- root.render(<StrictMode><App/></StrictMode>)
+ root.render(<StrictMode><HBWelcomeGate><App /></HBWelcomeGate></StrictMode>)
 }
 void start()

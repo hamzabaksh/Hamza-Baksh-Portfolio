@@ -1,0 +1,128 @@
+/* Welcome intro only. No global selectors or homepage overrides. */
+.hbWelcome {
+  --hbWInk:#101010;
+  --hbWBlue:#2635ff;
+  --hbWYellow:#ffe600;
+  width:100%;
+  min-height:100vh;
+  min-height:100svh;
+  box-sizing:border-box;
+  padding:clamp(18px,2.7vw,48px);
+  background:#f7f2e9;
+  color:var(--hbWInk);
+  display:grid;
+  grid-template-rows:auto 1fr auto;
+  isolation:isolate;
+  font-family:Arial,sans-serif;
+  overflow:hidden;
+}
+.hbWelcome *, .hbWelcome *::before, .hbWelcome *::after {box-sizing:border-box}
+.hbWelcomeTop {
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  width:100%; min-width:0;
+}
+.hbWelcomeBrand {display:flex;align-items:center;gap:10px;min-width:0}
+.hbWelcomeBrand img {width:clamp(39px,4.2vw,63px);height:clamp(39px,4.2vw,63px);object-fit:contain; flex:none}
+.hbWelcomeBrand strong {
+  font:400 clamp(16px,1.9vw,31px)/1 Anton,Impact,'Arial Narrow',sans-serif;
+  white-space:nowrap;
+}
+.hbWelcome button {font-family:inherit;cursor:pointer;touch-action:manipulation}
+.hbWelcomeSkip {
+  border:0;background:none;color:var(--hbWInk);font-size:clamp(13px,1.1vw,18px);
+  font-weight:600;padding:12px 0 12px 10px;white-space:nowrap;
+  text-decoration:none;transition:color .2s ease;
+}
+.hbWelcomeSkip:hover {color:var(--hbWBlue);text-decoration:underline;text-underline-offset:4px}
+.hbWelcome .hbWelcomeMain {
+  display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);
+  align-items:center; gap:clamp(12px,2vw,36px); min-width:0; min-height:0;
+  width:100%; max-width:none;margin:0; padding:clamp(12px,2vh,28px) 0;
+}
+.hbWelcomeTextGroup {min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:clamp(22px,3.2vh,40px)}
+.hbWelcomeCopy {min-width:0;width:100%;animation:hbWTextIn .72s cubic-bezier(.22,.72,.25,1) both}
+.hbWelcomeCopy h1 {
+  margin:0;padding:0;color:var(--hbWInk);
+  font:400 clamp(50px,8.45vw,158px)/.94 Anton,Impact,'Arial Narrow',sans-serif;
+  letter-spacing:-.034em; text-transform:uppercase;
+}
+.hbWelcomeCopy h1>span {display:block;white-space:nowrap}
+.hbWelcomeCopy h1 em {
+  display:block;position:relative;color:var(--hbWBlue);
+  font:italic 700 .82em/.99 Georgia,'Times New Roman',serif;
+  letter-spacing:-.058em;white-space:nowrap;
+  margin-top:.05em;padding-bottom:.11em;
+}
+.hbWelcomeCopy h1 em::after {
+  content:"";position:absolute;bottom:0;left:1%;width:88%;height:.065em;
+  min-height:5px;background:var(--hbWYellow);border-radius:100% 75% 100% 50%;
+  transform:rotate(-1.3deg);
+}
+.hbWelcomeCopy p {
+  font:italic 400 clamp(19px,2.05vw,35px)/1.25 Georgia,'Times New Roman',serif;
+  letter-spacing:-.035em;margin:clamp(14px,2vw,27px) 0 0;
+}
+.hbWelcomeArt {
+  width:min(100%,73svh,760px);aspect-ratio:1;justify-self:center;align-self:center;min-width:0;
+  animation:hbWArtIn .95s .08s cubic-bezier(.18,.75,.2,1) both;
+}
+.hbWFinalArt {
+  display:block;width:100%;height:100%;object-fit:contain;
+  animation:hbWArtFloat 5s 1.1s ease-in-out infinite;
+  pointer-events:none;
+}
+.hbWelcomeAction {position:relative;display:inline-flex;animation:hbWTextIn .7s .18s ease both}
+.hbWelcomeAction button {
+  position:relative;display:inline-flex;align-items:center;justify-content:space-between;gap:20px;
+  background:var(--hbWInk);color:#fff;border:2px solid var(--hbWInk);
+  border-radius:100px;font-size:clamp(17px,1.8vw,28px);font-weight:750;line-height:1.15;
+  padding:clamp(14px,1.3vw,20px) clamp(24px,2.6vw,42px);
+  box-shadow:0 4px 0 #10101012;transition:background .22s,color .22s,transform .22s;
+}
+.hbWelcomeAction button::after {
+  content:"";position:absolute;right:-23px;top:-9px;width:24px;height:24px;
+  background:linear-gradient(#ffe600,#ffe600) 2px 0/5px 13px no-repeat,
+             linear-gradient(#ffe600,#ffe600) 12px 4px/5px 13px no-repeat;
+  transform:rotate(38deg);border-radius:4px;pointer-events:none;
+}
+.hbWelcomeAction button:hover {background:var(--hbWYellow);color:var(--hbWInk);transform:translateY(-2px)}
+.hbWelcomeAction button:active {transform:scale(.97)}
+.hbWelcome button:focus-visible {outline:3px solid var(--hbWBlue);outline-offset:5px}
+.hbWelcome button:disabled {cursor:default}
+.hbWelcomeLine {height:1.5px;background:var(--hbWInk);width:100%}
+.hbWelcome.hbWClosing {animation:hbWExit .32s ease both}
+@keyframes hbWTextIn {from{opacity:0;translate:0 16px}to{opacity:1;translate:0 0}}
+@keyframes hbWArtIn {from{opacity:0;transform:translateY(16px) scale(.93) rotate(-2deg)}to{opacity:1;transform:translateY(0) scale(1) rotate(0)}}
+@keyframes hbWArtFloat {0%,100%{translate:0 0}50%{translate:0 -5px}}
+@keyframes hbWExit {to{opacity:0;transform:translateY(-10px)}}
+@media (max-width:768px) {
+  .hbWelcome {padding:15px 17px 17px}
+  .hbWelcomeBrand {gap:7px}
+  .hbWelcomeBrand strong {font-size:clamp(14px,4vw,21px)}
+  .hbWelcomeSkip {font-size:13px}
+  .hbWelcome .hbWelcomeMain {
+    grid-template-columns:1fr;grid-template-areas:"copy" "art" "action";
+    grid-template-rows:auto auto auto;align-content:center;justify-items:center;
+    gap:clamp(10px,1.9svh,20px);padding:19px 0;
+  }
+  .hbWelcomeTextGroup {display:contents}
+  .hbWelcomeCopy {grid-area:copy;text-align:center;align-self:end}
+  .hbWelcomeCopy h1 {font-size:clamp(39px,12.3vw,86px)}
+  .hbWelcomeCopy h1 em {letter-spacing:-.055em}
+  .hbWelcomeCopy h1 em::after {left:8%;width:84%}
+  .hbWelcomeCopy p {font-size:clamp(16px,4.4vw,24px);margin-top:13px}
+  .hbWelcomeArt {grid-area:art;width:min(100%,45svh,370px)}
+  .hbWelcomeAction {grid-area:action;width:min(90%,340px);align-self:start}
+  .hbWelcomeAction button {width:100%;font-size:clamp(17px,4.8vw,21px);padding:14px 22px}
+  .hbWelcomeAction button::after {right:-13px;top:-10px;transform:scale(.8) rotate(38deg)}
+}
+@media (max-height:650px) and (min-width:769px) {
+  .hbWelcome {padding:18px 30px}
+  .hbWelcomeBrand img {width:42px;height:42px}
+  .hbWelcomeCopy h1 {font-size:clamp(42px,7.5vw,112px)}
+  .hbWelcomeTextGroup {gap:18px}
+  .hbWelcomeArt {width:min(100%,70svh,660px)}
+}
+@media (prefers-reduced-motion:reduce) {
+  .hbWelcome,.hbWelcome *,.hbWelcome *::before,.hbWelcome *::after {animation:none!important;transition:none!important}
+}
