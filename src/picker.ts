@@ -9,6 +9,8 @@ export function attachPicker(frame:HTMLIFrameElement,page:string,data:Values,fie
  function match(el:Element){
   const film=el.closest('[data-hb-film]')?.getAttribute('data-hb-film')
   if(film)return 'film:'+film
+  const project=el.closest('[data-hb-project]')?.getAttribute('data-hb-project')
+  if(project)return 'project:'+project
   const design=el.closest('[data-hb-design]')?.getAttribute('data-hb-design')
   if(design)return 'design:'+design
   const photo=el.closest('[data-hb-photo]')?.getAttribute('data-hb-photo')

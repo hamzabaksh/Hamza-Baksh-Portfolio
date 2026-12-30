@@ -1,0 +1,266 @@
+[
+ {
+  "name": [
+   "66d3da7f6ad6cf6a",
+   "AquaMotion AI"
+  ],
+  "category": "AI",
+  "desc": [
+   "e9e0a200d69fa8c4",
+   "Review swimming footage, study stroke technique and compare training sessions."
+  ],
+  "url": [
+   "94ddcb5ffd4ca31a",
+   "https://aquamotion.ai.studio/"
+  ],
+  "logo": [
+   "0fb2c55ff3c1f462",
+   "/images/ui-ux/aquamotion-ai/desktop/logo.png"
+  ],
+  "pages": [
+   {
+    "src": [
+     "14ea0887ecd93f5d",
+     "/images/ui-ux/aquamotion-ai/desktop/home.png"
+    ],
+    "label": "home",
+    "mobile": false
+   },
+   {
+    "src": [
+     "44344a6e602b1dec",
+     "/images/ui-ux/aquamotion-ai/desktop/dashboard.png"
+    ],
+    "label": "dashboard",
+    "mobile": false
+   },
+   {
+    "src": [
+     "62116c931e46d2e6",
+     "/images/ui-ux/aquamotion-ai/desktop/analysis.png"
+    ],
+    "label": "analysis",
+    "mobile": false
+   }
+  ],
+  "id": "p0",
+  "original": 0
+ },
+ {
+  "name": [
+   "cef5f73e5f160789",
+   "Arovian"
+  ],
+  "category": "Websites",
+  "desc": [
+   "422fb6b03241d8a5",
+   "A fragrance storefront for AL-AROVIAN. Explore the collection and individual perfumes."
+  ],
+  "url": [
+   "de265e06e11987e2",
+   "https://al-arovian-in.lovable.app/"
+  ],
+  "logo": [
+   "fcc949c2eed0f9a4",
+   "/images/ui-ux/al-arovian/desktop/logo.png"
+  ],
+  "pages": [
+   {
+    "src": [
+     "64b749008206746e",
+     "/images/ui-ux/al-arovian/desktop/home.png"
+    ],
+    "label": "home",
+    "mobile": false
+   },
+   {
+    "src": [
+     "d32b545a5aaabbc6",
+     "/images/ui-ux/al-arovian/desktop/collection.png"
+    ],
+    "label": "collection",
+    "mobile": false
+   },
+   {
+    "src": [
+     "bc5bda4693645031",
+     "/images/ui-ux/al-arovian/desktop/story.png"
+    ],
+    "label": "story",
+    "mobile": false
+   }
+  ],
+  "id": "p1",
+  "original": 1
+ },
+ {
+  "name": [
+   "80cb881c2a60603d",
+   "Zarqaft"
+  ],
+  "category": "Apps",
+  "desc": [
+   "4ca259ef5ed88bad",
+   "A closer look at the Zarqaft mobile app and its interface."
+  ],
+  "url": [
+   "f10703ea614e268a",
+   "https://zarqaft-store.ai.studio/"
+  ],
+  "logo": [
+   "aca6bb95d3565c09",
+   "/images/ui-ux/zarqaft/desktop/logo.png"
+  ],
+  "pages": [
+   {
+    "src": [
+     "ad889599b37acf17",
+     "/images/ui-ux/zarqaft/desktop/home.png"
+    ],
+    "label": "home",
+    "mobile": true
+   },
+   {
+    "src": [
+     "ed9ed179b2d31b0c",
+     "/images/ui-ux/zarqaft/desktop/product.png"
+    ],
+    "label": "product",
+    "mobile": true
+   },
+   {
+    "src": [
+     "c7addac0690066c9",
+     "/images/ui-ux/zarqaft/desktop/shop.png"
+    ],
+    "label": "shop",
+    "mobile": true
+   }
+  ],
+  "id": "p2",
+  "original": 2
+ },
+ {
+  "name": [
+   "96dc8e99b0a0b942",
+   "JeewanSetu AI"
+  ],
+  "category": "AI",
+  "desc": [
+   "6fddcfeef6c221ed",
+   "A multilingual life insurance assistant concept for rural India, with voice and text guidance."
+  ],
+  "url": "",
+  "logo": [
+   "9a192b939115448d",
+   "/images/ui-ux/jeewansetu-ai/desktop/logo.png"
+  ],
+  "pages": [
+   {
+    "src": [
+     "f9908ffe53b5b649",
+     "/images/ui-ux/jeewansetu-ai/desktop/home.png"
+    ],
+    "label": "home",
+    "mobile": false
+   },
+   {
+    "src": [
+     "44e9be3787d80bd1",
+     "/images/ui-ux/jeewansetu-ai/desktop/home.webp"
+    ],
+    "label": "home",
+    "mobile": false
+   },
+   {
+    "src": [
+     "98d6b1662afb18e6",
+     "/images/ui-ux/jeewansetu-ai/desktop/ai-assistant.png"
+    ],
+    "label": "ai assistant",
+    "mobile": false
+   },
+   {
+    "src": [
+     "7b7dd4a50b605db4",
+     "/images/ui-ux/jeewansetu-ai/desktop/ai-assistant.webp"
+    ],
+    "label": "ai assistant",
+    "mobile": false
+   },
+   {
+    "src": [
+     "b3b9a888188eba28",
+     "/images/ui-ux/jeewansetu-ai/desktop/help.png"
+    ],
+    "label": "help",
+    "mobile": false
+   },
+   {
+    "src": [
+     "d04b1b959a64592f",
+     "/images/ui-ux/jeewansetu-ai/desktop/understand-insurance.webp"
+    ],
+    "label": "understand insurance",
+    "mobile": false
+   }
+  ],
+  "id": "p3",
+  "original": 3
+ },
+ {
+  "name": [
+   "3c03d2c695182ff6",
+   "Gahana Puzzle"
+  ],
+  "category": "Games",
+  "desc": [
+   "f8bd304c10236225",
+   "Recognise patterns and solve visual puzzles across 20 levels."
+  ],
+  "url": [
+   "168cdab040e81c49",
+   "https://gahana-puzzle.netlify.app/"
+  ],
+  "logo": [
+   "5d37300b5de29b83",
+   "/images/ui-ux/gahanapuzzle/desktop/logo.png"
+  ],
+  "pages": [
+   {
+    "src": [
+     "f42a6be5c35783be",
+     "/images/ui-ux/gahanapuzzle/desktop/home.png"
+    ],
+    "label": "home",
+    "mobile": false
+   },
+   {
+    "src": [
+     "cf5cbc108fea98af",
+     "/images/ui-ux/gahanapuzzle/desktop/level-map.png"
+    ],
+    "label": "level map",
+    "mobile": false
+   },
+   {
+    "src": [
+     "b0a9a59f852a3a69",
+     "/images/ui-ux/gahanapuzzle/desktop/complete-level.png"
+    ],
+    "label": "complete level",
+    "mobile": false
+   },
+   {
+    "src": [
+     "aaddb3c42fe5ae99",
+     "/images/ui-ux/gahanapuzzle/desktop/play.png"
+    ],
+    "label": "play",
+    "mobile": false
+   }
+  ],
+  "id": "p4",
+  "original": 4
+ }
+]
