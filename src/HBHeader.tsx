@@ -38,7 +38,7 @@ export default function HBHeader({mobile,setMobile,contact}:Props){
    m.removeEventListener('change',reset)
   }
  },[mobile,work,setMobile])
- return <header onClickCapture={e=>{if((e.target as Element).closest("a[href='#home'] img")&&adminTap()){e.preventDefault();location.assign("/admin")}}} className="hbHead" ref={root}>
+ return <header className="hbHead" ref={root}>
  <a href="#home" onClick={close}><img src={hb("e3762e8dbacb4ac2","/images/Branding/hb-logo.png")} alt="Hamza Baksh home"/><span className="hbHeaderIdentity"><strong>{hb("57a14300faffe83b","Hamza Baksh")}</strong><small>{hb("34ddf3e38b0a49f2","Developer & Visual Creator")}</small></span></a>
  <button className="hbBurger" ref={burger} aria-label="Navigation" aria-expanded={mobile} aria-controls="hbNav" onClick={()=>{toggle(!mobile);setMobile(!mobile)}}>{mobile?<X/>:<Menu/>}</button>
  <nav id="hbNav" className={mobile?'expanded':''}>
@@ -55,10 +55,4 @@ export default function HBHeader({mobile,setMobile,contact}:Props){
  </header>
 }
 
-let taps:number[]=[]
-function adminTap(){
- const now=Date.now()
- taps=taps.filter(t=>now-t<3000)
- taps.push(now)
- return taps.length>=5 && window===window.top
-}
+

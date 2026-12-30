@@ -13,6 +13,22 @@ function FooterInstagram(){
 }
 function FooterLinkedIn(){return <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="2" fill="#0A66C2"/><circle cx="6" cy="6" r="1.85" fill="white"/><path fill="white" d="M4.4 9h3.2v11H4.4Zm5.4 0H13v1.5c1.5-2.6 7-2.8 7 2.9V20h-3.3v-5.9c0-3.1-3.6-3-3.6.1V20H9.8Z"/></svg>}
 function FooterGitHub(){return <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.82-.26.82-.58v-2.24c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.31c0 .32.22.69.83.58A12 12 0 0 0 12 .3Z"/></svg>}
+import {useRef as useFooterRef} from 'react'
+function FooterName({name}:{name:string}){
+ const taps=useFooterRef({count:0,last:0})
+ function press(){
+  if(window!==window.top)return
+  const now=performance.now()
+  const t=taps.current
+  t.count=now-t.last>5000?1:t.count+1
+  t.last=now
+  if(t.count===5){
+   t.count=0
+   window.location.assign('/admin')
+  }
+ }
+ return <button type="button" onClick={press} style={{all:'unset',display:'inline',cursor:'pointer',touchAction:'manipulation',userSelect:'none',WebkitUserSelect:'none',outline:'revert'}}>{name}</button>
+}
 export function HBSignature(){
 const [active,setActive]=useFooterState(window.location.hash || "#home");
 useFooterEffect(()=>{
@@ -25,7 +41,7 @@ useFooterEffect(()=>{
   <div className="hfMain">
    <div className="hfBrand">
     <a className="hfMark" href="#home" aria-label="Hamza Baksh home" onClick={()=>window.scrollTo(0,0)}><img className="hfLogoPortrait" src={hb("d0ebcc6903349401","/images/Branding/hb-logo.png")} alt="" draggable={false}/></a>
-    <div><strong>{hb("cab2e3c9205eb000","Hamza Baksh")}</strong><p>{hb("fd1b9c159b54b000","Developer & Visual Creator")}</p></div>
+    <div><strong><FooterName name={hb("cab2e3c9205eb000","Hamza Baksh")}/></strong><p>{hb("fd1b9c159b54b000","Developer & Visual Creator")}</p></div>
    </div>
    <nav className="hfNav hfExplore" aria-label="Footer navigation"><h3>— <u>{hb("f59af319d7103b37","Explore")}</u></h3><a href="#home" aria-current={active === "#home" ? "page" : undefined}><span>{hb("3a3cac76507caf3f","Home")}</span><span aria-hidden="true">{active === "#home" ? "●" : "↗"}</span></a><a href="#development" aria-current={active === "#development" ? "page" : undefined}><span>{hb("322454b89693d6fb","Projects")}</span><span aria-hidden="true">{active === "#development" ? "●" : "↗"}</span></a><a href="#about" aria-current={active === "#about" ? "page" : undefined}><span>{hb("4276ccfbb356d0b2","About me")}</span><span aria-hidden="true">{active === "#about" ? "●" : "↗"}</span></a>
     <a href="#beyond-work" aria-current={active === "#about" ? "page" : undefined}><span>{hb("e39dcf6947dad5ab","Beyond Work")}</span><span aria-hidden="true">{active === "#about" ? "●" : "↗"}</span></a><a href="#contact" aria-current={active === "#contact" ? "page" : undefined}><span>{hb("d9fce18d486fe4ce","Contact")}</span><span aria-hidden="true">{active === "#contact" ? "●" : "↗"}</span></a></nav>
@@ -39,7 +55,7 @@ useFooterEffect(()=>{
    </nav>
   </div>
   <div className="hfBottom">
-   <small>© {new Date().getFullYear()} {hb("7bcf836d70d544d8","Hamza Baksh.")}<span className="hfRights"> {hb("f2292acb07d6c52c","All rights reserved.")}</span></small>
+   <small>© {new Date().getFullYear()} <FooterName name={hb("7bcf836d70d544d8","Hamza Baksh.")}/><span className="hfRights"> {hb("f2292acb07d6c52c","All rights reserved.")}</span></small>
    <button type="button" onClick={()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}>{hb("b12191237dc29d33","Back to top")} <b aria-hidden="true">↑</b></button>
   </div>
  </div>
