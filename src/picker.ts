@@ -7,6 +7,8 @@ export function attachPicker(frame:HTMLIFrameElement,page:string,data:Values,fie
  style.textContent='[data-edit-hb]{outline:3px solid #2635ff!important;outline-offset:3px;cursor:crosshair!important}'
  doc.head.append(style)
  function match(el:Element){
+  const design=el.closest('[data-hb-design]')?.getAttribute('data-hb-design')
+  if(design)return 'design:'+design
   const photo=el.closest('[data-hb-photo]')?.getAttribute('data-hb-photo')
   if(photo)return 'photo:'+photo
   const card=el.closest('.project-card')

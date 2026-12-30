@@ -1,5 +1,5 @@
 import PhotoManager from './PhotoManager'
-import {photoKeys, galleryKey} from './gallery'
+import {photoKeys, galleryKey, designKeys, designKey} from './gallery'
 import {attachPicker} from './picker'
 import {useState,useEffect,useRef} from 'react'
 import {project,type Values} from './content'
@@ -36,8 +36,9 @@ export default function Studio(){
  }
  function pick(id:string){
   if(photoKeys.has(id))id='photo:'+photoKeys.get(id)
-  if(id.startsWith('photo:')){
-   inspect('Photography');select(id);search('');filter('All')
+  if(designKeys.has(id))id='design:'+designKeys.get(id)
+  if(id.startsWith('photo:')||id.startsWith('design:')){
+   inspect(id.startsWith('design:')?'Graphic Design':'Photography');select(id);search('');filter('All')
    requestAnimationFrame(()=>document.getElementById('hb-photos')?.scrollIntoView({block:'center'}))
    return
   }
@@ -73,7 +74,7 @@ export default function Studio(){
  function change(k:string,value?:string){
   const next={...v}
   if(value===undefined)delete next[k];else next[k]=value
-  if(k===galleryKey||last.current.key!==k||Date.now()-last.current.time>900||value===undefined||['Image','Video'].includes(fields[k as keyof typeof fields].kind))back([...past.slice(-29),v])
+  if(k===galleryKey||k===designKey||last.current.key!==k||Date.now()-last.current.time>900||value===undefined||['Image','Video'].includes(fields[k as keyof typeof fields].kind))back([...past.slice(-29),v])
   last.current={key:k,time:Date.now()};forward([]);set(next);tell('Unsaved changes')
  }
  async function uploadFile(f:File,video:boolean){
@@ -105,8 +106,8 @@ export default function Studio(){
  <select aria-label="Filter" value={kind} onChange={e=>filter(e.target.value)}>{['All','Text','Image','Video','Link'].map(p=><option key={p}>{p}</option>)}</select>
  <input placeholder="Search this page" value={q} onChange={e=>search(e.target.value)}/>
  <small>Click highlighted text or media in the preview to edit. Changes preview automatically.</small></div>
- {group==='Photography'&&kind!=='Text'&&kind!=='Link'&&<PhotoManager data={v} selected={selected} clear={()=>select('')} query={q} run={run} tell={tell} local={local} upload={file=>uploadFile(file,false)} update={text=>change(galleryKey,text)}/>}
- {list.filter(([id,f])=>!photoKeys.has(id)&&f.page===group&&(kind==='All'||kind===f.kind)&&(f.label+' '+f.v).toLowerCase().includes(q.toLowerCase())).map(([k,f])=>{
+ {(group==='Photography'||group==='Graphic Design')&&kind!=='Text'&&kind!=='Link'&&<PhotoManager key={group} design={group==='Graphic Design'} data={v} selected={selected} clear={()=>select('')} query={q} run={run} tell={tell} local={local} upload={file=>uploadFile(file,false)} update={text=>change(group==='Graphic Design'?designKey:galleryKey,text)}/>}
+ {list.filter(([id,f])=>!photoKeys.has(id)&&!designKeys.has(id)&&f.page===group&&(kind==='All'||kind===f.kind)&&(f.label+' '+f.v).toLowerCase().includes(q.toLowerCase())).map(([k,f])=>{
  const value=v[k]??f.v,video=f.kind==='Video'
  return <section key={k} id={"field-"+k} className={selected===k?"picked":""}><small>{f.kind} · {f.label.slice(0,50)}</small>
  {['Image','Video'].includes(f.kind)?<>
