@@ -8,3 +8,4 @@
 .studio .hbManage .remove{color:#a62337;background:#fff4f5}
 .studio .hbManage .screen{padding:10px;background:#f0f2f9;border-radius:10px;display:grid;gap:6px;grid-template-columns:minmax(0,1fr)}
 .studio .hbManage .screen img{height:120px}
+.studio #hb-library .pmGrid img{height:100%;object-fit:cover}.studio #hb-library .pmGrid button{padding:0}

@@ -1,3 +1,4 @@
+import MediaLibrary from "./MediaLibrary"
 import ProjectManager,{projectKey,projectFields} from './ProjectManager'
 import FilmManager,{filmKey,filmFields} from './FilmManager'
 import PhotoManager from './PhotoManager'
@@ -8,8 +9,8 @@ import {project,type Values} from './content'
 import fields from './fields.json'
 import './studio.css'
 const list=Object.entries(fields)
-const pages=[...new Set(list.map(([,f])=>f.page))]
-const routes:Record<string,string>={'Graphic Design':'graphic-design','Beyond Work':'beyond-work',Header:'home'}
+const pages=[...new Set(list.map(([,f])=>f.page)),'Media Library']
+const routes:Record<string,string>={'Graphic Design':'graphic-design','Beyond Work':'beyond-work',Header:'home','Media Library':'home'}
 const local=!project&&import.meta.env.DEV&&['localhost','127.0.0.1'].includes(location.hostname)
 let cloud:typeof import('./cloud')
 function store(data?:Values):Promise<Values>{
@@ -119,6 +120,7 @@ export default function Studio(){
  <input placeholder="Search this page" value={q} onChange={e=>search(e.target.value)}/>
  <small>Click highlighted text or media in the preview to edit. Changes preview automatically.</small></div>
  {(group==='Photography'||group==='Graphic Design')&&kind!=='Text'&&kind!=='Link'&&<PhotoManager key={group} design={group==='Graphic Design'} data={v} selected={selected} clear={()=>select('')} query={q} run={run} tell={tell} local={local} upload={file=>uploadFile(file,false)} update={text=>change(group==='Graphic Design'?designKey:galleryKey,text)}/>}
+ {group==='Media Library'&&<MediaLibrary key={kind+q} data={v} query={q} kind={kind} change={change} tell={tell}/>}
  {group==='Films'&&<FilmManager data={v} selected={selected} clear={()=>select('')} run={run} upload={uploadFile} update={text=>change(filmKey,text)} query={q}/>}
  {group==='Development'&&<ProjectManager data={v} selected={selected} clear={()=>select('')} run={run} upload={uploadFile} update={text=>change(projectKey,text)} query={q}/>}
  {list.filter(([id,f])=>!projectFields.has(id)&&!filmFields.has(id)&&!photoKeys.has(id)&&!designKeys.has(id)&&f.page===group&&(kind==='All'||kind===f.kind)&&(f.label+' '+f.v).toLowerCase().includes(q.toLowerCase())).map(([k,f])=>{
