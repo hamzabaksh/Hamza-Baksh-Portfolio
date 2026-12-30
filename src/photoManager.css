@@ -1,0 +1,25 @@
+.studio .photoManager{padding:16px;background:#fff;overflow-wrap:anywhere}
+.photoManager .pmHead,.photoManager .pmRow{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.photoManager .pmHead{justify-content:space-between;font-size:20px;letter-spacing:-.6px}
+.photoManager .pmHead small{margin:0;font:12px monospace}
+.studio .photoManager select{width:100%;font-size:14px;background:#f4f5fa}
+.studio .photoManager button,.pmAdd{font-size:13px;font-weight:700;padding:8px;border-radius:9px}
+.studio .photoManager .danger{color:#a51e32;background:#fff3f2}
+.pmAdd{position:relative;display:block;overflow:hidden;background:#2635ff;color:white;text-align:center;cursor:pointer}
+.studio .pmAdd input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.pmAdd:focus-within{outline:2px solid #111;outline-offset:2px}
+.pmGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;overflow:auto;max-height:270px}
+.studio .pmGrid button{padding:2px;border:2px solid transparent;aspect-ratio:1;overflow:hidden;min-width:0}
+.studio .pmGrid button[aria-pressed=true]{border-color:#2635ff}
+.studio .pmGrid img{object-fit:cover;width:100%;height:100%;border-radius:5px}
+.studio .pmSelected{margin:0;overflow:hidden;min-width:0;border:1px solid #dfe3ef;border-radius:14px;background:#f6f7fd}
+.studio .pmStage{position:relative;height:clamp(112px,21vh,212px);background:#171922}
+.studio .pmStage img{height:100%;width:100%;object-fit:contain;background:transparent;color:white}
+.studio .pmStage span{position:absolute;right:7px;bottom:7px;color:white;background:#10121ed9;padding:4px 8px;border-radius:9px;font:600 12px Arial}
+.studio .pmSelected figcaption{padding:9px 12px;font-size:16px;line-height:1.35}
+.studio .pmSelected small{color:#454f72;margin-top:3px;font-weight:500}
+.studio .pmGrid{grid-auto-rows:clamp(78px,6.4vw,112px);align-content:start;gap:6px;max-height:clamp(168px,32vh,340px);overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;overscroll-behavior:contain}
+.studio .pmGrid button{position:relative;box-sizing:border-box;min-height:0;height:100%;width:100%;aspect-ratio:auto;padding:0;border:0}
+.studio .pmGrid button[aria-pressed=true]::after{content:'✓';position:absolute;inset:0;text-align:right;padding:3px 6px;color:white;font-weight:900;border-radius:9px;box-shadow:inset 0 0 0 3px #2635ff,inset 0 0 0 5px white;background:radial-gradient(circle at top right,#2635ff 24px,transparent 25px);pointer-events:none}
+.studio .pmGrid img{display:block;border-radius:9px}
+@media(max-width:760px){.studio .pmStage{height:clamp(95px,16dvh,155px)}.studio:has(.photoManager) aside{height:82dvh}}

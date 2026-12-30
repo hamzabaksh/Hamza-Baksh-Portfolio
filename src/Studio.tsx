@@ -1,3 +1,5 @@
+import PhotoManager from './PhotoManager'
+import {photoKeys, galleryKey} from './gallery'
 import {attachPicker} from './picker'
 import {useState,useEffect,useRef} from 'react'
 import {project,type Values} from './content'
@@ -33,6 +35,12 @@ export default function Studio(){
   go(name);inspect(name);select('');search('');filter('All');scroll.current=0;preview(v)
  }
  function pick(id:string){
+  if(photoKeys.has(id))id='photo:'+photoKeys.get(id)
+  if(id.startsWith('photo:')){
+   inspect('Photography');select(id);search('');filter('All')
+   requestAnimationFrame(()=>document.getElementById('hb-photos')?.scrollIntoView({block:'center'}))
+   return
+  }
   inspect(fields[id as keyof typeof fields].page);select(id);search('');filter('All')
   requestAnimationFrame(()=>{
    const node=document.getElementById('field-'+id)
@@ -65,13 +73,16 @@ export default function Studio(){
  function change(k:string,value?:string){
   const next={...v}
   if(value===undefined)delete next[k];else next[k]=value
-  if(last.current.key!==k||Date.now()-last.current.time>900||value===undefined||['Image','Video'].includes(fields[k as keyof typeof fields].kind))back([...past.slice(-29),v])
+  if(k===galleryKey||last.current.key!==k||Date.now()-last.current.time>900||value===undefined||['Image','Video'].includes(fields[k as keyof typeof fields].kind))back([...past.slice(-29),v])
   last.current={key:k,time:Date.now()};forward([]);set(next);tell('Unsaved changes')
  }
- async function file(k:string,f:File,video:boolean){
+ async function uploadFile(f:File,video:boolean){
   if(!(video?/^video\/(mp4|webm)$/:/^image\/(jpeg|png|webp|avif|gif)$/).test(f.type)||f.size>100*1024*1024)throw Error('Use JPG, PNG, WebP, AVIF, GIF or MP4/WebM up to 100 MB.')
   const url=local?await new Promise<string>((ok,bad)=>{const reader=new FileReader();reader.onload=()=>ok(String(reader.result));reader.onerror=()=>bad(reader.error);reader.readAsDataURL(f)}):await cloud.upload(f)
-  change(k,url)
+  return url
+ }
+ async function file(k:string,f:File,video:boolean){
+  change(k,await uploadFile(f,video))
  }
  if(!open)return <main className="studio gate"><section><strong>✳ HB Studio <sup>V2</sup></strong><h1>Portfolio editor</h1><p>{local?'Local workspace • Drafts stay in this browser.':project?'Owner access only':'Google sign-in is not configured.'}</p><button disabled={busy||(!local&&!project)} onClick={()=>run(async()=>{
   if(!local)cloud=await import('./cloud')
@@ -94,7 +105,8 @@ export default function Studio(){
  <select aria-label="Filter" value={kind} onChange={e=>filter(e.target.value)}>{['All','Text','Image','Video','Link'].map(p=><option key={p}>{p}</option>)}</select>
  <input placeholder="Search this page" value={q} onChange={e=>search(e.target.value)}/>
  <small>Click highlighted text or media in the preview to edit. Changes preview automatically.</small></div>
- {list.filter(([,f])=>f.page===group&&(kind==='All'||kind===f.kind)&&(f.label+' '+f.v).toLowerCase().includes(q.toLowerCase())).map(([k,f])=>{
+ {group==='Photography'&&kind!=='Text'&&kind!=='Link'&&<PhotoManager data={v} selected={selected} clear={()=>select('')} query={q} run={run} tell={tell} local={local} upload={file=>uploadFile(file,false)} update={text=>change(galleryKey,text)}/>}
+ {list.filter(([id,f])=>!photoKeys.has(id)&&f.page===group&&(kind==='All'||kind===f.kind)&&(f.label+' '+f.v).toLowerCase().includes(q.toLowerCase())).map(([k,f])=>{
  const value=v[k]??f.v,video=f.kind==='Video'
  return <section key={k} id={"field-"+k} className={selected===k?"picked":""}><small>{f.kind} · {f.label.slice(0,50)}</small>
  {['Image','Video'].includes(f.kind)?<>

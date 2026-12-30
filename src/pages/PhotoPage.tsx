@@ -1,7 +1,10 @@
 import {hb} from '../content'
 /* HB Photography — recursive album gallery */
 import {useState,useRef,useEffect,useMemo} from 'react'
-import {photos,type HBPhoto} from './hbPhotoAlbums'
+import {values} from '../content'
+import {gallery,displayPhoto} from '../gallery'
+type HBPhoto=ReturnType<typeof displayPhoto>
+const photos=gallery(values).items.map(displayPhoto)
 import './hbPhoto.css'
 import {HBSlideImage,HBSlideToggle,useHBSlideshow} from './hbSlideshow'
 const cats=['All',...new Set(photos.map(p=>p.cat))]
@@ -114,11 +117,11 @@ export default function PhotoPage(){
    </div>
   </div>}
   {photo?<>
-   <button ref={hero} className="phHero" {...slideshow.hoverProps} {...swipe} onClick={openViewer} aria-label={'Expand '+photo.title}>
+   <button ref={hero} data-hb-photo={photo.id} className="phHero" {...slideshow.hoverProps} {...swipe} onClick={openViewer} aria-label={'Expand '+photo.title}>
     <HBSlideImage src={photo.preview} fallback={photo.url} alt={photo.title}/><span aria-hidden="true">⤢</span>
    </button>
    {controls}
-   <div className="phStrip">{visible.map((p,k)=><button key={p.url} aria-label={'Photo '+(offset+k+1)+': '+p.title} aria-pressed={offset+k===index} onClick={()=>{
+   <div className="phStrip">{visible.map((p,k)=><button key={p.id} data-hb-photo={p.id} aria-label={'Photo '+(offset+k+1)+': '+p.title} aria-pressed={offset+k===index} onClick={()=>{
     pick(offset+k);enlarge(false)
     hero.current?.scrollIntoView({block:'nearest',behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})
    }}><PhotoImage key={p.url+'-thumbnail'} photo={p} mode="thumbnail" alt={p.title}/></button>)}</div>
