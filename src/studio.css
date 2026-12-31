@@ -40,3 +40,57 @@
 .studio .stage iframe{flex:1;border-radius:0}
 .studio .phone iframe{max-width:390px;margin:12px 0;border-radius:20px;box-shadow:0 10px 30px #1a203122}
 @media(max-width:760px){.studio fieldset{height:auto}.studio .stage{height:76dvh}.studio header{padding:12px;gap:6px}.studio header button{font-size:12px;padding:8px}.studio .desk{padding:8px}.studio .tools{padding:10px}.studio aside{height:62dvh}.studio .tools input{font-size:16px}}
+
+/* HB Studio toolbar */
+.studio header.hbTop{display:grid;grid-template-columns:1fr auto auto auto;align-items:center;gap:14px;padding:13px 20px;flex:none}
+.hbTop .hbIdentity{min-width:0}
+.hbTop .hbIdentity strong{display:block;white-space:nowrap;font-size:22px}
+.hbTop .hbIdentity small{font:500 12px/1.45 Arial,sans-serif;max-height:3em;overflow:auto}
+.hbTop small:before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:#ffb423}
+.hbTop small[data-tone=ok]:before{background:#00a369}
+.hbTop small[data-tone=error]:before{background:#d32f36}
+.hbTop small[data-tone=busy]:before{background:#2635ff}
+.hbTop :is(.hbViews,.hbActions,.hbDevice){display:flex;align-items:center;gap:8px}
+.studio .hbTop button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;white-space:nowrap;border:1px solid transparent;background:white;color:#171a2c;padding:0 12px;font:bold 14px Arial,sans-serif;border-radius:11px}
+.hbTop svg{width:20px;height:20px;flex:none}
+.hbTop .hbDevice{padding:3px;border:1px solid #dce0eb;border-radius:12px;gap:2px;margin:0 6px}
+.studio .hbTop .hbDevice button{min-height:38px;width:48px;padding:0;border-radius:8px}
+.studio .hbTop .hbDevice [aria-pressed=true]{background:#2635ff;color:white}
+.studio .hbTop .hbEye{background:#f3edff;color:#6224b5}
+.studio .hbTop .hbRestore{background:#fff6e5;color:#874200}
+.studio .hbTop .save{background:#e7f1ff;color:#104da8}
+.studio .hbTop .primary{background:#008654;color:white}
+.studio .hbTop .hbExit{border-color:#e0e3ed}
+.hbTop .hbExit svg{color:#d83524}
+.studio .hbTop button:enabled:hover{filter:brightness(.94)}
+.studio .hbTop button:focus-visible{outline:3px solid #5867ff;outline-offset:2px}
+.studio .hbTop button:disabled{opacity:.45;cursor:default}
+@media(max-width:1200px){
+.studio header.hbTop{gap:7px;padding:10px}
+.studio .hbTop button{padding:0 8px}
+.hbTop .hbViews span{display:none}
+.studio .hbTop .hbViews>button:not(.hbEye){width:44px}
+}
+@media(max-width:1020px){
+.studio header.hbTop{grid-template-columns:1fr auto;grid-template-areas:"brand exit" "views actions"}
+.hbTop .hbIdentity{grid-area:brand}
+.hbTop .hbExit{grid-area:exit;justify-self:end}
+.hbTop .hbViews{grid-area:views}
+.hbTop .hbActions{grid-area:actions}
+}
+@media(max-width:760px){
+.studio header.hbTop{grid-template-areas:"brand exit" "views views" "actions actions";padding:10px 8px;gap:9px}
+.hbTop .hbViews{justify-content:space-between;border-top:1px solid #e9ecf3;padding-top:8px}
+.hbTop :is(.hbActions,.hbViews){gap:4px}
+.hbTop .hbDevice{margin:0;padding:2px}
+.studio .hbTop button{font-size:13px;gap:4px;padding:0 5px}
+.studio .hbTop .hbActions button{flex:1}
+.studio .hbTop .hbDevice button{width:44px;min-height:42px}
+.studio .hbTop .hbEye,.studio .hbTop .hbExit{padding:0 12px}
+.hbTop svg{width:18px;height:18px}
+}
+@media(max-width:360px){
+.studio .hbTop button{font-size:12px;padding:0 2px}
+.studio .hbTop .hbEye{padding:0 5px}
+.hbTop .hbIdentity strong{font-size:19px}
+}

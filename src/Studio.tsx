@@ -1,3 +1,4 @@
+import * as HB from 'lucide-react'
 import MediaLibrary from "./MediaLibrary"
 import ProjectManager,{projectKey,projectFields} from './ProjectManager'
 import FilmManager,{filmKey,filmFields} from './FilmManager'
@@ -105,15 +106,24 @@ export default function Studio(){
  })}>{local?'Open local editor':'Continue with Google'}</button><p>{msg}</p><a href="/">← Portfolio</a></section></main>
  const route=routes[page]||page.toLowerCase()
  return <main className="studio">
- <fieldset disabled={busy}><header><strong>✳ HB Studio <sup>V2</sup></strong><small role="status">{msg}</small>
- <button disabled={!past.length} onClick={()=>step(false)}>↶ Undo</button>
- <button disabled={!future.length} onClick={()=>step(true)}>↷ Redo</button>
- <button aria-pressed={phone} onClick={()=>size(!phone)}>{phone?'Desktop':'Mobile'}</button>
- <button onClick={()=>{preview(v);expand(!wide)}}>{wide?'Edit':'Full preview'}</button>
- <button onClick={()=>run(async()=>{if(local)await store(v);else await cloud.save(v);preview(v);tell('Draft saved')})} className="save">Save draft</button>
- {!local&&<><button onClick={()=>run(async()=>{if(confirm('Load previous publication into editor?')){const prev=await cloud.previous();set(prev);preview(prev)}tell('Review before publishing')})}>Restore</button>
- <button className="primary" onClick={()=>{if(confirm('Publish all changes to your public portfolio?'))void run(async()=>{await cloud.publish(v);preview(v);tell('Published')})}}>Publish</button></>}
- <button onClick={()=>{if(confirm('Leave editor? Unsaved changes will be lost.'))void run(async()=>{if(!local)await cloud.logout();location.assign('/')})}}>Exit</button></header>
+ <fieldset disabled={busy}><header className="hbTop">
+ <div className="hbIdentity"><strong>✳ HB Studio <sup>V2</sup></strong>
+ <small role="status" data-tone={busy?'busy':/saved|published|signed in/i.test(msg)?'ok':/error|failed|denied/i.test(msg)?'error':'pending'}>{msg}</small></div>
+ <div className="hbViews">
+ <button aria-label="Undo" title="Undo" disabled={!past.length} onClick={()=>step(false)}><HB.Undo2/><span>Undo</span></button>
+ <button aria-label="Redo" title="Redo" disabled={!future.length} onClick={()=>step(true)}><HB.Redo2/><span>Redo</span></button>
+ <div className="hbDevice" role="group" aria-label="Preview size">
+ <button aria-label="Desktop" title="Desktop" aria-pressed={!phone} onClick={()=>size(false)}><HB.Monitor/></button>
+ <button aria-label="Mobile" title="Mobile" aria-pressed={phone} onClick={()=>size(true)}><HB.Smartphone/></button>
+ </div>
+ <button className="hbEye" aria-pressed={wide} onClick={()=>{preview(v);expand(!wide)}}>{wide?<><HB.Pencil/>Edit</>:<><HB.Eye/>Preview</>}</button>
+ </div>
+ <div className="hbActions">
+  {!local&&<button className="hbRestore" onClick={()=>run(async()=>{if(confirm('Load previous publication into editor?')){const prev=await cloud.previous();set(prev);preview(prev)}tell('Review before publishing')})}><HB.History/>Restore</button>}
+ <button onClick={()=>run(async()=>{if(local)await store(v);else await cloud.save(v);preview(v);tell('Draft saved')})} className="save"><HB.Save/>Save draft</button>
+ {!local&&<button className="primary" onClick={()=>{if(confirm('Publish all changes to your public portfolio?'))void run(async()=>{await cloud.publish(v);preview(v);tell('Published')})}}><HB.Rocket/>Publish</button>}
+ </div>
+ <button className="hbExit" onClick={()=>{if(confirm('Leave editor? Unsaved changes will be lost.'))void run(async()=>{if(!local)await cloud.logout();location.assign('/')})}}><HB.LogOut/>Exit</button></header>
  <div className={wide?'desk full':'desk'}>
  {!wide&&<aside><div className="tools"><select aria-label="Page" value={group} onChange={e=>{switchPage(e.target.value)}}>{pages.map(p=><option key={p}>{p}</option>)}</select>
  <select aria-label="Filter" value={kind} onChange={e=>filter(e.target.value)}>{['All','Text','Image','Video','Link'].map(p=><option key={p}>{p}</option>)}</select>
