@@ -1,3 +1,4 @@
+import SpamCheck from '../SpamCheck'
 import {hb} from '../content'
 /* HB CONTACT FORM */
 import { useRef, useState, type FormEvent } from 'react'
@@ -13,6 +14,9 @@ export default function HBContactForm({endpoint,options}:Props){
  const [status,setStatus] = useState<Status>('idle')
  const [error,setError] = useState('')
  const inFlight = useRef(false)
+ const enabled=import.meta.env.VITE_HB_ENQUIRIES==='on'
+ const [attempt,retry]=useState(0)
+ const key=useRef('')
  const other = project === 'Other'
  const busy = status === 'sending'
 
@@ -42,6 +46,13 @@ export default function HBContactForm({endpoint,options}:Props){
   const controller = new AbortController()
   const timeout = window.setTimeout(()=>controller.abort(),20000)
   try{
+   if(enabled){
+    if(!key.current)key.current=crypto.randomUUID()
+    const response=await fetch('/api/enquire',{method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,
+     body:JSON.stringify({...Object.fromEntries(data),token:data.get('cf-turnstile-response'),id:key.current})})
+    if(!response.ok||!(await response.json()).ok)throw Error()
+    key.current=''
+   }else{
    const response=await fetch(endpoint,{
     method:'POST',
     body:data,
@@ -49,6 +60,7 @@ export default function HBContactForm({endpoint,options}:Props){
     signal:controller.signal
    })
    if(!response.ok)throw new Error('Submission could not be confirmed')
+   }
    form.reset()
    setProject('')
    setMessage('')
@@ -58,12 +70,13 @@ export default function HBContactForm({endpoint,options}:Props){
    setError("Could not confirm delivery. Please try again or contact me by email.")
    setStatus('error')
   }finally{
+   if(enabled)retry(n=>n+1)
    window.clearTimeout(timeout)
    inFlight.current=false
   }
  }
 
- return <form className="hbSendForm" onSubmit={submit} aria-busy={busy} onChange={clearFeedback}>
+ return <form className="hbSendForm" onSubmit={submit} aria-busy={busy} onChange={()=>{key.current='';clearFeedback()}}>
   <h3>{hb("bf584683df3ec373","Send a")} <em>{hb("847195816d070ac6","message.")}</em></h3>
 
   <div className="hbFormFields">
@@ -95,7 +108,13 @@ export default function HBContactForm({endpoint,options}:Props){
    </div>
   </div>
 
-  <button type="submit" className="hbSendButton" disabled={busy}>
+  {enabled&&<>
+   <label className="hbFormField">WhatsApp with country code (optional)
+   <input type="tel" name="phone" pattern="[+]?[0-9]{8,15}" placeholder="+919876543210" disabled={busy}/></label>
+   <small>Your details will be stored to respond to this enquiry. Only share information needed for the project.</small>
+   <SpamCheck key={attempt}/>
+  </>}
+  <button type="submit"  className="hbSendButton" disabled={busy}>
    {busy&&<span className="hbSendSpinner" aria-hidden="true"/>}
    <span>{busy?'Sending...':'Send message'}</span>
    {!busy&&<span aria-hidden="true" className="hbSendArrow">↗</span>}

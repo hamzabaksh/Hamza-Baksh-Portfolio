@@ -1,3 +1,4 @@
+import {InboxLink} from './Enquiries'
 import * as HB from 'lucide-react'
 import MediaLibrary from "./MediaLibrary"
 import ProjectManager,{projectKey,projectFields} from './ProjectManager'
@@ -9,6 +10,7 @@ import {useState,useEffect,useRef} from 'react'
 import {project,type Values} from './content'
 import fields from './fields.json'
 import './studio.css'
+import "./enquiries.css"
 const list=Object.entries(fields)
 const pages=[...new Set(list.map(([,f])=>f.page)),'Media Library']
 const routes:Record<string,string>={'Graphic Design':'graphic-design','Beyond Work':'beyond-work',Header:'home','Media Library':'home'}
@@ -99,6 +101,8 @@ export default function Studio(){
  async function file(k:string,f:File,video:boolean){
   change(k,await uploadFile(f,video))
  }
+ const [inbox,showInbox]=useState(false)
+ const enabled=!local&&import.meta.env.VITE_HB_ENQUIRIES==='on'
  if(!open)return <main className="studio gate"><section><strong>✳ HB Studio <sup>V2</sup></strong><h1>Portfolio editor</h1><p>{local?'Local workspace • Drafts stay in this browser.':project?'Owner access only':'Google sign-in is not configured.'}</p><button disabled={busy||(!local&&!project)} onClick={()=>run(async()=>{
   if(!local)cloud=await import('./cloud')
   const data=local?await store():await cloud.login()
@@ -106,9 +110,10 @@ export default function Studio(){
  })}>{local?'Open local editor':'Continue with Google'}</button><p>{msg}</p><a href="/">← Portfolio</a></section></main>
  const route=routes[page]||page.toLowerCase()
  return <main className="studio">
- <fieldset disabled={busy}><header className="hbTop">
+ <fieldset disabled={busy}><header className={enabled?'hbTop withInbox':'hbTop'}>
  <div className="hbIdentity"><strong>✳ HB Studio <sup>V2</sup></strong>
  <small role="status" data-tone={busy?'busy':/saved|published|signed in/i.test(msg)?'ok':/error|failed|denied/i.test(msg)?'error':'pending'}>{msg}</small></div>
+ {enabled&&<InboxLink show={inbox} toggle={()=>showInbox(!inbox)}/>}
  <div className="hbViews">
  <button aria-label="Undo" title="Undo" disabled={!past.length} onClick={()=>step(false)}><HB.Undo2/><span>Undo</span></button>
  <button aria-label="Redo" title="Redo" disabled={!future.length} onClick={()=>step(true)}><HB.Redo2/><span>Redo</span></button>
