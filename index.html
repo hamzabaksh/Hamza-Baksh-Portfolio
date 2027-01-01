@@ -240,10 +240,182 @@ html body #root img.hbUnavailable {background:#ebe5db;color:inherit}
     <meta name="twitter:title" content="Hamza Baksh | Portfolio">
     <meta name="twitter:description" content="Explore my work in web development, AI, graphic design, photography and filmmaking.">
     <meta name="twitter:image" content="https://hamza-baksh.pages.dev/hb-share-v1.jpg">
-  </head>
+  <script>
+(function(){
+  const p = new URLSearchParams(location.search);
+  let seen = false;
+  try { seen = !!sessionStorage.getItem('hb-welcome-seen'); } catch {}
+
+  if (['/','/index.html'].includes(location.pathname)
+      && ['','#','#home','#/'].includes(location.hash)
+      && !p.has('admin')
+      && (!seen || p.get('welcome') === '1')) {
+    document.documentElement.dataset.hbWelcomeLoading = '1';
+  }
+})();
+</script>
+
+<style>
+#hbWelcomeSk{display:none}
+
+html[data-hb-welcome-loading="1"] #hbStart{
+  padding:0!important;
+  background:#F7F2E9!important;
+}
+
+html[data-hb-welcome-loading="1"] #hbStart > :not(#hbWelcomeSk){
+  display:none!important;
+}
+
+html[data-hb-welcome-loading="1"] #hbWelcomeSk{
+  display:grid;
+  grid-template-rows:auto 1fr auto;
+  min-height:100svh;
+  padding:clamp(18px,2.7vw,48px);
+  box-sizing:border-box;
+}
+
+#hbWelcomeSk .hws-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+
+#hbWelcomeSk .hws-brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+#hbWelcomeSk .hws-main{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:30px;
+  padding:25px 0;
+}
+
+#hbWelcomeSk .hws-block{
+  display:block;
+  background:linear-gradient(100deg,#e5dfd4 25%,#f7f3eb 50%,#e5dfd4 75%);
+  background-size:250% 100%;
+  border-radius:7px;
+  animation:hwsShimmer 1.5s ease-in-out infinite;
+}
+
+#hbWelcomeSk .hws-art{
+  position:relative;
+  aspect-ratio:1;
+  width:min(100%,73svh,760px);
+  margin:auto;
+}
+
+#hbWelcomeSk .hws-card{
+  position:absolute;
+  width:42%;
+  height:43%;
+}
+
+#hbWelcomeSk .hws-card:nth-child(1){
+  top:7%;left:7%;transform:rotate(-8deg)
+}
+#hbWelcomeSk .hws-card:nth-child(2){
+  top:8%;right:7%;transform:rotate(8deg)
+}
+#hbWelcomeSk .hws-card:nth-child(3){
+  bottom:9%;left:6%;transform:rotate(-5deg)
+}
+#hbWelcomeSk .hws-card:nth-child(4){
+  bottom:8%;right:6%;transform:rotate(7deg)
+}
+
+#hbWelcomeSk .hws-avatar{
+  position:absolute;
+  width:56%;
+  height:70%;
+  left:22%;
+  top:19%;
+  border-radius:45% 45% 25% 25%;
+}
+
+@keyframes hwsShimmer{
+  from{background-position:100% 0}
+  to{background-position:-100% 0}
+}
+
+@media(max-width:768px){
+  #hbWelcomeSk .hws-main{
+    grid-template-columns:1fr;
+    align-content:center;
+    gap:20px;
+    padding:20px 0;
+  }
+
+  #hbWelcomeSk .hws-copy{
+    text-align:center;
+    display:contents;
+  }
+
+  #hbWelcomeSk .hws-text{order:1}
+  #hbWelcomeSk .hws-art{
+    order:2;
+    width:min(95%,45svh,370px)
+  }
+  #hbWelcomeSk .hws-action{
+    order:3;
+    margin:auto!important
+  }
+}
+
+@media(prefers-reduced-motion:reduce){
+  #hbWelcomeSk .hws-block{
+    animation:none!important;
+  }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Hamza Baksh",
+  "alternateName": "Hamza Baksh Portfolio",
+  "url": "https://hamza-baksh.pages.dev/"
+}
+</script>
+</head>
   <body>
     <div id="root"></div>
-<div id="hbStart" data-page="home" role="status" aria-label="Loading portfolio" aria-busy="true"><header class="hbSkHeader" aria-hidden="true"><span class="hbSk hbSkLogo"></span><div class="hbSkNav"><span class="hbSk hbSkWork"></span><span class="hbSk hbSkAboutLink"></span><span class="hbSk hbSkBeyondLink"></span></div><div class="hbSkHeaderRight"><span class="hbSk hbSkCTA"></span><div class="hbSkBurger"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div></div></header><div class="hbSkContent"><section class="hbSkPage" data-hb-route="home" aria-hidden="true"><div class="hbSkHomeTitle"><span class="hbSk "></span><span class="hbSk "></span></div><div class="hbSkHomeCards"><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div></div></section><section class="hbSkPage" data-hb-route="development" aria-hidden="true"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><div class="hbSkPills"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div><div class="hbSkGrid hbSkDevGrid"><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div></div></section><section class="hbSkPage" data-hb-route="graphic-design" aria-hidden="true"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><div class="hbSkPills"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div><div class="hbSkGrid hbSkGraphicGrid"><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div></div></section><section class="hbSkPage" data-hb-route="photography" aria-hidden="true"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><div class="hbSkPills"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div><span class="hbSk hbSkPhotoHero"></span><span class="hbSk hbSkLine short"></span><div class="hbSkPhotoStrip"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div></section><section class="hbSkPage" data-hb-route="films" aria-hidden="true"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><div class="hbSkPills"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div><span class="hbSk hbSkFilmHero"></span><span class="hbSk hbSkLine short"></span><div class="hbSkFilmStrip"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div></section><section class="hbSkPage" data-hb-route="about" aria-hidden="true"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><div class="hbSkAboutGrid"><div class="hbSkAboutCopy"><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine medium"></span><span class="hbSk hbSkLine short"></span><span class="hbSk hbSkAction"></span></div><span class="hbSk hbSkAboutPortrait"></span></div><div class="hbSkAboutBottom"><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div></div></section><section class="hbSkPage" data-hb-route="beyond-work" aria-hidden="true"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><div class="hbSkGrid hbSkBeyondGrid"><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div></div></section><section class="hbSkPage" data-hb-route="contact" aria-hidden="true"><div class="hbSkContactGrid"><div class="hbSkContactInfo"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span><span class="hbSk hbSkLine medium"></span><span class="hbSk hbSkLine short"></span><div class="hbSkPills"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div></div><div class="hbSkForm"><span class="hbSk hbSkLine formTitle"></span><div class="hbSkFormRow"><span class="hbSk "></span><span class="hbSk "></span></div><span class="hbSk hbSkField"></span><span class="hbSk hbSkTextarea"></span><span class="hbSk hbSkAction"></span></div></div></section></div></div>
+<div id="hbStart" data-page="home" role="status" aria-label="Loading portfolio" aria-busy="true"><div id="hbWelcomeSk" aria-hidden="true">
+  <div class="hws-top">
+    <div class="hws-brand">
+      <span class="hws-block" style="width:48px;height:48px;border-radius:50%"></span>
+      <span class="hws-block" style="width:125px;height:22px"></span>
+    </div>
+    <span class="hws-block" style="width:70px;height:15px"></span>
+  </div>
+
+  <div class="hws-main">
+    <div class="hws-copy">
+      <div class="hws-text">
+        <span class="hws-block" style="width:100%;height:clamp(48px,9vw,145px);margin-bottom:12px"></span>
+        <span class="hws-block" style="width:92%;height:clamp(40px,7vw,115px);margin-bottom:22px"></span>
+        <span class="hws-block" style="width:78%;height:22px"></span>
+      </div>
+      <span class="hws-block hws-action" style="width:min(280px,90%);height:55px;border-radius:50px;margin-top:30px"></span>
+    </div>
+
+    <div class="hws-art">
+      <span class="hws-block hws-card"></span>
+      <span class="hws-block hws-card"></span>
+      <span class="hws-block hws-card"></span>
+      <span class="hws-block hws-card"></span>
+      <span class="hws-block hws-avatar"></span>
+    </div>
+  </div>
+
+  <span class="hws-block" style="width:100%;height:2px"></span>
+</div><header class="hbSkHeader" aria-hidden="true"><span class="hbSk hbSkLogo"></span><div class="hbSkNav"><span class="hbSk hbSkWork"></span><span class="hbSk hbSkAboutLink"></span><span class="hbSk hbSkBeyondLink"></span></div><div class="hbSkHeaderRight"><span class="hbSk hbSkCTA"></span><div class="hbSkBurger"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div></div></header><div class="hbSkContent"><section class="hbSkPage" data-hb-route="home" aria-hidden="true"><div class="hbSkHomeTitle"><span class="hbSk "></span><span class="hbSk "></span></div><div class="hbSkHomeCards"><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div></div></section><section class="hbSkPage" data-hb-route="development" aria-hidden="true"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><div class="hbSkPills"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div><div class="hbSkGrid hbSkDevGrid"><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div></div></section><section class="hbSkPage" data-hb-route="graphic-design" aria-hidden="true"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><div class="hbSkPills"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div><div class="hbSkGrid hbSkGraphicGrid"><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div></div></section><section class="hbSkPage" data-hb-route="photography" aria-hidden="true"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><div class="hbSkPills"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div><span class="hbSk hbSkPhotoHero"></span><span class="hbSk hbSkLine short"></span><div class="hbSkPhotoStrip"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div></section><section class="hbSkPage" data-hb-route="films" aria-hidden="true"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><div class="hbSkPills"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div><span class="hbSk hbSkFilmHero"></span><span class="hbSk hbSkLine short"></span><div class="hbSkFilmStrip"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div></section><section class="hbSkPage" data-hb-route="about" aria-hidden="true"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><div class="hbSkAboutGrid"><div class="hbSkAboutCopy"><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine medium"></span><span class="hbSk hbSkLine short"></span><span class="hbSk hbSkAction"></span></div><span class="hbSk hbSkAboutPortrait"></span></div><div class="hbSkAboutBottom"><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div></div></section><section class="hbSkPage" data-hb-route="beyond-work" aria-hidden="true"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><div class="hbSkGrid hbSkBeyondGrid"><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div><div class="hbSkCard "><span class="hbSk hbSkPicture"></span><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span></div></div></section><section class="hbSkPage" data-hb-route="contact" aria-hidden="true"><div class="hbSkContactGrid"><div class="hbSkContactInfo"><div class="hbSkTitle"><span class="hbSk hbSkTitleMain"></span><span class="hbSk hbSkTitleSub"></span></div><span class="hbSk hbSkLine "></span><span class="hbSk hbSkLine short"></span><span class="hbSk hbSkLine medium"></span><span class="hbSk hbSkLine short"></span><div class="hbSkPills"><span class="hbSk "></span><span class="hbSk "></span><span class="hbSk "></span></div></div><div class="hbSkForm"><span class="hbSk hbSkLine formTitle"></span><div class="hbSkFormRow"><span class="hbSk "></span><span class="hbSk "></span></div><span class="hbSk hbSkField"></span><span class="hbSk hbSkTextarea"></span><span class="hbSk hbSkAction"></span></div></div></section></div></div>
 <div id="hbNotice" hidden><span role="status"></span><button type="button">Retry</button><button type="button" aria-label="Dismiss">×</button></div>
 <script>
 (function(){
